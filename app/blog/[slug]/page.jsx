@@ -109,7 +109,7 @@ const HOWTO_SCHEMA = {
     supply: ['Phone', 'List of symptoms observed'],
     steps: [
       { name: 'Describe the Problem Clearly Before Calling', text: 'Note exact symptoms — slow drain, no hot water, visible leak — before calling. More specific = more accurate estimate.' },
-      { name: 'Verify the Plumber is Missouri-Licensed', text: 'Ask for the license number and verify at pr.mo.gov. Licensed plumbers are insured and accountable.' },
+      { name: "Verify the Plumber's License", text: 'Ask for the license number and verify it with your city or county building department. Licensed plumbers are insured and accountable.' },
       { name: 'Request a Written Estimate Before Approval', text: 'Never approve work based on a verbal quote. A written estimate protects you.' },
       { name: 'Compare to Springfield MO Market Rates', text: 'Drain cleaning: $150–$300. Leak detection: $200–$500. Water heater replacement: $800–$2,000. Unusually low quotes are red flags.' },
       { name: 'Confirm Payment Terms Before Work Starts', text: 'A deposit of 25–50% is normal for large jobs. Never pay 100% before completion.' },
@@ -187,7 +187,7 @@ const HOWTO_SCHEMA = {
     supply: ['Phone'],
     steps: [
       { name: 'Request a Written Estimate Before Work Starts', text: 'Never approve emergency work based on a verbal quote. A written estimate is your protection.' },
-      { name: 'Verify Missouri License', text: 'Ask for the license number and verify through the Missouri Division of Professional Registration at pr.mo.gov.' },
+      { name: "Verify the Plumber's License", text: 'Ask for the license number and confirm it with your city or county building department.' },
       { name: 'Ask About All Fees Upfront', text: 'Ask: Are there trip fees, disposal fees, or after-hours surcharges? All fees must be in the written estimate.' },
       { name: 'Never Pay 100% Upfront', text: 'A 25–50% deposit is normal. Paying in full before completion removes all your leverage.' },
       { name: 'Compare to Market Rates', text: 'Burst pipe: $300–$800. Sewer clearing: $300–$600. Emergency drain: $200–$400. Dramatically lower quotes are bait-and-switch.' },
@@ -200,7 +200,7 @@ const HOWTO_SCHEMA = {
     supply: ['Phone or computer'],
     steps: [
       { name: 'Search and Filter by Local Reviews', text: 'Search Google for plumbers in Springfield MO. Look for 4.5+ stars with 50+ reviews. Prioritize businesses in the local map pack.' },
-      { name: 'Verify Missouri State License', text: 'Ask for the license number and verify at the Missouri Division of Professional Registration (pr.mo.gov).' },
+      { name: "Verify the Plumber's License", text: 'Ask for the license number and confirm it with the building department of your city or county.' },
       { name: 'Confirm Liability Insurance', text: 'Ask if they carry liability insurance. If a plumber damages your home, their insurance covers it.' },
       { name: 'Ask the Vetting Questions', text: 'Do you charge a call-out fee? Can you give a written estimate before starting? Do you offer a workmanship warranty? Hesitation on these is a red flag.' },
       { name: 'Get Written Estimate and Approve', text: 'Never approve work without a written price. A reputable plumber will not pressure you to decide immediately.' },
@@ -269,7 +269,7 @@ const FAQ_SCHEMA = {
   'why-is-my-water-bill-so-high-springfield-mo': [
     { q: 'How much of a water bill increase should concern me?', a: 'Any increase of 20% or more above your normal monthly usage is worth investigating. In Springfield MO, average household water usage runs 80–100 gallons per person per day. A sudden unexplained jump almost always means a leak.' },
     { q: 'Can I find a hidden leak myself?', a: 'You can confirm a leak exists using the water meter test — turn off all water and watch if the flow indicator moves. Finding the exact location inside walls, under a slab, or underground requires professional thermal imaging, acoustic detectors, or pressure testing.' },
-    { q: 'How much does leak detection cost in Springfield MO?', a: 'Professional leak detection in Springfield MO typically costs $200–$400. This is almost always recovered through reduced water bills after repair. Call (417) 373-4862 for a free estimate.' },
+    { q: 'How much does leak detection cost in Springfield MO?', a: 'Professional leak detection in Springfield MO typically costs $200–$500. This is almost always recovered through reduced water bills after repair. Call (417) 373-4862 for a free estimate.' },
   ],
   'how-to-shut-off-water-springfield-mo': [
     { q: 'Where is the main water shutoff valve in a Springfield MO home?', a: 'In most Springfield MO homes, the main shutoff valve is in the basement near the front foundation wall, in the crawlspace near where the water line enters, or in a utility or mechanical room. Older homes may have it near the water meter outside near the street.' },
@@ -289,9 +289,9 @@ const FAQ_SCHEMA = {
     { q: 'What is the lifespan difference between tankless and tank water heaters?', a: 'Tank water heaters in Springfield MO typically last 8–12 years. Tankless water heaters last 20+ years with annual descaling maintenance.' },
   ],
   'plumbing-cost-springfield-mo-2026': [
-    { q: 'What is the average plumber cost per hour in Springfield MO?', a: 'Licensed plumbers in Springfield MO typically charge $85–$150 per hour for standard work, and $125–$225 per hour for emergency after-hours service. Most jobs are quoted as flat-rate project pricing.' },
-    { q: 'Does it cost more to call a plumber at night in Springfield MO?', a: 'Yes. Emergency after-hours service typically carries a 25–50% premium. A reputable plumber always discloses this upfront in a written estimate before starting any work.' },
-    { q: 'How do I get an accurate plumbing quote in Springfield MO?', a: 'Always request a written estimate before approving any work. The plumber should inspect the problem in person before quoting. Compare estimates to typical Springfield MO ranges and verify the plumber holds a valid Missouri license.' },
+    { q: 'What is the average plumber cost per hour in Springfield MO?', a: 'Licensed plumbers in Springfield MO typically charge $85–$150 per hour for standard work. Most jobs are quoted as flat-rate project pricing, and we do not inflate emergency pricing.' },
+    { q: 'Does it cost more to call a plumber at night in Springfield MO?', a: 'We do not inflate emergency pricing. Whatever the time of day, you receive a written estimate before any work starts, so you always know the cost first.' },
+    { q: 'How do I get an accurate plumbing quote in Springfield MO?', a: 'Always request a written estimate before approving any work. The plumber should inspect the problem in person before quoting. Compare estimates to typical Springfield MO ranges and confirm the plumber is licensed with your city or county building department.' },
     { q: 'What does drain cleaning cost in Springfield MO?', a: 'Basic drain snaking: $150–$300. Hydro-jetting for severe or recurring clogs: $300–$600. Camera inspection: $200–$400.' },
   ],
   'trenchless-sewer-repair-springfield-mo': [
@@ -306,7 +306,7 @@ const FAQ_SCHEMA = {
     { q: 'How often should a water heater be flushed in Springfield MO?', a: 'Once per year for most Springfield MO homes. Homes with very hard well water may need flushing every 6 months. Annual flushing extends tank life, reduces energy use, and eliminates noise.' },
   ],
   'how-to-choose-emergency-plumber-springfield-mo': [
-    { q: 'How do I verify a plumber is licensed in Missouri?', a: "Go to the Missouri Division of Professional Registration website (pr.mo.gov) and search for the plumber's name or license number. A valid Missouri Master or Journeyman Plumber license confirms they have passed state exams and carry required insurance." },
+    { q: 'How do I verify a plumber is licensed in Missouri?', a: "Missouri licenses plumbers at the city and county level, not statewide. Ask for the plumber's license number and confirm it with the building department where the work will be done. Also ask for proof of liability insurance." },
     { q: 'What should a Springfield MO emergency plumber tell me before starting?', a: 'A reputable emergency plumber should tell you: the diagnostic finding, exactly what repair is needed, the total price including labor and parts, and whether after-hours charges apply — all before touching anything.' },
     { q: 'How fast should an emergency plumber arrive in Springfield MO?', a: 'A true 24/7 emergency plumber in Springfield MO should arrive within 60 minutes for most metro area locations. Ask about ETA when you call — if they cannot confirm a response time, keep calling.' },
   ],
@@ -318,7 +318,7 @@ const FAQ_SCHEMA = {
   'low-water-pressure-springfield-mo': [
     { q: 'What is normal water pressure in Springfield MO?', a: 'Normal residential water pressure in Springfield MO is 40–80 PSI. City Utilities of Springfield maintains distribution pressure in this range. Below 40 PSI is considered low and affects shower performance, appliance fill times, and irrigation.' },
     { q: 'Can low water pressure be fixed without a plumber?', a: 'Sometimes. A partially closed main shutoff valve is a DIY fix in seconds. A failing pressure regulator, corroded pipes, or a hidden leak require a licensed plumber.' },
-    { q: 'How much does it cost to fix low water pressure in Springfield MO?', a: 'Pressure regulator replacement: $200–$500. Corroded pipe section: $300–$800 per section. Hidden leak detection: $200–$400 plus repair. Call (417) 373-4862 for a diagnosis before committing to any repair.' },
+    { q: 'How much does it cost to fix low water pressure in Springfield MO?', a: 'Pressure regulator replacement: $200–$500. Corroded pipe section: $300–$800 per section. Hidden leak detection: $200–$500 plus repair. Call (417) 373-4862 for a diagnosis before committing to any repair.' },
   ],
   'how-much-does-a-plumber-cost-springfield-mo': [
     { q: 'Do you charge extra for emergency calls at night?', a: 'We provide upfront pricing before starting any work. We do not inflate emergency pricing — you always know the cost before we begin.' },
@@ -326,7 +326,7 @@ const FAQ_SCHEMA = {
     { q: 'Can I get a price estimate over the phone?', a: 'We can give ranges, but accurate pricing requires seeing the problem in person. Call us and we will give you the most honest estimate possible.' },
   ],
   'best-plumber-near-me-springfield-mo': [
-    { q: 'How do I verify a Missouri plumbing license?', a: 'Visit pr.mo.gov (Missouri Division of Professional Registration) and search by name or license number. Always verify before approving any work.' },
+    { q: 'How do I verify a Missouri plumbing license?', a: 'Missouri licenses plumbers locally, not statewide. Ask for the license number and confirm it with your city or county building department before approving any work.' },
     { q: 'What should a plumber include in a written estimate?', a: 'A proper written estimate should list: the specific repair or service, parts to be used, total labor cost, any potential additional charges, and the warranty on the work.' },
     { q: 'Should I get multiple quotes for plumbing work in Springfield MO?', a: 'For any job over $1,000, getting 2–3 quotes is smart. For emergencies, prioritize a licensed plumber who can respond fastest and provides written pricing before starting.' },
   ],
@@ -335,7 +335,7 @@ const FAQ_SCHEMA = {
     { q: 'How fast can an emergency plumber arrive in Springfield MO?', a: 'Our emergency plumbers aim to arrive within 60 minutes anywhere in the Springfield metro area. Call (417) 373-4862 immediately — the sooner you call, the less damage occurs.' },
   ],
   'emergency-plumbing-cost-springfield-mo': [
-    { q: 'Why is emergency plumbing more expensive at night in Springfield MO?', a: 'After-hours labor carries a premium because plumbers are on-call 24/7. A reputable plumber discloses any after-hours surcharge in the written estimate before starting work — not on the final bill.' },
+    { q: 'Is emergency plumbing more expensive at night in Springfield MO?', a: 'We do not inflate emergency pricing. You receive a written estimate before any work begins, and the price you approve is the price you pay.' },
     { q: 'What is the most common emergency plumbing cost in Springfield MO?', a: 'Burst pipe repair: $300–$800. Sewer backup clearing: $300–$600. Toilet overflow: $150–$350. Water heater emergency repair: $200–$500. Always get a written estimate before work starts.' },
   ],
   'signs-you-need-drain-cleaning-springfield-mo': [
@@ -367,7 +367,7 @@ const FAQ_SCHEMA = {
   // ── NEW: DAY 1 ──
   'plumber-nixa-mo': [
     { q: 'How fast can a plumber reach Nixa MO in an emergency?', a: 'Our licensed plumbers can reach most Nixa MO addresses within 30–45 minutes from the Springfield service hub via US-160. Call (417) 373-4862 the moment an emergency starts — every minute reduces the damage.' },
-    { q: 'What plumbing services are available in Nixa MO?', a: 'We provide full residential plumbing services in Nixa MO including emergency leak repair, burst pipe repair, drain cleaning, water heater repair and replacement, sewer line inspection and repair, leak detection, toilet repair, and sump pump service. All work is performed by Missouri-licensed plumbers.' },
+    { q: 'What plumbing services are available in Nixa MO?', a: 'We provide full residential plumbing services in Nixa MO including emergency leak repair, burst pipe repair, drain cleaning, water heater repair and replacement, sewer line inspection and repair, leak detection, toilet repair, and sump pump service. All work is performed by licensed plumbers.' },
     { q: 'Is there a call-out fee for plumbers in Nixa MO?', a: 'We charge $0 call-out fees for Nixa MO service calls. You only pay for the work performed. All pricing is provided in writing before any work begins.' },
     { q: 'Do Nixa MO homes have specific plumbing problems?', a: 'Yes. Nixa MO homes in Christian County sit on clay-heavy soil similar to Springfield, which stresses sewer lines and causes root intrusion. Nixa also has older subdivisions with galvanized steel supply pipes that corrode from the inside, reducing water pressure over time. Homes built before 2000 in Nixa should have their supply lines inspected.' },
     { q: 'What does a plumber cost in Nixa MO?', a: 'Plumbing costs in Nixa MO match Springfield MO market rates: drain cleaning $150–$300, water heater replacement $800–$2,000, leak detection $200–$500, emergency service $300–$800 depending on complexity. Always get a written estimate before approving any work.' },
@@ -597,7 +597,7 @@ const POST_CONTENT = {
       { h2: 'How to Tell If a Leak Is Causing Your High Water Bill in Springfield MO', content: `The fastest way to check for a hidden leak is your water meter. Turn off every water source in your home — faucets, dishwasher, washing machine, ice maker, and outdoor irrigation. Go to your water meter and watch the flow indicator (a small triangular wheel or digital counter). If it is moving with everything off, water is leaking somewhere in your system.` },
       { h2: 'Top 7 Causes of High Water Bills in Springfield MO Homes', content: `**1. Running Toilet (Most Common Cause)**\nA toilet with a faulty flapper valve can silently waste 200 gallons per day — adding $30–$70 per month to your bill. Test by putting food dye in the tank. If color appears in the bowl without flushing, your flapper is leaking.\n\n**2. Dripping Faucets**\nA faucet dripping once per second wastes over 3,000 gallons per year. Most Springfield MO dripping faucets are caused by worn washers or O-rings — a $5 part, 20-minute fix.\n\n**3. Hidden Pipe Leak Inside Walls or Under Floor**\nPipes inside walls or under your slab can leak for months before visible damage appears. Signs: warm spots on floor, damp drywall, mold smell, or water sounds when everything is off.\n\n**4. Slab Leak Under Foundation**\nSpringfield MO's clay-heavy soil stresses pipes under the concrete foundation until they crack. A slab leak can waste 50,000+ gallons per month.\n\n**5. Outdoor Irrigation System Leak**\nUnderground irrigation lines crack from Missouri freeze-thaw cycles. If your bill spikes every spring, check the irrigation system first.\n\n**6. Water Softener Malfunction**\nA stuck softener regeneration valve wastes thousands of gallons over days. Check the brine tank for unusually low salt levels.\n\n**7. Old or Failing Toilet Fill Valve**\nEven normally-functioning toilets can have slow fill valve leaks. Annual toilet inspections catch these early.` },
       { h2: 'What to Do If You Think You Have a Hidden Leak in Springfield MO', content: `Call (417) 373-4862 for professional leak detection. We use thermal imaging cameras and acoustic sensors to find leaks inside walls, under floors, and underground without tearing anything apart. Most leak locations are identified in a single visit.` },
-      { h2: 'Frequently Asked Questions — High Water Bill Springfield MO', content: `**Q: How much of a water bill increase should concern me?**\nA: Any increase of 20% or more above your normal monthly usage is worth investigating.\n\n**Q: Can I find a hidden leak myself?**\nA: You can confirm a leak exists with the meter test, but pinpointing the location requires professional equipment.\n\n**Q: How much does leak detection cost in Springfield MO?**\nA: Typically $200–$400. Almost always recovered through lower water bills after repair. Call (417) 373-4862 for a free estimate.` },
+      { h2: 'Frequently Asked Questions — High Water Bill Springfield MO', content: `**Q: How much of a water bill increase should concern me?**\nA: Any increase of 20% or more above your normal monthly usage is worth investigating.\n\n**Q: Can I find a hidden leak myself?**\nA: You can confirm a leak exists with the meter test, but pinpointing the location requires professional equipment.\n\n**Q: How much does leak detection cost in Springfield MO?**\nA: Typically $200–$500. Almost always recovered through lower water bills after repair. Call (417) 373-4862 for a free estimate.` },
     ],
   },
   'how-to-shut-off-water-springfield-mo': {
@@ -633,15 +633,15 @@ const POST_CONTENT = {
   'plumbing-cost-springfield-mo-2026': {
     intro: `Before you call a plumber in Springfield MO, knowing what fair pricing looks like protects you from overpaying. This is a complete 2026 pricing guide for every common plumbing service in Springfield MO — sourced from real local market rates.`,
     sections: [
-      { h2: 'Emergency Plumber Cost Springfield MO', content: `• **Diagnostic/call-out fee:** $0 (reputable plumbers charge no call-out fee)\n• **After-hours emergency diagnostic:** $100–$200\n• **Emergency service premium:** 25–50% above standard rates for nights, weekends, and holidays\n\nA plumber who cannot tell you the after-hours premium upfront is a red flag.` },
+      { h2: 'Emergency Plumber Cost Springfield MO', content: `• **Diagnostic/call-out fee:** $0 (reputable plumbers charge no call-out fee)\n• **Emergency pricing:** the same upfront written estimate as any other job — no after-hours markup\n\nAny plumber should give you the full price in writing before work starts — if they will not, that is a red flag.` },
       { h2: 'Drain Cleaning Cost Springfield MO', content: `• **Basic drain snake (single drain):** $150–$300\n• **Hydro-jetting (severe/recurring clogs):** $300–$600\n• **Main sewer line cleaning:** $300–$600\n• **Camera inspection:** $200–$400\n• **Drain cleaning + camera combo:** $400–$700` },
       { h2: 'Water Heater Repair Cost Springfield MO', content: `• **Thermocouple replacement (gas):** $150–$250\n• **Heating element replacement (electric):** $150–$300\n• **Thermostat replacement:** $150–$300\n• **Pressure relief valve replacement:** $100–$200\n• **Anode rod replacement:** $150–$250` },
       { h2: 'Water Heater Replacement Cost Springfield MO', content: `• **40-gal gas tank (installed):** $800–$1,200\n• **50-gal gas tank (installed):** $900–$1,400\n• **40-gal electric tank (installed):** $700–$1,100\n• **Gas tankless (installed):** $1,800–$3,000\n• **Electric tankless (installed):** $1,500–$2,500` },
       { h2: 'Sewer Line Repair Cost Springfield MO', content: `• **Camera inspection:** $200–$400\n• **Hydro-jetting:** $300–$600\n• **Spot repair (single section):** $500–$1,500\n• **Trenchless pipe lining (full line):** $3,000–$8,000\n• **Trenchless pipe bursting:** $3,500–$9,000\n• **Traditional open-trench replacement:** $4,000–$12,000+` },
       { h2: 'Leak Detection Cost Springfield MO', content: `• **Basic leak detection:** $200–$500\n• **Slab leak detection:** $300–$600\n• **Full home leak inspection:** $400–$700` },
       { h2: 'Pipe Repair and Repiping Cost Springfield MO', content: `• **Single pipe section repair:** $200–$600\n• **Partial repipe (section of home):** $1,500–$4,000\n• **Full home repipe:** $5,000–$15,000+\n• **Water line from meter to home:** $1,500–$4,000` },
-      { h2: 'How to Get an Honest Plumbing Quote in Springfield MO', content: `• Always get a **written estimate** before approving any work\n• Verify the plumber is **Missouri-licensed** at pr.mo.gov\n• Never pay **100% upfront** — 25–50% deposit is standard\n• Get a second opinion on any job over **$1,000**\n• Ask if the price includes parts, labor, and any permits required` },
-      { h2: 'Frequently Asked Questions — Plumbing Prices Springfield MO', content: `**Q: What is the average plumber cost per hour in Springfield MO?**\nA: $85–$150/hour standard. $125–$225/hour emergency after-hours. Most jobs are flat-rate.\n\n**Q: Does it cost more to call a plumber at night?**\nA: Yes — typically 25–50% premium. Always disclosed upfront in our written estimates.\n\n**Q: What does drain cleaning cost in Springfield MO?**\nA: Basic snaking: $150–$300. Hydro-jetting: $300–$600.` },
+      { h2: 'How to Get an Honest Plumbing Quote in Springfield MO', content: `• Always get a **written estimate** before approving any work\n• Verify the plumber's license with your **city or county building department**\n• Never pay **100% upfront** — 25–50% deposit is standard\n• Get a second opinion on any job over **$1,000**\n• Ask if the price includes parts, labor, and any permits required` },
+      { h2: 'Frequently Asked Questions — Plumbing Prices Springfield MO', content: `**Q: What is the average plumber cost per hour in Springfield MO?**\nA: $85–$150/hour standard. Most jobs are flat-rate, quoted in writing before work starts.\n\n**Q: Does it cost more to call a plumber at night?**\nA: We do not inflate emergency pricing. You get a written estimate before work starts, day or night.\n\n**Q: What does drain cleaning cost in Springfield MO?**\nA: Basic snaking: $150–$300. Hydro-jetting: $300–$600.` },
     ],
   },
   'trenchless-sewer-repair-springfield-mo': {
@@ -671,14 +671,14 @@ const POST_CONTENT = {
   'how-to-choose-emergency-plumber-springfield-mo': {
     intro: `When a pipe bursts or sewage backs up at midnight, you do not have time to thoroughly research your options. But the plumber you call in an emergency can either solve your problem quickly and fairly — or make it significantly worse. This guide gives you a fast checklist to choose right, even under pressure.`,
     sections: [
-      { h2: '1. Verify They Are Licensed in Missouri', content: `Missouri requires all plumbers to hold a state-issued license. A licensed plumber has passed exams, carries required insurance, and is accountable to the Missouri Division of Professional Registration.\n\n**How to verify:** Ask for the license number and check at pr.mo.gov. Any plumber who refuses to give you their license number is unlicensed — hang up and call someone else.` },
+      { h2: '1. Verify Their Plumbing License', content: `Missouri licenses plumbers at the city and county level, not statewide. Ask for the license number and confirm it with your city or county building department.\n\nA plumber who refuses to give you a license number is a red flag — hang up and call someone else.` },
       { h2: '2. Check That They Are Actually Available 24/7', content: `Many companies advertise 24/7 service but route after-hours calls to an answering service that schedules next-morning appointments. A true emergency plumber answers the phone, gives you a response time, and dispatches immediately.\n\n**Test:** Call the number. If you reach voicemail or a service that cannot confirm dispatch time, keep calling.` },
-      { h2: '3. Ask About Upfront Pricing Before They Start', content: `Emergency pricing can be 25–50% higher than standard rates. This is legitimate — but must be disclosed upfront, not on the final bill.\n\n**What to ask:** "Can you give me a written price before you start any work?" Any plumber who says no is a red flag.` },
+      { h2: '3. Ask About Upfront Pricing Before They Start', content: `Some companies mark up emergency calls. Whatever the price, it must be disclosed upfront, not on the final bill.\n\n**What to ask:** "Can you give me a written price before you start any work?" Any plumber who says no is a red flag.` },
       { h2: '4. Check Google Reviews — Look for Recent Local Reviews', content: `Check Google Maps reviews filtered to most recent. Look for:\n• 4.5+ star average with 50+ reviews\n• Recent reviews mentioning emergency response\n• How the company responds to negative reviews\n\nBe cautious of companies with many 5-star reviews posted in a short window — this pattern suggests fabricated reviews.` },
       { h2: '5. Confirm Fast Response Time to Your Area', content: `Ask directly: "How fast can you get to [your address]?" A reputable Springfield MO emergency plumber should commit to within 60 minutes for most metro locations. "As soon as possible" without a time estimate means keep calling.` },
-      { h2: 'Red Flags — Plumbers to Avoid in Springfield MO', content: `**Refusing to Give a Written Quote**\nAny plumber who will not put the price in writing before starting plans to charge whatever they want when finished.\n\n**No MO License Number Available**\nUnlicensed plumbers have no accountability and often no insurance.\n\n**Extremely Low Prices (Bait and Switch)**\n"$49 drain clearing" becomes $600 once they are inside your home.` },
-      { h2: 'Questions to Ask Before Hiring an Emergency Plumber', content: `• Are you licensed in Missouri? What is your license number?\n• Do you charge a call-out or diagnostic fee?\n• Can you give me a written price before starting?\n• What is your ETA to my address?\n• Do you carry liability insurance?\n• Do you offer a warranty on emergency repairs?` },
-      { h2: 'Frequently Asked Questions — Emergency Plumber Springfield MO', content: `**Q: How do I verify a plumber is licensed in Missouri?**\nA: Go to pr.mo.gov and search by name or license number. Takes 60 seconds.\n\n**Q: What should a plumber tell me before starting emergency work?**\nA: The diagnosis, specific repair, total price including parts and labor, and any after-hours fees — in writing.\n\n**Q: How fast should an emergency plumber arrive in Springfield MO?**\nA: Within 60 minutes for most Springfield metro locations.` },
+      { h2: 'Red Flags — Plumbers to Avoid in Springfield MO', content: `**Refusing to Give a Written Quote**\nAny plumber who will not put the price in writing before starting plans to charge whatever they want when finished.\n\n**No License Number Available**\nUnlicensed plumbers have no accountability and often no insurance.\n\n**Extremely Low Prices (Bait and Switch)**\n"$49 drain clearing" becomes $600 once they are inside your home.` },
+      { h2: 'Questions to Ask Before Hiring an Emergency Plumber', content: `• Are you licensed for my city or county? What is your license number?\n• Do you charge a call-out or diagnostic fee?\n• Can you give me a written price before starting?\n• What is your ETA to my address?\n• Do you carry liability insurance?\n• Do you offer a warranty on emergency repairs?` },
+      { h2: 'Frequently Asked Questions — Emergency Plumber Springfield MO', content: `**Q: How do I verify a plumber is licensed in Missouri?**\nA: Missouri licenses plumbers locally. Ask for the license number and confirm it with your city or county building department.\n\n**Q: What should a plumber tell me before starting emergency work?**\nA: The diagnosis, specific repair, total price including parts and labor, and any after-hours fees — in writing.\n\n**Q: How fast should an emergency plumber arrive in Springfield MO?**\nA: Within 60 minutes for most Springfield metro locations.` },
     ],
   },
   'signs-you-need-a-plumber-springfield-mo': {
@@ -705,23 +705,23 @@ const POST_CONTENT = {
       { h2: 'Cause 5 — Water Heater Supply Valve Issue', content: `If low pressure is isolated to hot water only, the shutoff valve on the cold supply line to your water heater may be partially closed.\n\n**Check:** Find the cold supply shutoff valve on top of the water heater and confirm it is fully open.` },
       { h2: 'Cause 6 — Municipal Supply Pressure Drop', content: `City Utilities of Springfield maintains distribution pressure between 40–80 PSI. During peak demand, pressure can drop temporarily. If your pressure problems are intermittent and neighborhood-wide, contact City Utilities.` },
       { h2: 'How to Check Your Water Pressure Yourself', content: `A water pressure gauge ($10–$20 at any hardware store) screws onto an outdoor hose bib.\n\n1. Turn off all water inside the house\n2. Attach the gauge to an outdoor spigot\n3. Read the static pressure\n\n**Normal:** 40–80 PSI\n**Low:** Below 40 PSI — investigate causes above\n**High:** Above 80 PSI — pressure regulator may need adjustment` },
-      { h2: 'Frequently Asked Questions — Low Water Pressure Springfield MO', content: `**Q: What is normal water pressure in Springfield MO?**\nA: 40–80 PSI. City Utilities maintains distribution in this range.\n\n**Q: Can low water pressure be fixed without a plumber?**\nA: Sometimes — a partially closed valve is a DIY fix in seconds. Failing pressure regulators, corroded pipes, and hidden leaks require a licensed plumber.\n\n**Q: How much does it cost to fix low water pressure in Springfield MO?**\nA: Pressure regulator: $200–$500. Corroded pipe section: $300–$800. Hidden leak detection: $200–$400 plus repair.` },
+      { h2: 'Frequently Asked Questions — Low Water Pressure Springfield MO', content: `**Q: What is normal water pressure in Springfield MO?**\nA: 40–80 PSI. City Utilities maintains distribution in this range.\n\n**Q: Can low water pressure be fixed without a plumber?**\nA: Sometimes — a partially closed valve is a DIY fix in seconds. Failing pressure regulators, corroded pipes, and hidden leaks require a licensed plumber.\n\n**Q: How much does it cost to fix low water pressure in Springfield MO?**\nA: Pressure regulator: $200–$500. Corroded pipe section: $300–$800. Hidden leak detection: $200–$500 plus repair.` },
     ],
   },
-  'how-much-does-a-plumber-cost-springfield-mo': {
-    intro: `One of the most common questions homeowners in Springfield MO ask before calling a plumber is: "How much is this going to cost me?" It's a fair question — and the answer depends on what type of plumbing service you need, when you call, and the complexity of the job.`,
+    'how-much-does-a-plumber-cost-springfield-mo': {
+    intro: `One of the most common questions homeowners in Springfield MO ask before calling a plumber is: "How much is this going to cost me?" It's a fair question — and the answer depends on what type of plumbing service you need and the complexity of the job.`,
     sections: [
-      { h2: 'Average Plumbing Costs in Springfield MO', content: `• **Emergency call-out (nights & weekends):** $150–$300 diagnostic fee\n• **Drain cleaning (basic):** $150–$300\n• **Drain cleaning (hydro-jetting):** $300–$600\n• **Leak detection:** $200–$500\n• **Water heater repair:** $150–$400\n• **Water heater replacement:** $800–$2,000+\n• **Sewer line repair:** $1,500–$5,000+\n• **Pipe repair (single break):** $200–$600` },
-      { h2: 'What Makes Emergency Plumbing More Expensive?', content: `1. **After-hours labor rates** — Plumbers working at 2am on a Sunday deserve compensation for that availability\n2. **Urgency premium** — Parts may need to be sourced immediately\n3. **Complexity** — Emergencies are often harder problems than routine maintenance` },
-      { h2: 'How to Avoid Plumbing Scams in Springfield MO', content: `• Always ask for a **written estimate** before work begins\n• Verify the plumber is **licensed in Missouri**\n• Don't pay 100% upfront\n• Get a second opinion on any job over $1,000\n• Check Google reviews and the BBB listing` },
+      { h2: 'Average Plumbing Costs in Springfield MO', content: `• **Drain cleaning (basic):** $150–$300\n• **Drain cleaning (hydro-jetting):** $300–$600\n• **Leak detection:** $200–$500\n• **Water heater repair:** $150–$400\n• **Water heater replacement:** $800–$2,000+\n• **Sewer line repair:** $1,500–$5,000+\n• **Pipe repair (single break):** $200–$600` },
+      { h2: 'What Drives the Price of an Emergency Plumbing Job?', content: `1. **The repair itself** — A burst pipe, sewer backup, or failed water heater each carry different labor and parts costs\n2. **Parts and access** — Pipes inside walls or under slabs take longer to reach\n3. **Complexity** — Emergencies are often harder problems than routine maintenance. We do not add a markup for the hour you call.` },
+      { h2: 'How to Avoid Plumbing Scams in Springfield MO', content: `• Always ask for a **written estimate** before work begins\n• Verify the plumber's license with your **city or county building department**\n• Don't pay 100% upfront\n• Get a second opinion on any job over $1,000\n• Check Google reviews and the BBB listing` },
       { h2: 'Frequently Asked Questions About Plumbing Costs in Springfield MO', content: `**Q: Do you charge extra for emergency calls at night?**\nA: We provide upfront pricing before starting any work. No surprise fees.\n\n**Q: Is there a call-out fee?**\nA: We charge $0 call-out fees. You only pay for work performed.\n\n**Q: Can I get a price estimate over the phone?**\nA: We can give ranges, but accurate pricing requires seeing the problem in person.` },
     ],
   },
   'best-plumber-near-me-springfield-mo': {
     intro: `Searching "plumber near me" in Springfield MO returns dozens of results — but how do you know which one to trust? Especially when you're stressed about a flooding basement or a burst pipe, choosing the wrong plumber can make your day much worse.`,
     sections: [
-      { h2: 'What to Look For in a Springfield MO Plumber', content: `**1. Missouri State License** — Always verify the plumber holds a valid Missouri plumbing license.\n\n**2. Liability Insurance** — If a plumber damages your home during work, their insurance covers it.\n\n**3. Google Reviews** — Look for 4.5+ stars with 50+ reviews.\n\n**4. Upfront Pricing** — Any plumber who won't give you a price before starting is a red flag.\n\n**5. 24/7 Availability** — Plumbing emergencies don't happen on schedule.` },
-      { h2: 'Questions to Ask Before Hiring a Plumber in Springfield MO', content: `• Are you licensed and insured in Missouri?\n• Do you charge a call-out or diagnostic fee?\n• Can you give me a written estimate before starting?\n• How long have you been serving Springfield MO?\n• Do you offer a warranty on your work?` },
+      { h2: 'What to Look For in a Springfield MO Plumber', content: `**1. Local Plumbing License** — Missouri licenses plumbers at the city and county level. Ask for the license number and confirm it with your local building department.\n\n**2. Liability Insurance** — If a plumber damages your home during work, their insurance covers it.\n\n**3. Google Reviews** — Look for 4.5+ stars with 50+ reviews.\n\n**4. Upfront Pricing** — Any plumber who won't give you a price before starting is a red flag.\n\n**5. 24/7 Availability** — Plumbing emergencies don't happen on schedule.` },
+      { h2: 'Questions to Ask Before Hiring a Plumber in Springfield MO', content: `• Are you licensed and insured for my city or county?\n• Do you charge a call-out or diagnostic fee?\n• Can you give me a written estimate before starting?\n• How long have you been serving Springfield MO?\n• Do you offer a warranty on your work?` },
       { h2: 'Red Flags to Watch Out For', content: `Avoid any plumber who:\n• Demands full payment upfront\n• Can't provide a license number\n• Gives a suspiciously low estimate\n• Has no reviews or only a few new reviews\n• Pressures you to decide immediately` },
     ],
   },
@@ -747,8 +747,8 @@ const POST_CONTENT = {
     intro: `When a plumbing emergency strikes, the last thing you want is a surprise bill. Here's a completely transparent breakdown of emergency plumbing costs in Springfield MO — what you'll typically pay, what drives costs up, and how to make sure you're never overcharged.`,
     sections: [
       { h2: 'Typical Emergency Plumbing Costs in Springfield MO', content: `• **Burst pipe repair:** $300–$800\n• **Sewer backup clearing:** $300–$600\n• **Emergency drain cleaning:** $200–$400\n• **Toilet overflow (emergency):** $150–$350\n• **Water heater emergency repair:** $200–$500\n• **Gas line emergency:** $400–$1,500+` },
-      { h2: 'What Affects Emergency Plumbing Pricing?', content: `**Time of day/week:** Nights, weekends, and holidays carry higher rates.\n**Problem complexity:** A simple clog costs less than a collapsed sewer line.\n**Parts required:** Emergency parts may cost more to source immediately.\n**Access difficulty:** Pipes inside walls or under slabs cost more to access.` },
-      { h2: 'How to Avoid Emergency Plumbing Scams', content: `**Always demand a written estimate** before any work begins.\n**Never pay 100% before work is complete.**\n**Verify the license** at pr.mo.gov.\n\nOur company never charges hidden fees. The price we quote is the price you pay.` },
+      { h2: 'What Affects Emergency Plumbing Pricing?', content: `**Time of day/week:** We do not inflate emergency pricing — nights, weekends, and holidays are quoted the same way as daytime calls.\n**Problem complexity:** A simple clog costs less than a collapsed sewer line.\n**Parts required:** Emergency parts may cost more to source immediately.\n**Access difficulty:** Pipes inside walls or under slabs cost more to access.` },
+      { h2: 'How to Avoid Emergency Plumbing Scams', content: `**Always demand a written estimate** before any work begins.\n**Never pay 100% before work is complete.**\n**Verify the license** with your city or county building department.\n\nOur company never charges hidden fees. The price we quote is the price you pay.` },
     ],
   },
   'signs-you-need-drain-cleaning-springfield-mo': {
@@ -816,7 +816,7 @@ const POST_CONTENT = {
       },
       {
         h2: 'How to Verify a Plumber is Licensed in Nixa MO',
-        content: `Missouri law requires all plumbers to hold a state-issued license. Before hiring any plumber in Nixa MO, verify their license at **pr.mo.gov** in 60 seconds.\n\n**Ask before you hire:** "What is your Missouri plumbing license number?" Any plumber who hesitates is unlicensed.\n\n**Red flags:** No license number, demands full payment upfront, refuses a written estimate before starting, price is dramatically below market rates, no local Google reviews.`,
+        content: `Missouri licenses plumbers at the city and county level, not statewide. Before hiring any plumber in Nixa MO, ask for their license number and confirm it with the City of Nixa Building Department.\n\n**Ask before you hire:** "What is your Missouri plumbing license number?" A plumber who hesitates is a red flag.\n\n**Red flags:** No license number, demands full payment upfront, refuses a written estimate before starting, price is dramatically below market rates, no local Google reviews.`,
       },
       {
         h2: 'What to Do in a Plumbing Emergency in Nixa MO',
@@ -854,7 +854,7 @@ const POST_CONTENT = {
       },
       {
         h2: 'How to Verify a Plumber is Licensed in Ozark MO',
-        content: `Check any Missouri plumber's license in 60 seconds at **pr.mo.gov** — Missouri Division of Professional Registration. A licensed plumber has passed state exams and carries liability insurance.\n\n**Ask before you hire:** "What is your Missouri plumbing license number?" Any plumber who hesitates or refuses is unlicensed.\n\n**Red flags:** No license number, demands full payment upfront, refuses a written estimate, price is dramatically below market rates, no local Google reviews.`,
+        content: `Missouri licenses plumbers at the city and county level, not statewide. Ask for the license number and confirm it with the City of Ozark Building Department. Also ask for proof of liability insurance.\n\n**Ask before you hire:** "What is your Missouri plumbing license number?" A plumber who hesitates or refuses is a red flag.\n\n**Red flags:** No license number, demands full payment upfront, refuses a written estimate, price is dramatically below market rates, no local Google reviews.`,
       },
       {
         h2: 'What to Do in a Plumbing Emergency in Ozark MO',
@@ -1101,22 +1101,17 @@ export default function BlogPostPage({ params }) {
     // misrepresents freshness to Google. Add this field back only if
     // post data ever gains a real lastModified value.
     author: { '@type': 'Organization', name: 'Springfield MO Plumber', url: SITE_URL },
-    publisher: { '@type': 'Organization', name: 'Springfield MO Plumber', url: SITE_URL, logo: { '@type': 'ImageObject', url: `${SITE_URL}/favicon.svg` } },
+   publisher: { '@id': `${SITE_URL}/#business` },
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE_URL}/blog/${params.slug}` },
     speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.bp-intro', '.bp-section h2'] },
   }
-  const localBusinessSchema = {
-    '@context': 'https://schema.org', '@type': 'Plumber',
-    name: 'Springfield MO Plumber',
-    url: SITE_URL,
-    telephone: '+14173734862',
-    priceRange: '$$',
-    address: { '@type': 'PostalAddress', addressLocality: 'Springfield', addressRegion: 'MO', addressCountry: 'US' },
-    areaServed: ['Springfield MO', 'Nixa MO', 'Ozark MO', 'Republic MO', 'Battlefield MO', 'Greene County MO', 'Christian County MO'],
-    openingHours: 'Mo-Su 00:00-24:00',
-  }
+ 
   const howToSchema = buildHowToSchema(params.slug, post)
   const faqSchema = buildFaqSchema(params.slug)
+  const faqs = FAQ_SCHEMA[params.slug]
+const bodySections = faqs
+  ? content?.sections.filter(s => !/frequently asked questions/i.test(s.h2))
+  : content?.sections
 
   return (
     <>
@@ -1125,7 +1120,7 @@ export default function BlogPostPage({ params }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       {howToSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />}
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
+      
 
       <div className="bp-outer" style={{ paddingTop: 90, background: 'var(--navy)', minHeight: '100vh' }}>
         <section className="bp-hero" style={{ background: 'var(--navy2)', padding: '64px 5% 48px', borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
@@ -1164,23 +1159,36 @@ export default function BlogPostPage({ params }) {
             </a>
           </div>
 
-          {content?.sections.map((section, i) => (
+          {bodySections?.map((section, i) => (
             <section className="bp-section" key={i} style={{ marginBottom: 44 }}>
               <h2 style={{ fontFamily: "'DM Serif Display',serif", fontWeight: 400, fontSize: 'clamp(20px,2.5vw,32px)', color: '#fff', marginBottom: 18, borderBottom: '2px solid rgba(255,255,255,0.08)', paddingBottom: 12 }}>{section.h2}</h2>
               <div style={{ color: 'rgba(255,255,255,0.78)', fontSize: 16, lineHeight: 1.85 }}>
                 {section.content.split('\n\n').map((para, j) => (
                   <p key={j} style={{ marginBottom: 16 }} dangerouslySetInnerHTML={{
                     __html: para
-                      .replace(/\*\*(.*?)\*\*/g, '<strong style="color:#fff">$1</strong>')
-                      .replace(/^• /gm, '<span style="display:flex;gap:10px;marginBottom:8px"><span style="color:var(--amber);flexShrink:0">•</span><span>')
-                      .replace(/\n/g, '<br />')
+                     .replace(/\*\*(.*?)\*\*/g, '<strong style="color:#fff">$1</strong>')
+.replace(/^• (.*)$/gm, '<span style="display:block;padding-left:18px;text-indent:-18px;margin-bottom:6px"><span style="color:var(--amber);margin-right:8px">•</span>$1</span>')
+.replace(/<\/span>\n(?=<span style="display:block)/g, '</span>')
+.replace(/\n/g, '<br />')
                   }} />
                 ))}
               </div>
             </section>
           ))}
+          {faqs && (
+  <section className="bp-section" style={{ marginBottom: 44 }}>
+    <h2 style={{ fontFamily: "'DM Serif Display',serif", fontWeight: 400, fontSize: 'clamp(20px,2.5vw,32px)', color: '#fff', marginBottom: 18, borderBottom: '2px solid rgba(255,255,255,0.08)', paddingBottom: 12 }}>Frequently Asked Questions</h2>
+    {faqs.map((f, i) => (
+      <div key={i} style={{ marginBottom: 20 }}>
+        <h3 style={{ color: '#fff', fontSize: 17, marginBottom: 6 }}>{f.q}</h3>
+        <p style={{ color: 'rgba(255,255,255,0.78)', fontSize: 16, lineHeight: 1.8, margin: 0 }}>{f.a}</p>
+      </div>
+    ))}
+  </section>
+)}
 
           {INTERNAL_LINKS[params.slug] && (
+            
             <div style={{ background: 'var(--card)', border: '1px solid rgba(255,255,255,0.06)', borderRadius: 'var(--rlg)', padding: '28px 32px', marginTop: 48, marginBottom: 0 }}>
               <div style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: 13, color: 'var(--amber)', textTransform: 'uppercase', letterSpacing: 1, marginBottom: 16 }}>Related Guides</div>
               <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'flex', flexDirection: 'column', gap: 10 }}>

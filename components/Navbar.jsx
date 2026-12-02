@@ -1,4 +1,4 @@
-  'use client'
+'use client'
 
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
@@ -233,7 +233,7 @@ export default function Navbar() {
             <i className="ri-phone-fill" />{CONTACT_INFO.phone}
           </a>
           <Link href="/contact" className="nav-btn">
-            CONTACT WITH A PLUMBER <i className="ri-arrow-right-line" />
+            REQUEST SERVICE <i className="ri-arrow-right-line" />
           </Link>
         </div>
 

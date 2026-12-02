@@ -1,6 +1,11 @@
 // ─────────────────────────────────────────────────────────────
 //  SPRINGFIELD EMERGENCY PLUMBING — CRO-OPTIMIZED CONTENT
+//  All prices come from lib/prices.js (single source of truth).
+//  Licensing wording is neutral ("licensed & insured") until you
+//  have the issuing authority and documents to name specifically.
 // ─────────────────────────────────────────────────────────────
+
+import { PRICES } from '@/lib/prices'
 
 export const SERVICES = [
   {
@@ -18,9 +23,6 @@ export const SERVICES = [
     problems: ['Burst pipes — stopped fast', 'Severe water leaks — contained immediately', 'Overflowing toilets — resolved same visit', 'Sewer backups — cleared & sanitized', 'Major drain clogs — removed completely', 'Water heater failure — restored same day'],
     benefits: ['24/7 availability', 'Fast response times', 'Licensed & insured technicians', 'Reliable, long-lasting repairs', 'Modern professional equipment', 'No hidden fees — you approve pricing first'],
     longContent: [
-      // ── FIX (emergency-page cleanup pass): removed two blocks that duplicated content already on this page:
-      // 'Common Emergency Plumbing Situations We Fix Fast' (same list as the problems tags + the 5 emergency cards),
-      // and 'What to Do While You Wait' (same steps as the 'What to Do Before We Arrive' cards in ServiceDetailClient). ──
       { h3: 'What Counts as a Plumbing Emergency in Springfield MO?', p: 'A plumbing emergency is any situation where water is actively causing damage to your home or property — or where basic sanitation has failed. Burst pipes, sewage backups, overflowing toilets, failed water heaters, and severe leaks all qualify. If you are unsure whether your situation is an emergency, call us anyway. We will tell you honestly and dispatch immediately if needed.' },
       { h3: 'Our Emergency Response Process in Springfield MO', p: 'When you call, a real person picks up — not voicemail. We gather the essential details about your emergency, dispatch the nearest available licensed plumber, and confirm an estimated arrival time. Our vehicles are stocked with common repair parts, so we can fix most emergencies on the first visit without waiting on parts orders. We diagnose, quote upfront, and begin work only after you approve the price.' },
       { h3: 'Why Fast Response Time Matters in a Plumbing Emergency', p: 'Water damage compounds rapidly. A burst pipe releasing just one gallon per minute will fill a bathtub in eight minutes. Over hours, that water saturates flooring, drywall, insulation, and framing — leading to mold within 24–48 hours. The faster an emergency plumber arrives and stops the flow, the lower your repair and remediation costs. This is why we prioritize emergency calls above everything else.' },
@@ -47,7 +49,7 @@ export const SERVICES = [
       { h3: 'Kitchen Drain Cleaning in Springfield MO', p: 'Kitchen drains are the most commonly clogged in Springfield homes. Grease, cooking oil, and food particles accumulate on pipe walls over time — even when you run hot water after washing dishes. This buildup narrows the pipe diameter progressively until flow stops completely. Our plumbers clear kitchen drains completely and can inspect the line to identify any other developing blockages before they cause a full backup.' },
       { h3: 'Bathroom Drain Cleaning — Tubs, Showers, and Sinks', p: 'Bathroom drains accumulate hair, soap scum, and toothpaste buildup that gradually reduces flow. Most bathroom drain clogs are within the first few feet of pipe and can be cleared quickly. However, recurring clogs often indicate a problem further down the line — such as partial blockage in the main stack or a venting issue causing slow drainage. We diagnose the root cause so the clog does not return in two weeks.' },
       { h3: 'Main Sewer Line Drain Cleaning Springfield MO', p: 'If multiple drains in your home are slow or backing up simultaneously, the problem is likely in your main sewer line — not an individual drain. Main line blockages are caused by tree root intrusion, accumulated grease and debris, or pipe damage. We use camera inspection to diagnose the exact cause and location before clearing it — ensuring the right method is used the first time.' },
-      { h3: 'Drain Cleaning Pricing in Springfield MO', p: 'Drain cleaning costs in Springfield MO vary by the type of drain, severity of the blockage, and method required. Simple drain snaking typically costs $150–$300. Hydro-jetting for stubborn or recurring blockages runs $300–$600 for most residential jobs. Main line clearing costs more depending on length and access. We always provide a full written estimate before starting — you approve the price before we touch a single drain.' },
+      { h3: 'Drain Cleaning Pricing in Springfield MO', p: `Drain cleaning costs in Springfield MO vary by the type of drain, severity of the blockage, and method required. Simple drain snaking typically costs ${PRICES.drainSnake}. Hydro-jetting for stubborn or recurring blockages runs ${PRICES.hydroJetting} for most residential jobs. Main line clearing costs more depending on length and access. We always provide a full written estimate before starting — you approve the price before we touch a single drain.` },
     ],
   },
   {
@@ -70,7 +72,7 @@ export const SERVICES = [
       { h3: 'Acoustic Leak Detection — Finding Underground and Slab Leaks', p: 'For leaks in underground pipes or pipes running through concrete slabs, we use acoustic detection equipment that listens for the distinct sound frequency of water escaping under pressure. The equipment amplifies the sound and allows our technicians to triangulate the exact leak location — even through several inches of concrete. Slab leaks are particularly damaging in Springfield MO homes because they can erode foundations over time.' },
       { h3: 'Pressure Testing for Plumbing Leak Confirmation', p: 'After thermal and acoustic detection, we confirm results using pressure testing. We isolate sections of your plumbing system and apply measured air or water pressure. A drop in pressure confirms a leak in that section. This verification step ensures we pinpoint the exact pipe before any repair work begins — eliminating guesswork and reducing unnecessary repair costs.' },
       { h3: 'The Cost of Ignoring a Hidden Leak in Springfield MO', p: 'A small hidden leak of just one drip per second wastes over 3,000 gallons of water per month — adding $30–$70 to your water bill every month. Over a year, that is $360–$840 in wasted water alone. Far more costly is the structural damage — water-damaged drywall, rotting framing, and mold remediation can cost $5,000–$30,000 or more. Finding and fixing a leak early is always dramatically cheaper than addressing the damage it causes.' },
-      { h3: 'Leak Detection and Repair — Combined Same-Day Service', p: 'In most cases, we can detect the leak location and complete the repair on the same visit. Our service vehicles carry common pipe repair materials for copper, PVC, and PEX systems. Once we pinpoint the leak using our non-invasive equipment, we provide an upfront repair estimate, complete the repair, pressure-test the system to confirm the fix, and document everything for your records — often within a single appointment.' },
+      { h3: 'Leak Detection and Repair — Combined Same-Day Service', p: `In most cases, we can detect the leak location and complete the repair on the same visit. Professional leak detection typically costs ${PRICES.leakDetection}, and repair is quoted in writing before any work begins. Our service vehicles carry common pipe repair materials for copper, PVC, and PEX systems. Once we pinpoint the leak using our non-invasive equipment, we complete the repair, pressure-test the system to confirm the fix, and document everything for your records — often within a single appointment.` },
     ],
   },
   {
@@ -87,23 +89,13 @@ export const SERVICES = [
     features: ['Same-day hot water restoration', 'Tank & tankless — all brands repaired', 'Upfront diagnosis — no surprise charges'],
     problems: ['No hot water at all — restored fast', 'Inconsistent or lukewarm temperature', 'Strange popping or rumbling noises from tank', 'Water pooling around heater base', 'Pilot light keeps going out'],
     benefits: ['Traditional tank water heaters', 'Modern tankless systems', 'Gas, electric & propane models', 'All major brands serviced'],
-    // ── FIX (content-duplication pass): removed the "Water Heater
-    // Replacement vs. Repair — How to Decide" block that lived here —
-    // it duplicated the concise repair-vs-replace section already
-    // hardcoded directly on the page in ServiceDetailClient.jsx (same
-    // age-bracket/50%-rule logic, just longer prose). Keeping both was
-    // the confirmed content-duplication bug; the page-level version
-    // stays since it's already scannable and page-specific.
-    // Also trimmed the installation-pricing sentences out of the cost
-    // block below — new-unit pricing belongs on the dedicated
-    // installation page (which has its own, different figures), not
-    // duplicated/conflicting here. ──
+    // Repair-vs-replace guidance lives in ServiceDetailClient.jsx; new-unit pricing lives on the installation page.
     longContent: [
       { h3: 'Common Water Heater Problems in Springfield MO Homes', p: 'The most frequent water heater issue we see in Springfield MO is complete loss of hot water — usually caused by a failed heating element in electric heaters or a faulty thermocouple or gas valve in gas models. Other common problems include sediment buildup causing rumbling or popping noises, anode rod failure leading to rust-colored water, pressure relief valve issues, and pilot light failures on older gas units. Most of these are repairable same-day with the right parts.' },
-      { h3: 'Tank Water Heater Repair in Springfield MO', p: 'Traditional tank water heaters store 30–80 gallons of heated water continuously. When they fail, it is typically the heating elements, thermostats, dip tube, or anode rod. Electric heater repairs generally run $150–$400. Gas heater repairs are similar in cost. If the tank itself has corroded or is leaking from the bottom, replacement is necessary — a failing tank cannot be repaired and will eventually fail catastrophically.' },
+      { h3: 'Tank Water Heater Repair in Springfield MO', p: `Traditional tank water heaters store 30–80 gallons of heated water continuously. When they fail, it is typically the heating elements, thermostats, dip tube, or anode rod. Most tank water heater repairs run ${PRICES.waterHeaterRepair}, for both gas and electric units. If the tank itself has corroded or is leaking from the bottom, replacement is necessary — a failing tank cannot be repaired and will eventually fail catastrophically.` },
       { h3: 'Tankless Water Heater Repair in Springfield MO', p: 'Tankless water heaters heat water on demand and typically last 20+ years. When they develop problems, the culprits are usually mineral scale buildup on the heat exchanger (common in Springfield MO due to moderately hard water), faulty flow sensors, ignition problems in gas models, or error codes indicating overheating. We service and repair all major tankless brands including Navien, Rinnai, Rheem, Noritz, and Bradford White.' },
       { h3: 'How to Extend the Life of Your Water Heater in Springfield MO', p: 'Annual water heater maintenance significantly extends unit life. Key maintenance tasks include flushing the tank to remove sediment (which causes overheating and noise), inspecting and replacing the anode rod every 3–5 years, testing the pressure relief valve annually, and checking all connections for corrosion. Our technicians can perform full water heater maintenance during any service visit.' },
-      { h3: 'Water Heater Repair Costs in Springfield MO', p: 'Water heater repair costs in Springfield MO range from $150 for a simple thermostat replacement to $400 for more complex repairs on gas units. Tankless water heater repairs typically run $200–$600 depending on the issue. We provide full written estimates before any work begins.', link: { text: 'See water heater installation & replacement pricing', href: '/water-heater-installation-springfield-mo' } },
+      { h3: 'Water Heater Repair Costs in Springfield MO', p: `Water heater repair costs in Springfield MO typically run ${PRICES.waterHeaterRepair}, depending on the failed part and whether the unit is gas or electric. Tankless water heater repairs typically run ${PRICES.tanklessRepair} depending on the issue. We provide full written estimates before any work begins.`, link: { text: 'See water heater installation & replacement pricing', href: '/water-heater-installation-springfield-mo' } },
     ],
   },
   {
@@ -126,7 +118,7 @@ export const SERVICES = [
       { h3: 'Trenchless Sewer Repair — Protect Your Yard', p: 'Traditional sewer line repair required digging a trench the full length of the damaged pipe — destroying landscaping, driveways, and concrete. Trenchless repair methods fix the pipe from the inside using pipe lining (cured-in-place pipe) or pipe bursting. Pipe lining inserts a new resin-coated liner inside the existing pipe. Pipe bursting fragments the old pipe while simultaneously pulling a new pipe into position. Both methods typically require only one or two small access points.' },
       { h3: 'Tree Root Intrusion in Springfield MO Sewer Lines', p: 'Tree root intrusion is one of the most common sewer line problems in Springfield MO. Tree roots are naturally attracted to the nutrients and moisture in sewer pipes and can enter through any small joint gap or crack. Once inside, they grow rapidly and eventually cause complete blockage or pipe collapse. We clear root intrusions mechanically and then evaluate whether pipe lining is needed to prevent recurrence.' },
       { h3: 'Full Sewer Line Replacement in Springfield MO', p: 'When a sewer line is severely deteriorated, collapsed, or has multiple points of failure, full replacement is more cost-effective than repeated spot repairs. We replace sewer lines using schedule 40 PVC pipe, which resists root intrusion and corrosion and carries a long service life. We can replace full sewer lines using trenchless methods in most Springfield MO properties — or with traditional open trenching when trenchless is not feasible.' },
-      { h3: 'Sewer Line Repair Costs in Springfield MO', p: 'Camera inspection costs $250–$400 in Springfield MO. Mechanical root clearing runs $350–$600. Pipe lining (trenchless repair) costs $80–$250 per linear foot depending on pipe diameter and access. Full sewer line replacement varies significantly by length and access — most residential jobs in Springfield MO range from $3,000–$10,000. We provide detailed written estimates after camera inspection — so you know exactly what you are paying for.' },
+      { h3: 'Sewer Line Repair Costs in Springfield MO', p: `Camera inspection typically costs ${PRICES.sewerCamera} in Springfield MO. Mechanical root clearing runs ${PRICES.rootClearing}. A full-line trenchless repair typically runs ${PRICES.trenchlessFull}. Full sewer line replacement typically runs ${PRICES.sewerReplace}, depending on length and access. We provide detailed written estimates after camera inspection — so you know exactly what you are paying for.` },
     ],
   },
   {
@@ -139,7 +131,7 @@ export const SERVICES = [
     tagline: 'From a single leak to complete re-piping — done right',
     desc: 'Leaking pipe causing water damage in your home? We repair or replace the problem pipe using professional materials — stopping the leak and preventing future damage.',
     intro: 'Whether you have a single leaking joint or aging pipes throughout your entire home, our licensed plumbers in Springfield MO handle pipe repair and installation of every scale. We use professional-grade copper, PVC, and PEX materials — built to last. Every repair comes with a clear upfront price before work begins, and we clean up completely when we are done.',
-     image: '/pipe-repair-installation-springfield-mo.webp',
+    image: '/pipe-repair-installation-springfield-mo.webp',
     features: ['Leak repaired & tested same visit', 'New installations & re-piping', 'Professional materials — built to last'],
     problems: ['Copper Piping', 'PVC & CPVC', 'PEX Tubing', 'Full Whole-Home Re-piping', 'Freeze Damage Repairs', 'New Construction Installations'],
     benefits: ['Copper piping — long-lasting', 'PVC & CPVC — corrosion resistant', 'PEX tubing — flexible & durable', 'Full re-piping — complete system overhaul'],
@@ -149,7 +141,7 @@ export const SERVICES = [
       { h3: 'Whole-Home Re-Piping in Springfield MO', p: 'A full home re-pipe in Springfield MO replaces all supply lines from the water meter entry point throughout the home. We typically use PEX for re-piping projects due to its durability, freeze resistance, and cost efficiency. Our process minimizes disruption to your home — we work room by room, restore water service between work periods where possible, and patch all access points before we leave. Most whole-home re-pipes are completed in 2–4 days depending on home size.' },
       { h3: 'Emergency Pipe Repair — Burst and Leaking Pipes', p: 'A burst pipe is one of the most urgent plumbing emergencies in Springfield MO — particularly after winter freeze events. Our emergency plumbers respond immediately, locate the damaged section, shut off flow to that area, and make a permanent repair on the spot. We carry copper, PVC, and PEX fittings on every truck to repair most pipe types in a single visit. We also advise on pipe insulation to prevent future freeze damage.' },
       { h3: 'Copper vs. PEX Piping — Which Is Right for Your Home?', p: 'Copper is the traditional premium pipe material — highly durable, naturally antimicrobial, and heat tolerant. However, copper costs significantly more and is vulnerable to freeze cracking in Springfield MO winters. PEX is flexible, freeze-resistant, and costs 25–40% less to install. For most re-piping projects, PEX is the practical choice. Copper may be preferred for specific applications or in homes where matching existing copper is needed. We explain both options clearly and let you decide.' },
-      { h3: 'Pipe Repair and Installation Costs in Springfield MO', p: 'A single pipe repair in Springfield MO typically costs $200–$600 depending on access, pipe type, and repair complexity. Partial re-piping of a specific area runs $500–$2,000. Full whole-home re-piping varies significantly by home size — a typical 1,500 sq ft Springfield home runs $4,000–$8,000 with PEX. All estimates are provided in writing before work begins. We do not start until you approve.' },
+      { h3: 'Pipe Repair and Installation Costs in Springfield MO', p: `A single pipe repair in Springfield MO typically costs ${PRICES.pipeSingle} depending on access, pipe type, and repair complexity. Partial re-piping of a specific area runs ${PRICES.pipePartial}. Whole-home re-piping varies by home size and material — see our whole-home repiping page for typical ranges. All estimates are provided in writing before work begins. We do not start until you approve.`, link: { text: 'See whole-home repiping costs', href: '/repiping-springfield-mo' } },
     ],
   },
   {
@@ -166,20 +158,12 @@ export const SERVICES = [
     features: ['Old unit removal & disposal included', 'Code-compliant installation', 'Same-day for most tank installs'],
     problems: ['Undersized tank — running out of hot water', 'Aging unit rusting or leaking at seams', 'Rumbling noise from sediment buildup', 'Choosing gas vs. electric vs. tankless'],
     benefits: ['Tank & tankless installation', 'All major brands', 'Expansion tank when required', 'Full permit handling'],
-    // ── FIX (water-heater intent-separation pass): this page's opening
-    // block used to carry a full symptom list — rust-colored water,
-    // rusting/leaking tank, popping/rumbling noises — that duplicated
-    // the repair page's "Common Water Heater Problems" content almost
-    // verbatim, and had no link back to the repair page at all. Trimmed
-    // to a short decision prompt (this page owns installation +
-    // replacement, not repair symptoms) and added the missing
-    // install→repair link, closing the loop with the repair page's
-    // existing repair→install link. ──
+    // This page owns installation + replacement; repair symptoms live on the repair page (linked below).
     longContent: [
       { h3: 'Is It Time to Replace Your Water Heater?', p: "Replacement makes sense when your unit is over 10–12 years old, repair costs are close to half the price of a new unit, or you're dealing with repeated failures. A tank that's rusting or leaking from the bottom should always be replaced, not repaired.", link: { text: 'Not sure? See signs it might just need a repair', href: '/water-heater-repair-springfield-mo' } },
       { h3: 'Choosing the Right Replacement Water Heater', p: 'Tank water heaters cost less upfront and are simpler to install — the right choice for most homes with predictable demand. Tankless units cost more initially but heat water on demand and typically last 20+ years vs. 10–12 for a tank. Sizing matters most: an undersized tank is the most common installation mistake we see, and the top cause of "running out of hot water" complaints. We calculate your household peak demand before recommending a replacement size.' },
       { h3: 'Our Water Heater Replacement Process', p: 'We assess your household demand and existing gas/electric/venting setup, provide a written quote including removal and disposal of your old unit, then perform code-compliant replacement installation — proper venting, expansion tank where Missouri code requires it, pressure relief valve, and a full system test before we leave.' },
-      { h3: 'Water Heater Replacement Cost in Springfield, MO', p: 'A standard 40–50 gallon tank replacement typically runs $1,200–$2,200 including unit, labor, and code-required upgrades. Tankless replacement installations range $2,800–$4,500 depending on capacity and whether new gas line or electrical work is required. Every replacement quote is written and provided before work begins.' },
+      { h3: 'Water Heater Replacement Cost in Springfield, MO', p: `A standard 40–50 gallon tank replacement typically runs ${PRICES.waterHeaterTank} including unit, labor, and code-required upgrades. Tankless replacement installations range ${PRICES.tankless} depending on capacity and whether new gas line or electrical work is required. Every replacement quote is written and provided before work begins.` },
     ],
   },
   {
@@ -196,20 +180,11 @@ export const SERVICES = [
     features: ['Continuous on-demand hot water', 'Compact wall-mounted footprint', '20+ year expected lifespan'],
     problems: ['Running out of hot water during peak use', 'Bulky tank taking up utility space', 'High long-term water heating costs', 'Gas line sizing for larger units'],
     benefits: ['Gas & electric units installed', 'Sizing based on peak demand', 'Annual flush service available', 'Tank-to-tankless conversions'],
-    // ── FIX (water-heater intent-separation pass): this page previously
-    // had zero internal links to either the repair page or the standard
-    // install/replacement page, leaving it an island in the water-heater
-    // cluster. Added two contextual links — one from the "is this right
-    // for you" block to the standard tank install page (for shoppers who
-    // decide tankless isn't the fit), and one from the pricing block to
-    // the repair page (for visitors who already own a tankless unit and
-    // need it fixed, not replaced). No wording changed beyond adding the
-    // link objects. ──
     longContent: [
       { h3: 'Is a Tankless Water Heater Right for Your Springfield Home?', p: 'Tankless systems make the most sense for larger households with multiple bathrooms, homeowners staying long-term to recoup the higher upfront cost, and anyone tired of running out of hot water. They mount on a wall, taking a fraction of the footprint of a 40–50 gallon tank. Smaller households with modest demand may not see enough savings to justify the cost, and older homes may need gas line or electrical upgrades — we give you an honest recommendation either way.', link: { text: 'Prefer a standard tank? See tank installation & replacement', href: '/water-heater-installation-springfield-mo' } },
       { h3: 'Gas vs. Electric Tankless Units', p: 'Gas tankless units are the more common choice with existing natural gas service, offering faster recovery and lower operating costs, but often require larger gas line sizing than a standard tank unit — something we evaluate during your quote. Electric tankless units avoid gas line work but typically require a dedicated high-amperage circuit.' },
       { h3: 'Hard Water and Tankless Water Heaters in Springfield', p: "Springfield's moderately hard water accelerates mineral scale buildup inside a tankless unit's heat exchanger faster than in a tank. Without regular flushing (recommended annually), scale buildup reduces efficiency and can trigger error codes or premature failure. We recommend pairing a new install with a whole-home water softener in hard-water areas." },
-      { h3: 'Tankless Installation Pricing in Springfield, MO', p: 'Installed cost typically runs $2,800–$4,500, depending on unit capacity and whether gas line or electrical upgrades are required. Tankless units save 8–34% on water heating costs depending on usage, since they only heat water on demand.', link: { text: 'Already have a tankless unit with a problem? See tankless repair', href: '/water-heater-repair-springfield-mo' } },
+      { h3: 'Tankless Installation Pricing in Springfield, MO', p: `Installed cost typically runs ${PRICES.tankless}, depending on unit capacity and whether gas line or electrical upgrades are required. Tankless units save 8–34% on water heating costs depending on usage, since they only heat water on demand.`, link: { text: 'Already have a tankless unit with a problem? See tankless repair', href: '/water-heater-repair-springfield-mo' } },
     ],
   },
   {
@@ -231,7 +206,7 @@ export const SERVICES = [
       { h3: 'How a Water Softener Protects Your Plumbing', p: "Hard water minerals accumulate inside pipes, water heater tanks, and appliance components, gradually restricting flow and reducing efficiency. A tankless heat exchanger is especially vulnerable without softened water. Installing a whole-home softener at your main line treats every fixture in the house, not just one point of use." },
       { h3: 'Water Softening vs. Water Purification — What\'s the Difference?', p: 'These solve two different problems, and it\'s worth understanding both before deciding what your home needs. A water softener uses ion exchange to remove hardness minerals (calcium and magnesium) — it protects pipes, water heaters, and appliances from scale buildup, but does not remove chlorine taste, sediment, or other contaminants. Water purification (carbon filtration, reverse osmosis, or UV treatment) targets taste, odor, chlorine, sediment, and in some cases bacteria or dissolved contaminants — but does nothing for hardness. Springfield\'s municipal water carries moderate hardness (which softening addresses) and typical municipal chlorination (which filtration addresses). Many homes benefit from both working together: a softener at the main line protecting your whole plumbing system, plus a point-of-use or whole-home filtration stage improving taste and water quality. We assess your specific water — not just your symptoms — before recommending one, the other, or a combined system.' },
       { h3: 'Whole-House Filtration vs. Point-of-Use Filtration', p: 'Whole-house filtration treats water at the main line, covering every faucet, shower, and appliance in the home — the right choice if chlorine taste/smell or sediment is a whole-home concern. Point-of-use filtration (typically an under-sink or reverse osmosis unit at the kitchen tap) is a lower-cost option when drinking and cooking water quality is the only concern and you\'re not trying to protect plumbing or bathing water. We can install either, or combine a whole-home softener with a dedicated drinking-water filtration stage — whichever matches what you\'re actually trying to solve.' },
-      { h3: 'Water Softener Installation Pricing in Springfield, MO', p: 'Whole-home systems typically run $1,500–$3,500 installed, depending on capacity and whether combined filtration is included. We test your water and recommend the right system rather than a one-size-fits-all package.' },
+      { h3: 'Water Softener Installation Pricing in Springfield, MO', p: `Whole-home systems typically run ${PRICES.waterSoftener} installed, depending on capacity and whether combined filtration is included. We test your water and recommend the right system rather than a one-size-fits-all package.` },
     ],
   },
   {
@@ -252,7 +227,7 @@ export const SERVICES = [
       { h3: 'What to Do If You Smell Gas in Your Springfield Home', p: 'If you detect the sulfur or rotten-egg smell of natural gas, leave the house immediately without operating any light switches or appliances. Call your gas utility emergency line, then call us — we treat suspected gas leaks as a top-priority emergency, any time of day.' },
       { h3: 'Common Gas Line Services We Provide', p: "New appliance hookups require correct pipe sizing based on BTU demand and distance from the meter. Gas leak repair uses pressure testing and leak detection equipment, verified with a full pressure test. Line extensions for outdoor kitchens and fire pits require properly sized, buried extensions from your existing service." },
       { h3: 'Our Gas Line Installation & Repair Process', p: 'We calculate the correct pipe size based on appliance BTU demand, provide a written quote including permit fees, perform permitted and inspected installation or repair, pressure-test every line before restoring service, and connect and test your appliance.' },
-      { h3: 'Gas Line Pricing in Springfield, MO', p: 'Repair typically ranges $150–$500 depending on damage extent and accessibility. New appliance hookups generally run $200–$600. Longer line extensions are quoted individually based on length and complexity.' },
+      { h3: 'Gas Line Pricing in Springfield, MO', p: `Repair typically ranges ${PRICES.gasLineRepair} depending on damage extent and accessibility. New appliance hookups generally run ${PRICES.gasHookup}. Longer line extensions are quoted individually based on length and complexity.` },
     ],
   },
   {
@@ -273,7 +248,7 @@ export const SERVICES = [
       { h3: 'Signs Your Springfield Home Needs Repiping', p: 'Brown or rust-colored water especially after non-use, significantly reduced pressure throughout the home (not just one fixture), multiple leaks within a short span, visible corrosion on exposed pipes, and galvanized steel lines older than 40 years are the clearest signals.' },
       { h3: 'PEX vs. Copper for Springfield Re-Piping Projects', p: "PEX tubing is the practical choice for most projects — flexible, freeze-resistant, and 25–40% less expensive than copper, with fewer joints and fittings. Copper remains the traditional premium material but costs significantly more and is more vulnerable to freeze damage. We typically recommend copper only for matching existing copper in a partial repipe." },
       { h3: 'How Whole-Home Repiping Works', p: 'A full repipe replaces all supply lines from the meter entry point throughout the home. We work room by room to minimize disruption, restoring water service between work periods wherever possible. All access points are patched before we leave (texture-matching and paint are typically handled separately).' },
-      { h3: 'Repiping Cost in Springfield, MO', p: 'Whole-home repiping typically runs $4,000–$12,000 depending on square footage, bathroom count, and whether PEX or copper is used. Partial repiping of a single problem area is priced individually and often costs significantly less.' },
+      { h3: 'Repiping Cost in Springfield, MO', p: `Whole-home repiping typically runs ${PRICES.repipeFull} depending on square footage, bathroom count, and whether PEX or copper is used. Partial repiping of a single problem area is priced individually and often costs significantly less.` },
     ],
   },
   {
@@ -294,7 +269,7 @@ export const SERVICES = [
       { h3: 'When You Need a Sewer Camera Inspection', p: 'If the same drain keeps clogging despite cleaning, a camera inspection reveals whether the real cause is structural. Before buying an older Springfield home, sewer laterals are not visible during a standard home inspection — a pre-purchase camera inspection can reveal a five-figure repair before you close.' },
       { h3: 'What a Sewer Camera Inspection Reveals', p: 'Tree root intrusion at joints or cracks, pipe corrosion or collapse, offset or separated joints from ground shifting, grease and debris buildup, and the exact pipe material, depth, and condition — critical for planning any future work.' },
       { h3: 'Our Sewer Camera Inspection Process', p: 'We access the line through an existing cleanout or connection point, push a waterproof camera transmitting live HD video, mark the exact location and depth of any identified problem using locating equipment, and provide a written report and honest recommendation.' },
-      { h3: 'Sewer Camera Inspection Pricing in Springfield, MO', p: 'A standard inspection costs $250–$400. If you move forward with a repair we identify, the inspection fee is often credited toward the repair cost — ask about this when scheduling.' },
+      { h3: 'Sewer Camera Inspection Pricing in Springfield, MO', p: `A standard inspection costs ${PRICES.sewerCamera}. If you move forward with a repair we identify, the inspection fee is often credited toward the repair cost — ask about this when scheduling.` },
     ],
   },
   {
@@ -315,7 +290,7 @@ export const SERVICES = [
       { h3: 'How Trenchless Sewer Repair Works', p: 'Pipe lining inserts a flexible resin-coated liner into the existing damaged pipe, inflated and cured to form a smooth, jointless new pipe within the old one — ideal for cracks or root intrusion where the structure is largely intact. Pipe bursting pulls a bursting head through the old pipe, fragmenting it while pulling a new pipe into position, used when the pipe is too damaged for lining.' },
       { h3: 'Is Trenchless Repair Right for Your Springfield Sewer Line?', p: 'Trenchless methods work well for most root intrusion, cracking, and minor structural damage. They are not always suitable for severely collapsed pipe or situations requiring a change in grade — in those cases traditional excavation may still be necessary. We always confirm suitability with a camera inspection first.' },
       { h3: 'Trenchless Repair and Springfield\'s Mature Tree Canopy', p: "Springfield's tree-lined older neighborhoods are exactly where trenchless repair delivers the most value — pipe lining creates a smooth, jointless interior far more resistant to future root penetration than the original clay or early PVC pipe it replaces." },
-      { h3: 'Trenchless Sewer Repair Cost in Springfield, MO', p: 'Pipe lining typically costs $80–$250 per linear foot depending on diameter and access difficulty. Pipe bursting is quoted individually. While per-foot cost can be higher than excavation, it often costs less overall once landscaping and hardscape restoration are factored in.' },
+      { h3: 'Trenchless Sewer Repair Cost in Springfield, MO', p: `A full-line trenchless repair typically runs ${PRICES.trenchlessFull}, depending on pipe length, diameter, and access. Pipe bursting is quoted individually. Trenchless can cost more than excavation on paper, but it often costs less overall once landscaping and hardscape restoration are factored in.` },
     ],
   },
   {
@@ -336,7 +311,7 @@ export const SERVICES = [
       { h3: 'When Hydro Jetting Is the Right Solution', p: 'Recurring clogs despite snaking usually mean buildup on the pipe walls is the underlying cause. Grease-heavy kitchen lines accumulate a grease coating over time that only hydro jetting fully removes. High-pressure water also cuts through root intrusion far more thoroughly than mechanical snaking.' },
       { h3: 'Hydro Jetting vs. Standard Drain Snaking', p: 'A snake is appropriate for a single isolated clog with no history of recurrence — faster and less expensive for straightforward blockages. Hydro jetting is the better choice for recurring clogs, grease-heavy lines, root intrusion, or preventive maintenance, because it fully restores the pipe interior diameter.' },
       { h3: 'Our Hydro Jetting Process', p: 'We recommend a camera inspection first to confirm the pipe can handle jetting, provide a written quote based on line length and severity, perform high-pressure jetting through a specialized nozzle, flush loosened debris completely, and verify full flow restoration.' },
-      { h3: 'Hydro Jetting Pricing in Springfield, MO', p: 'Hydro jetting typically costs $300–$600 depending on line length, accessibility, and severity of buildup — often a worthwhile investment compared to repeated snaking service calls for a recurring clog.' },
+      { h3: 'Hydro Jetting Pricing in Springfield, MO', p: `Hydro jetting typically costs ${PRICES.hydroJetting} depending on line length, accessibility, and severity of buildup — often a worthwhile investment compared to repeated snaking service calls for a recurring clog.` },
     ],
   },
   {
@@ -357,7 +332,7 @@ export const SERVICES = [
       { h3: 'Signs of a Slab Leak in Your Springfield Home', p: 'An unexplained spike in your water bill with no visible leak, a warm spot on your floor from a hot water line leak, the sound of running water when all fixtures are off, cracks appearing in flooring or walls, and mold or damp flooring with no obvious source are all warning signs.' },
       { h3: 'How We Detect a Slab Leak Without Breaking Concrete', p: 'Acoustic detection listens for the distinct sound frequency of water escaping under pressure through concrete, triangulating the approximate location. Thermal imaging detects heat signatures from hot water pooling beneath the slab. Pressure testing isolates sections to confirm exactly which line is leaking.' },
       { h3: 'Slab Leak Repair Options', p: 'Spot repair cuts a small, targeted access point when the leak is precisely located — the least invasive option. Re-routing bypasses the damaged section entirely through walls or the attic, often preferable for older homes with multiple aging under-slab lines. Full re-piping may be needed for homes with multiple slab leaks.' },
-      { h3: 'Slab Leak Repair Cost in Springfield, MO', p: 'Detection and spot repair typically costs $500–$2,500 depending on accessibility. Re-routing or more extensive repair ranges $2,000–$4,000+ depending on scope. We always provide a written estimate after detection, before concrete work begins.' },
+      { h3: 'Slab Leak Repair Cost in Springfield, MO', p: `Slab leak detection typically costs ${PRICES.slabLeak}. Repair cost depends on the method and scope, and is quoted in writing after detection and before any concrete work begins.` },
     ],
   },
   {
@@ -378,7 +353,7 @@ export const SERVICES = [
       { h3: 'Why Battery Backup Matters for Springfield Homes', p: 'Power outages are common during the same severe storms that put the most demand on your sump pump — meaning a standard pump can fail exactly when you need it most. A battery backup system automatically takes over if power is lost.' },
       { h3: 'New Installation vs. Pump Replacement', p: 'If your home has never had a sump pump and you\'re experiencing water intrusion, we assess drainage and install a complete system — pit, pump, discharge line, and check valve. If you already have a pit but the pump has failed, we can typically replace just the pump unit.' },
       { h3: 'Preparing Your Sump Pump for Spring Storm Season', p: "We recommend testing your system every February or March by pouring several gallons of water into the pit and confirming the pump activates promptly and discharges away from your foundation — a discharge line that empties too close to the house can simply cycle water back." },
-      { h3: 'Sump Pump Pricing in Springfield, MO', p: 'New installation including battery backup typically runs $800–$2,000 depending on pit conditions and discharge routing. Pump replacement in an existing pit generally costs $300–$800.' },
+      { h3: 'Sump Pump Pricing in Springfield, MO', p: `Replacing a pump in an existing pit typically costs ${PRICES.sumpReplace}. A combination primary and battery-backup system runs ${PRICES.sumpBackupCombo} installed. New installations where there is no pit are quoted individually based on pit conditions and discharge routing.` },
     ],
   },
   {
@@ -399,7 +374,7 @@ export const SERVICES = [
       { h3: 'Common Toilet Problems We Fix', p: "A running toilet is almost always a worn flapper or a fill valve that won't shut off completely. A toilet that rocks or leaks at the base usually indicates a worn wax ring seal or a cracked or uneven flange. Recurring clogs can indicate a partial blockage in the internal trap or a venting issue." },
       { h3: 'Signs You Should Replace Rather Than Repair', p: 'If your toilet requires frequent repairs, is more than 20–25 years old, or predates low-flow standards, replacement often makes more financial sense than continued repair — newer toilets reduce water usage substantially while flushing more reliably.' },
       { h3: 'Choosing a New Toilet for Your Springfield Home', p: 'Modern low-flow toilets use significantly less water per flush than models from 15–20 years ago while offering stronger, more complete flushing thanks to improved bowl and trapway design. Comfort-height bowls have become the standard for most households.' },
-      { h3: 'Toilet Repair & Installation Pricing in Springfield, MO', p: 'Simple repairs like flapper or fill valve replacement typically cost $100–$250. Wax ring reseating generally runs $150–$300. Full replacement and installation, including the fixture, typically costs $300–$700.' },
+      { h3: 'Toilet Repair & Installation Pricing in Springfield, MO', p: `Simple repairs like flapper or fill valve replacement typically cost ${PRICES.toiletMinor}. Full replacement and installation, including the fixture, typically costs ${PRICES.toiletReplace}.` },
     ],
   },
   {
@@ -420,7 +395,7 @@ export const SERVICES = [
       { h3: 'Faucet & Fixture Services We Provide', p: 'From simple cartridge replacement for a dripping faucet to full new fixture installation with supply line connections and shutoff valve inspection. We also handle showerhead and diverter valve replacement, and frost-free hose bib upgrades to prevent future freeze damage.' },
       { h3: 'Signs Your Faucet or Fixture Needs Attention', p: 'A persistent drip even after fully closing, low pressure at a specific fixture (often mineral buildup or a failing cartridge), visible corrosion or pooling at the base, and water damage in the cabinet beneath a sink indicating a slow hidden leak.' },
       { h3: 'Choosing Fixtures That Hold Up to Springfield\'s Water', p: "Because Springfield's water carries moderate hardness, budget fixtures with lower-quality internal components develop mineral buildup and cartridge wear faster than in softer-water areas. We generally recommend a mid-range fixture with ceramic disc cartridges over the cheapest option." },
-      { h3: 'Faucet & Fixture Installation Pricing in Springfield, MO', p: 'Standard installation labor typically runs $150–$400 depending on complexity. Simple repairs like cartridge or valve replacement generally cost $100–$250. Fixture cost varies by brand and style — we\'re happy to install fixtures you\'ve purchased or recommend options.' },
+      { h3: 'Faucet & Fixture Installation Pricing in Springfield, MO', p: `Standard installation labor typically runs ${PRICES.faucetLabor} depending on complexity. Fixture cost varies by brand and style — we're happy to install fixtures you've purchased or recommend options.` },
     ],
   },
   {
@@ -441,7 +416,7 @@ export const SERVICES = [
       { h3: 'Common Garbage Disposal Problems We Fix', p: 'Humming but not spinning almost always indicates a jam between the impeller and grind ring. Completely silent units are often a tripped reset button or breaker; if reset doesn\'t resolve it, the motor has likely failed. Leaking from the bottom typically means a worn internal seal, meaning replacement.' },
       { h3: 'Should You Repair or Replace Your Garbage Disposal?', p: 'Most disposals have an expected lifespan of 8–12 years. If your unit is jamming frequently, leaking from the housing itself, or making grinding noises suggesting motor wear, replacement is typically more cost-effective. A unit under 5 years old with an isolated issue is usually worth repairing.' },
       { h3: 'Extending Your Garbage Disposal\'s Lifespan', p: 'Run cold water (not hot) while operating it, since cold water solidifies grease so it gets chopped and flushed rather than coating blades. Avoid fibrous items like celery or onion skins, a leading cause of jams. Occasional ice cubes help clean impeller blades.' },
-      { h3: 'Garbage Disposal Pricing in Springfield, MO', p: 'Standard repair, including jam clearance or connection resealing, typically costs $100–$250. New disposal installation, including the unit, generally runs $250–$500 depending on horsepower and features.' },
+      { h3: 'Garbage Disposal Pricing in Springfield, MO', p: `Standard repair, including jam clearance or connection resealing, typically costs ${PRICES.disposalRepair}. New disposal installation, including the unit, generally runs ${PRICES.disposalInstall} depending on horsepower and features.` },
     ],
   },
   {
@@ -462,7 +437,7 @@ export const SERVICES = [
       { h3: 'Who Needs Backflow Testing in Springfield, MO?', p: 'Properties with irrigation or sprinkler systems, commercial and multi-family properties (restaurants, medical facilities, apartment complexes), properties with fire suppression systems, and any property with a previously installed backflow preventer typically require ongoing annual testing.' },
       { h3: 'What Happens During a Backflow Test', p: 'A certified tester connects equipment to your device and checks that both internal check valves hold pressure correctly and the relief valve functions as designed. The test takes 15–30 minutes per device. If it passes, we submit certification paperwork on your behalf; if it fails, we provide a repair quote and can often complete repair and retest the same visit.' },
       { h3: 'Staying Ahead of Your Backflow Renewal Deadline', p: 'Missing an annual testing deadline is one of the most avoidable compliance issues we see. We recommend setting your own internal reminder about a month before your renewal date, since municipal lapse warnings can arrive after you\'re already out of compliance.' },
-      { h3: 'Backflow Testing Pricing in Springfield, MO', p: 'Standard testing runs $75–$150 per device, depending on device type and site accessibility. Commercial properties with multiple devices receive a combined quote for the full property.' },
+      { h3: 'Backflow Testing Pricing in Springfield, MO', p: `Standard testing runs ${PRICES.backflow} per device, depending on device type and site accessibility. Commercial properties with multiple devices receive a combined quote for the full property.` },
     ],
   },
   {
@@ -483,7 +458,7 @@ export const SERVICES = [
       { h3: 'What to Do If You Suspect a Frozen Pipe', p: 'Shut off your main water supply immediately if you see signs of a burst — stains, active dripping, or a bulging pipe. Turn off your water heater if the main is shut off. Open the affected faucet slightly to relieve pressure. Never use an open flame to thaw a pipe yourself. Call us immediately.' },
       { h3: 'Where Pipes Freeze Most Often in Springfield Homes', p: 'Exposed pipes in unheated crawlspaces or basements, pipes running through exterior walls in older homes, unheated garages, outdoor spigots without frost-free protection, and long exposed pipe runs to outbuildings on rural properties.' },
       { h3: 'Preventing Frozen Pipes Before Winter', p: 'Insulating exposed pipes in crawlspaces, basements, and garages before the first hard freeze is the most cost-effective step a homeowner can take. Disconnect and drain outdoor hoses, install frost-free hose bibs, and keep cabinet doors open under exterior-wall sinks during extreme cold.' },
-      { h3: 'Frozen Pipe Repair Cost in Springfield, MO', p: 'Repair for a single frozen and burst pipe section typically costs $150–$600 depending on pipe material, location, and accessibility. Emergency after-hours response is dispatched immediately regardless of time.' },
+      { h3: 'Frozen Pipe Repair Cost in Springfield, MO', p: `Repair for a burst pipe section typically costs ${PRICES.burstPipe}, depending on pipe material, location, and accessibility. Emergency after-hours response is dispatched immediately regardless of time.` },
     ],
   },
   {
@@ -504,7 +479,7 @@ export const SERVICES = [
       { h3: 'Why Plumbing Timing Matters in a Remodel', p: 'Plumbing rough-in work has to happen at a specific point — after demolition but before drywall, flooring, or cabinetry go in. Getting this sequencing wrong is one of the most expensive remodel mistakes, since correcting plumbing after finishes are installed means tearing them back out.' },
       { h3: 'Bathroom & Kitchen Remodel Plumbing Services', p: 'Fixture relocation moves both supply and drain lines and needs to happen early. Shower/tub conversion reworks drain connections and often relocates the shower valve. Kitchen work includes sink and dishwasher relocation, gas/electric range hookups, and garbage disposal installation.' },
       { h3: 'Avoiding the Most Common Remodel Plumbing Mistake', p: 'The most expensive mistake in DIY-managed remodels is finalizing flooring or cabinetry before plumbing rough-in locations are confirmed. If managing your own remodel, loop us in during the planning phase — a five-minute conversation can save weeks of rework.' },
-      { h3: 'Remodel Plumbing Pricing in Springfield, MO', p: 'Bathroom remodel plumbing typically runs $1,500–$4,000 for fixture relocation and standard rough-in, more for a full new bathroom. Kitchen remodel plumbing generally runs $1,000–$3,000 depending on the extent of line work required.' },
+      { h3: 'Remodel Plumbing Pricing in Springfield, MO', p: `Bathroom remodel plumbing typically runs ${PRICES.remodelRough} for fixture relocation and standard rough-in, more for a full new bathroom. Kitchen remodel plumbing generally runs ${PRICES.kitchenRemodel} depending on the extent of line work required.` },
     ],
   },
   {
@@ -551,11 +526,7 @@ export const SERVICES = [
   },
 ]
 
-// ── UPDATED: expanded from 5 to all 16 service areas, matching the
-// canonical city list used in Navbar.jsx, Home page.jsx, and
-// ServiceAreasClient.jsx (same names/groupings, e.g. Republic & Battlefield
-// combined). This export was previously only feeding a small 5-city list
-// wherever it's consumed, undercounting actual coverage. ──
+// All 17 service areas — matches Navbar.jsx, Home page.jsx, and ServiceAreasClient.jsx.
 export const SERVICE_AREAS = [
   { name: 'Springfield, MO', label: 'Primary Service Area' },
   { name: 'Nixa, MO', label: '' },
@@ -576,6 +547,10 @@ export const SERVICE_AREAS = [
   { name: 'Neosho, MO', label: '' },
 ]
 
+// ⚠️ REVIEWS: keep ONLY reviews that are real, from real customers, and that you can point to
+// on Google. Fabricated or unverifiable testimonials labeled "Verified Google Reviews" can violate
+// FTC rules on fake reviews and Google's policies. If you can't verify these, delete the entries
+// (and the "Verified Google Reviews" line in SECTION_COPY.reviews.platform) until you have real ones.
 export const REVIEWS = [
   { name: 'James R.', initials: 'JR', rating: 5, text: 'Called them at 2am for a burst pipe — they arrived in under an hour. Fixed it fast, no surprise charges, and cleaned everything up. This is the plumber to call in Springfield.', service: 'Emergency Plumbing · Springfield MO' },
   { name: 'Sarah M.', initials: 'SM', rating: 5, text: 'My kitchen drain was completely backed up. They came out same day, cleared it completely, and explained exactly what caused it. Honest pricing — I approved everything before they started.', service: 'Drain Cleaning · Springfield MO' },
@@ -586,7 +561,7 @@ export const REVIEWS = [
 ]
 
 export const TRUST_BADGES = [
-  { icon: 'ri-shield-check-fill', label: 'Licensed & Insured', sub: 'State Certified Plumber' },
+  { icon: 'ri-shield-check-fill', label: 'Licensed & Insured', sub: 'Qualified Local Plumbers' },
   { icon: 'ri-award-fill', label: '10+ Years Experience', sub: 'Proven Track Record' },
   { icon: 'ri-timer-flash-fill', label: '24/7 Emergency Service', sub: 'We Answer Every Call' },
   { icon: 'ri-price-tag-3-fill', label: 'Upfront Pricing', sub: 'No Hidden Fees — Ever' },
@@ -607,7 +582,7 @@ export const FAQS = [
   { q: 'What should I do if a pipe bursts right now?', a: 'First, immediately turn off your main water shutoff valve to stop the flow. Then call us — we dispatch right away. While you wait, move valuables away from the water. Do not wait to call — every minute of water flow increases damage costs.' },
   { q: 'Do you offer same-day service for non-emergencies?', a: 'Yes. For standard plumbing repairs and services, we offer same-day and next-morning appointments in most cases throughout Springfield MO and surrounding areas.' },
   { q: 'How much will it cost? Are your prices fair?', a: 'Every job is different, and we provide a full written estimate after diagnosing the issue — before any work starts. Our prices are competitive and honest. We never inflate emergency pricing, and we never recommend work that is not needed.' },
-  { q: 'Are your plumbers actually licensed and insured?', a: 'Yes. All of our plumbers are licensed by the State of Missouri and carry full liability insurance. You are protected on every job. We also clean up completely after every visit.' },
+  { q: 'Are your plumbers actually licensed and insured?', a: 'Yes. All of our plumbers are licensed and carry full liability insurance. You are protected on every job. We also clean up completely after every visit.' },
   { q: 'Do you serve areas outside of Springfield MO?', a: 'Yes. We serve Springfield and surrounding communities including Nixa, Ozark, Republic, and Battlefield, MO. If you are unsure whether we cover your area, just call — we will tell you right away.' },
 ]
 
@@ -618,6 +593,7 @@ export const CONTACT_INFO = {
   location: '220 S Campbell Avenue, Springfield, MO 65806',
   hours: '24/7 — We Answer Every Call',
 }
+
 export const HERO_COPY = {
   badge: '24/7 Emergency Service · Licensed & Insured · Springfield, MO',
   h1_line1: 'Emergency Plumber',
@@ -683,7 +659,8 @@ export const SECTION_COPY = {
     h2: 'What Springfield Homeowners Say',
     h2_em: 'About Our Service',
     body: 'Do not take our word for it. Here is what real Springfield, MO customers say after we have helped them.',
-    platform: 'Verified Google Reviews · Springfield MO',
+    // ⚠️ Only keep "Verified Google Reviews" if every review above is a real, linkable Google review.
+    platform: 'Customer Reviews · Springfield MO',
   },
   areas: {
     tag: 'Service Coverage',
@@ -702,14 +679,14 @@ export const SECTION_COPY = {
     h2: 'Plumbing Emergency in Springfield MO?',
     h2_em: "Don't Wait — Call Us Right Now.",
     body: 'Every minute of delay means more water damage, more cost, more stress. Our licensed emergency plumber in Springfield MO is standing by — 24/7. Call now and get help fast.',
-   cta_primary: 'CALL NOW — +1 (417) 373-4862',  
+    cta_primary: 'CALL NOW — +1 (417) 373-4862',
     cta_secondary: 'REQUEST EMERGENCY SERVICE',
   },
 }
 
 export const WHY_US_FEATURES = [
   { icon: 'ri-timer-flash-fill', title: '24/7 Emergency Response — We Answer Every Call', desc: 'A real person picks up — not voicemail. Day, night, weekend, holiday. We dispatch immediately to minimize your damage and restore your plumbing FAST.' },
-  { icon: 'ri-shield-check-fill', title: 'Licensed, Insured & Background-Checked', desc: 'Every plumber is State of Missouri licensed, fully insured, and professionally trained. You get a qualified expert — not a handyman. Your home is protected.' },
+  { icon: 'ri-shield-check-fill', title: 'Licensed, Insured & Background-Checked', desc: 'Every plumber is licensed, fully insured, and professionally trained. You get a qualified expert — not a handyman. Your home is protected.' },
   { icon: 'ri-roadster-fill', title: 'Fast Arrival — We Come to You', desc: 'We respond quickly to minimize water damage and restore your plumbing system. Most Springfield locations reached promptly after your call.' },
   { icon: 'ri-price-tag-3-fill', title: 'Upfront Pricing — You Approve It First', desc: 'No surprise charges. No inflated emergency fees. We diagnose the issue, explain everything clearly, give you a written price — and only begin work when YOU say yes.' },
   { icon: 'ri-tools-fill', title: 'Professional Tools — Fixed Right the First Time', desc: 'We arrive fully equipped with professional-grade tools and parts to fix most problems on the first visit — no second trips, no temporary patches.' },
@@ -724,7 +701,7 @@ export const EMERGENCY_ITEMS = [
   { icon: 'ri-recycle-fill', text: 'Sewer backups — cleared, repaired, and sanitized' },
 ]
 
-  export const PROCESS_STEPS = [
+export const PROCESS_STEPS = [
   {
     num: "01",
     icon: "ri-phone-line",
@@ -773,4 +750,4 @@ export const EMERGENCY_ITEMS = [
     gradient: "linear-gradient(135deg, #7b2ff7 0%, #2752f5 100%)",
     accent: "#00e5d4",
   },
-];
+]

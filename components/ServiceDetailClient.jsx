@@ -6,6 +6,7 @@ import CtaBanner from '@/components/CtaBanner'
 import RelatedServices from '@/components/RelatedServices'
 import { SERVICES, CONTACT_INFO } from '@/data/services'
 import { FAQ_SCHEMAS } from '@/lib/seo'
+import { PRICES } from '@/lib/prices'
 
 // ── FIX (service-template cleanup pass): trimmed from all 17 service-area
 // cities down to 5 — the primary city plus the 4 largest/closest areas.
@@ -312,11 +313,11 @@ export default function ServiceDetailClient({ serviceId, h1 }) {
                 </p>
                 <div className="ctags" style={{ flexDirection: 'column', gap: 10, marginBottom: 20 }}>
                   {[
-                    'Burst pipe emergency repair: $200–$600 depending on pipe type and location',
-                    'Overflowing toilet clearing: $150–$300 same visit',
-                    'Sewer backup emergency clearing: $300–$600 for main line',
-                    'Emergency water heater repair: $200–$500 same day',
-                    'Hidden leak emergency location and repair: $300–$800',
+                    `Burst pipe emergency repair: ${PRICES.burstPipe} depending on pipe type and location`,
+                    `Overflowing toilet clearing: ${PRICES.toiletOverflow} same visit`,
+                    `Sewer backup emergency clearing: ${PRICES.sewerBackup} for main line`,
+                    `Emergency water heater repair: ${PRICES.waterHeaterEmergency} same day`,
+                    `Hidden leak emergency location and repair: ${PRICES.hiddenLeakRepair}`,
                   ].map((item, i) => (
                     <span key={i} className="ctag"><i className="ri-check-fill" />{item}</span>
                   ))}
@@ -467,11 +468,11 @@ export default function ServiceDetailClient({ serviceId, h1 }) {
                 </p>
                 <div className="ctags" style={{ flexDirection: 'column', gap: 10, marginBottom: 20 }}>
                   {[
-                    'Simple bathroom drain cleaning (snake): $100–$200',
-                    'Kitchen drain cleaning (snake): $150–$250',
-                    'Stubborn blockage with hydro-jetting: $250–$450',
-                    'Main sewer line drain cleaning: $300–$600',
-                    'Floor drain cleaning: $150–$300',
+                    `Simple bathroom drain cleaning (snake): ${PRICES.drainSnake}`,
+                    `Kitchen drain cleaning (snake): ${PRICES.drainSnake}`,
+                    `Stubborn blockage with hydro-jetting: ${PRICES.hydroJetting}`,
+                    `Main sewer line drain cleaning: ${PRICES.mainLineClean}`,
+                    `Floor drain cleaning: ${PRICES.drainSnake}`,
                   ].map((item, i) => (
                     <span key={i} className="ctag"><i className="ri-check-fill" />{item}</span>
                   ))}
@@ -507,8 +508,8 @@ export default function ServiceDetailClient({ serviceId, h1 }) {
                 <p style={{ marginBottom: 16 }}>
                   A sudden spike in your water bill without a change in usage almost always means
                   a hidden leak somewhere in your plumbing system. A leak dripping at just 1 gallon
-                  per hour costs $80–$120 per year in wasted water. A larger leak at 10 gallons per
-                  hour can add $800–$1,200 to your annual water bill — or more. The most common
+                  per hour costs roughly {PRICES.leakSmallYear} per year in wasted water. A larger leak at 10 gallons per
+                  hour can add roughly {PRICES.leakLargeYear} to your annual water bill — or more. The most common
                   hidden leaks we find in Springfield MO homes are:
                 </p>
                 <div className="ctags" style={{ flexDirection: 'column', gap: 10, marginBottom: 28 }}>
@@ -580,10 +581,9 @@ export default function ServiceDetailClient({ serviceId, h1 }) {
             )}
 
             {/* ── NEW: Visible FAQ accordion — renders for any service with a
-                matching FAQ_SCHEMAS entry (currently emergency and heater).
-                Makes the JSON-LD schema match real page content per Day 11
-                AEO requirements, instead of the schema-only setup that
-                existed before. ── */}
+                matching FAQ_SCHEMAS entry. Makes the JSON-LD schema match
+                real page content per Day 11 AEO requirements, instead of the
+                schema-only setup that existed before. ── */}
             {faqData && faqData.length > 0 && (
               <div className="content-block" style={{ marginTop: 40 }}>
                 <h2 className="sh" style={{ fontSize: 'clamp(20px, 3vw, 28px)', marginBottom: 20 }}>

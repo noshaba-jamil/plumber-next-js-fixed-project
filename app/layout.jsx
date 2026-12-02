@@ -1,10 +1,33 @@
- import { Inter, DM_Serif_Display, Syne } from 'next/font/google'
+// app/layout.jsx
+import { Inter, DM_Serif_Display, Syne } from 'next/font/google'
 import Script from 'next/script'
-import { BASE_METADATA, LOCAL_BUSINESS_SCHEMA, WEBSITE_SCHEMA } from '@/lib/seo'
+import { LOCAL_BUSINESS_SCHEMA, WEBSITE_SCHEMA } from '@/lib/seo'
 import SiteShell from '@/components/SiteShell'
 import '@/styles/global.css'
 
-// ── ALL FONTS via next/font (zero render-blocking) ──
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.springfieldmoplumber.com'
+
+// Fixes the "metadataBase not set" build warning.
+// Intentionally minimal: page-level titles, descriptions and canonicals stay in control.
+export const metadata = {
+  metadataBase: new URL(SITE_URL),
+}
+
+// ── ONE site-wide schema: business + website in a single @graph ──
+// Every other page must only ADD page-specific schema (Service, FAQ, Breadcrumb, Article)
+// and point back to the business with { '@id': `${SITE_URL}/#business` }.
+const { '@context': _businessContext, ...BUSINESS_NODE } = LOCAL_BUSINESS_SCHEMA
+const { '@context': _websiteContext, ...WEBSITE_NODE } = WEBSITE_SCHEMA
+
+const SITE_SCHEMA = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    BUSINESS_NODE,
+    { ...WEBSITE_NODE, publisher: { '@id': `${SITE_URL}/#business` } },
+  ],
+}
+
+// ── FONTS via next/font (no render-blocking requests) ──
 const inter = Inter({
   subsets: ['latin'],
   display: 'swap',
@@ -19,20 +42,16 @@ const dmSerif = DM_Serif_Display({
   variable: '--font-dm-serif',
 })
 
- // AFTER
 const syne = Syne({
   subsets: ['latin'],
-  weight: ['600', '700', '800'],  // ✅ removed 900
+  weight: ['600', '700', '800'],
   display: 'swap',
   variable: '--font-syne',
 })
 
- 
-
 export default function RootLayout({ children }) {
-  const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.springfieldmoplumber.com'
-  const GA_ID    = process.env.NEXT_PUBLIC_GA_ID    || ''
-  const GTM_ID   = process.env.NEXT_PUBLIC_GTM_ID   || ''
+  const GA_ID  = process.env.NEXT_PUBLIC_GA_ID  || ''
+  const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || ''
 
   return (
     <html lang="en" className={`${inter.variable} ${dmSerif.variable} ${syne.variable}`}>
@@ -42,14 +61,16 @@ export default function RootLayout({ children }) {
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <meta name="theme-color" content="#E8321C" />
 
-        {/* ── JSON-LD SCHEMAS ── */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(LOCAL_BUSINESS_SCHEMA) }}
+        {/* ── ICONS: Remixicon is a stylesheet, so it must be a <link>, not a <script> ── */}
+        <link
+          rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
         />
+
+        {/* ── ONE JSON-LD BLOCK: business + website ── */}
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(WEBSITE_SCHEMA) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(SITE_SCHEMA) }}
         />
       </head>
       <body>
@@ -58,7 +79,8 @@ export default function RootLayout({ children }) {
           <noscript>
             <iframe
               src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
-              height="0" width="0"
+              height="0"
+              width="0"
               style={{ display: 'none', visibility: 'hidden' }}
             />
           </noscript>
@@ -66,13 +88,7 @@ export default function RootLayout({ children }) {
 
         <SiteShell>{children}</SiteShell>
 
-        {/* ── REMIXICON — loads after page renders ── */}
-        <Script
-          src="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
-          strategy="lazyOnload"
-        />
-
-        {/* ── THREE.JS — loads after page is interactive ── */}
+        {/* ── THREE.JS (kept for now; move to the homepage hero once HeroCanvas is checked) ── */}
         <Script
           src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
           strategy="afterInteractive"

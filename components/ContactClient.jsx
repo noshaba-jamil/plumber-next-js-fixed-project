@@ -4,22 +4,20 @@ import Link from 'next/link'
 import PageHero from '@/components/PageHero'
 import ContactForm from '@/components/ContactForm'
 import MapEmbed from '@/components/MapEmbed'
-import { SERVICES, CONTACT_INFO } from '@/data/services'
+import { CONTACT_INFO } from '@/data/services'
 import '@/components/Contact.css'
 
-// ── UPDATED: now accepts h1 as a prop instead of hardcoding it. The
-// hardcoded version was "Contact Our Emergency Plumber in Springfield MO" —
-// an exact duplicate of the /emergency-plumber-springfield-mo target page's
-// H1, silently undoing the Day 5 cannibalization fix (PAGE_META.contact.h1
-// was already changed to "Get in Touch — Request Service" in seo.js, but
-// this component never read it). Falls back to the old text only if no
-// prop is passed, so nothing breaks if the route file isn't updated yet. ──
+// Contact page = contact intent only. It must NOT compete with
+// /emergency-plumber-springfield-mo for "emergency plumber" queries, so:
+//  - the 24-link "Services Available" list was removed (it made this page look like a service page)
+//  - the image alt text no longer repeats "Emergency plumber Springfield MO"
+//  - the only "emergency plumber" links left are the two contextual ones pointing at the target page
 export default function ContactClient({ h1 }) {
   return (
     <>
       <PageHero
-        image="\contactus.webp"
-        alt="Emergency plumber Springfield MO contact page"
+        image="/contactus.webp"
+        alt="Contact our Springfield MO plumbing team"
         breadcrumbs={[{ label: 'Home', href: '/' }, { label: 'Contact' }]}
         h1={h1 || 'Get in Touch — Request Service'}
         subtitle="If you need fast and reliable plumbing services, our team is ready to help. Whether you are dealing with a plumbing emergency, clogged drain, water heater problem, or hidden leak, our experienced plumbers are available to provide professional assistance."
@@ -76,42 +74,30 @@ export default function ContactClient({ h1 }) {
                   right away.
                 </p>
                 <a
-  href={CONTACT_INFO.phoneHref}
-  className="btn-gold emerg-btn"
-  style={{
-    fontSize: 'clamp(10px, 2vw, 18px)', // responsive text: min 14px, max 18px
-    padding: '12px 20px',
-    display: 'inline-flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    gap: '8px',          // space between icon and text
-    textAlign: 'center',
-    whiteSpace: 'nowrap', // keep text + icon in one line
-    maxWidth: '100%',     // prevent overflow
-  }}
->
-  <i className="ri-phone-fill" style={{ fontSize: '1em' }} />
-  Call {CONTACT_INFO.phone} Now
-</a>
+                  href={CONTACT_INFO.phoneHref}
+                  className="btn-gold emerg-btn"
+                  style={{
+                    fontSize: 'clamp(10px, 2vw, 18px)',
+                    padding: '12px 20px',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '8px',
+                    textAlign: 'center',
+                    whiteSpace: 'nowrap',
+                    maxWidth: '100%',
+                  }}
+                >
+                  <i className="ri-phone-fill" style={{ fontSize: '1em' }} />
+                  Call {CONTACT_INFO.phone} Now
+                </a>
               </div>
 
-              {/* Services available */}
-              <div className="services-avail-block">
-                <div className="stag" style={{ marginBottom: 12 }}>Services Available</div>
-                <p className="services-avail-desc">
-                  Our plumbers provide a wide range of plumbing services for homes and businesses throughout <strong>Springfield</strong>:
-                </p>
-                {SERVICES.map(s => (
-                  <Link key={s.id} href={s.slug} className="service-avail-item">
-                    <i className="ri-check-line" />{s.name}
-                    <i className="ri-arrow-right-s-line service-avail-arrow" />
-                  </Link>
-                ))}
-              </div>
+              {/* "Services Available" list removed on purpose — all services are already in the main nav. */}
             </div>
 
-            {/* RIGHT — contact form */}
-            <div className="cf-card">
+            {/* RIGHT — contact form (id lets the hero "Free Estimate" button scroll here) */}
+            <div className="cf-card" id="contact-form" style={{ scrollMarginTop: 100 }}>
               <h3>Send Us a Message — We Respond Fast</h3>
               <p>Fill in your details below and we will respond within 30 minutes during business hours. For emergencies — CALL US NOW for immediate dispatch.</p>
               <ContactForm />
