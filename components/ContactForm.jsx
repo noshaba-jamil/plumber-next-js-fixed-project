@@ -5,7 +5,7 @@ import { SERVICES } from '@/data/services'
 import { submitContactForm } from '@/admin/utils/api'
 import '@/components/ContactForm.css'
 
-const INITIAL = { name: '', phone: '', email: '', address: '', service: '', message: '' }
+const INITIAL = { name: '', phone: '', email: '', address: '', service: '', message: '', website: '' }
 
 export default function ContactForm() {
   const [form, setForm]           = useState(INITIAL)
@@ -49,7 +49,7 @@ export default function ContactForm() {
       setApiError(
         err.response?.data?.message ||
         err.response?.data?.error ||
-        'Failed to send message. Please call us directly at (417) 000-0000.'
+        'Failed to send message. Please call us directly at (417) 373-4862.'
       )
     } finally {
       setLoading(false)
@@ -78,6 +78,12 @@ export default function ContactForm() {
         </div>
       )}
 
+      {/* Spam trap: hidden from people, filled in by bots */}
+      <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px' }}>
+        <input name="website" type="text" tabIndex={-1} autoComplete="off"
+          value={form.website} onChange={handleChange} />
+      </div>
+
       <div className="frow">
         <div className="fgroup">
           <label>Full Name *</label>
@@ -96,7 +102,7 @@ export default function ContactForm() {
       </div>
 
       <div className="fgroup">
-        <label>Email Address</label>
+        <label>Email Address (optional)</label>
         <input name="email" type="email" placeholder="john@example.com"
           value={form.email} onChange={handleChange} />
       </div>
@@ -130,7 +136,7 @@ export default function ContactForm() {
   className="btn-primary submit-btn"
   disabled={loading}
   style={{
-    fontSize: 'clamp(8px, 1vw, 14px)', // ✅ scales nicely, stops overflowing
+    fontSize: '14px',
     maxWidth: '100%',
     minWidth: '150px',
     padding: '12px 16px',
