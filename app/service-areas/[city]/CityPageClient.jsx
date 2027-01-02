@@ -20,7 +20,7 @@ import Link from 'next/link'
   { name: 'Slab Leak Repair',                 slug: '/slab-leak-repair-springfield-mo',                       icon: 'ri-home-gear-fill' },
   { name: 'Sump Pump Installation & Repair',  slug: '/sump-pump-installation-springfield-mo',                 icon: 'ri-rainy-fill' },
   { name: 'Toilet Repair & Installation',     slug: '/toilet-repair-installation-springfield-mo',             icon: 'ri-checkbox-blank-circle-fill' },
-  { name: 'Faucet & Fixture Installation',    slug: '/faucet-fixture-installation-springfield-mo',            icon: 'ri-shower-fill' },
+  { name: 'Faucet & Fixture Installation',    slug: '/faucet-fixture-installation-springfield-mo',            icon: 'ri-drop-fill' },
   { name: 'Garbage Disposal Repair',          slug: '/garbage-disposal-repair-springfield-mo',                icon: 'ri-delete-bin-5-fill' },
   { name: 'Backflow Testing & Certification', slug: '/backflow-testing-springfield-mo',                       icon: 'ri-shield-check-line' },
   { name: 'Frozen Pipe Repair',               slug: '/frozen-pipe-repair-springfield-mo',                     icon: 'ri-snowy-fill' },

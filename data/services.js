@@ -382,7 +382,7 @@ export const SERVICES = [
     slug: '/faucet-fixture-installation-springfield-mo',
     name: 'Faucet & Fixture Installation',
     shortName: 'Faucet & Fixture',
-    icon: 'ri-shower-fill',
+    icon: 'ri-drop-fill',
     h1: 'Faucet & Fixture Installation Springfield MO',
     tagline: 'Kitchen, bathroom & outdoor fixtures — same-day service',
     desc: 'Upgrading a dated faucet or finishing a remodel — proper connection and leak-free operation, every time.',

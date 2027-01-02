@@ -16,6 +16,7 @@
   color: rgba(255,255,255,0.04);
   position: absolute; top: 195px; right: 18px; line-height: 1;
 }
+.svc-num::before { content: attr(data-num); }
 .svc-icon {
   width: 50px; height: 50px; border-radius: var(--r);
   background: rgba(232,50,28,0.15);

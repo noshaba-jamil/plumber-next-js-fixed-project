@@ -7,8 +7,9 @@ import { useEffect, useRef } from 'react'
 // (~600 KB) on every page, whether or not the page had a 3D hero, and
 // HeroCanvas polled for window.THREE every 50ms until it appeared.
 // Now: this component loads three.js itself, only when it is actually
-// mounted, only after the browser is idle, and skips the load entirely for
-// reduced-motion and data-saver visitors.
+// mounted and visible, only after the visitor first moves the mouse, scrolls,
+// taps or presses a key, and skips the load entirely for reduced-motion and
+// data-saver visitors. Starting during page load blocked the page for ~0.7 s.
 //
 // Pinned to r128 on purpose. The light intensities below were tuned for that
 // release; r155+ changed light units and would visibly change the scene.
@@ -31,6 +32,16 @@ function loadThree() {
     })
   }
   return threePromise
+}
+
+const START_EVENTS = ['pointermove', 'pointerdown', 'scroll', 'keydown']
+
+// Runs cb once, after the visitor's first interaction. Returns a cancel function.
+function onFirstInteraction(cb) {
+  const stop = () => START_EVENTS.forEach(e => window.removeEventListener(e, run))
+  const run = () => { stop(); cb() }
+  START_EVENTS.forEach(e => window.addEventListener(e, run, { passive: true }))
+  return stop
 }
 
 function whenIdle(cb) {
@@ -167,15 +178,21 @@ export default function HeroCanvas() {
 
     let cancelled = false
     let teardown = null
+    let cancelIdle = () => {}
 
-    const cancelIdle = whenIdle(() => {
-      loadThree()
-        .then(THREE => { if (!cancelled) teardown = startScene(THREE, canvas) })
-        .catch(() => {})
+    const cancelInteraction = onFirstInteraction(() => {
+      // The hero panel is hidden on small screens: do not download anything there.
+      if (!canvas.offsetWidth) return
+      cancelIdle = whenIdle(() => {
+        loadThree()
+          .then(THREE => { if (!cancelled) teardown = startScene(THREE, canvas) })
+          .catch(() => {})
+      })
     })
 
     return () => {
       cancelled = true
+      cancelInteraction()
       cancelIdle()
       teardown?.()
     }

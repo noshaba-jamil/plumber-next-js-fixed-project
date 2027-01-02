@@ -64,7 +64,7 @@
 #nav.scrolled .nav-phone { color: var(--navy); }
 .nav-phone i { font-size: 14px; color: var(--amber); }
 .nav-btn {
-  background: var(--red);
+  background: var(--red2);
   color: #fff; padding: 10px 22px;
   border-radius: var(--r);
   font-family: 'Syne', sans-serif; font-weight: 800;
@@ -72,7 +72,7 @@
   transition: var(--t); box-shadow: var(--glow-red);
   white-space: nowrap;
 }
-.nav-btn:hover { background: var(--red2); transform: translateY(-1px); }
+.nav-btn:hover { background: #A8200B; transform: translateY(-1px); }
 
 /* HAMBURGER */
 .hamburger {

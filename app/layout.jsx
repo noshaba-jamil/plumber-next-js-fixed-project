@@ -61,11 +61,7 @@ export default function RootLayout({ children }) {
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <meta name="theme-color" content="#E8321C" />
 
-        {/* ── ICONS: Remixicon is a stylesheet, so it must be a <link>, not a <script> ── */}
-        <link
-          rel="stylesheet"
-          href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
-        />
+        {/* Icons: the remixicon package is imported once in styles/global.css */}
 
         {/* ── ONE JSON-LD BLOCK: business + website ── */}
         <script
@@ -87,12 +83,6 @@ export default function RootLayout({ children }) {
         )}
 
         <SiteShell>{children}</SiteShell>
-
-        {/* ── THREE.JS (kept for now; move to the homepage hero once HeroCanvas is checked) ── */}
-        <Script
-          src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
-          strategy="afterInteractive"
-        />
 
         {/* ── GTM ── */}
         {GTM_ID && (
