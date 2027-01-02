@@ -189,7 +189,7 @@ export default function CityPageClient({ city, citySlug }) {
             </h1>
 
             <p style={{ fontSize: 18, color: 'rgba(255,255,255,0.82)', lineHeight: 1.7, maxWidth: 620, marginBottom: 36 }}>
-              Licensed plumber serving {city.name}, MO ({city.zip}) with 24/7 emergency response — no voicemail, no hold times. Fast dispatch, upfront pricing, no hidden fees. Have an urgent issue right now? Contact our <Link href="/emergency-plumber-springfield-mo" style={{ color: 'var(--gold)', textDecoration: 'underline' }}>emergency plumber</Link>.
+              Local plumber serving {city.name}, MO ({city.zip}) with 24/7 emergency response — no voicemail, no hold times. Fast dispatch, upfront pricing, no hidden fees. Have an urgent issue right now? Contact our <Link href="/emergency-plumber-springfield-mo" style={{ color: 'var(--gold)', textDecoration: 'underline' }}>emergency plumber</Link>.
             </p>
 
             <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>
@@ -203,7 +203,7 @@ export default function CityPageClient({ city, citySlug }) {
 
             {/* Trust badges */}
             <div style={{ display: 'flex', gap: 24, marginTop: 36, flexWrap: 'wrap' }}>
-              {['Licensed & Insured', '24/7 Emergency', 'Upfront Pricing'].map(badge => (
+              {['Written Estimates', '24/7 Emergency', 'Upfront Pricing'].map(badge => (
                 <span key={badge} style={{ display: 'flex', alignItems: 'center', gap: 7, fontSize: 13, color: 'rgba(255,255,255,0.75)', fontWeight: 600 }}>
                   <i className="ri-shield-check-fill" style={{ color: 'var(--gold)', fontSize: 15 }} />{badge}
                 </span>
@@ -444,8 +444,7 @@ export default function CityPageClient({ city, citySlug }) {
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(240px, 100%), 1fr))', gap: 20, marginTop: 44 }}>
             {[
-              { icon: 'ri-time-fill',                 title: '24/7 Real Person Answers',   desc: 'No voicemail, no hold music. A licensed dispatcher picks up every call — day or night — and sends a plumber immediately.' },
-              { icon: 'ri-shield-check-fill',         title: 'Licensed & Insured',          desc: 'Every technician is licensed, insured and background-checked. Your home is fully protected.' },
+              { icon: 'ri-time-fill',                 title: '24/7 Real Person Answers',   desc: 'No voicemail, no hold music. A real person picks up every call — day or night — and sends a plumber immediately.' },
               { icon: 'ri-money-dollar-circle-fill',  title: 'Upfront Pricing',             desc: 'We diagnose, explain, and give you a written price before starting any work. No hidden fees, no surprise charges.' },
               { icon: 'ri-tools-fill',                title: 'Fixed Right First Visit',     desc: 'Our trucks arrive stocked with common parts. We fix most problems on the first visit — no second trips, no delays.' },
             ].map(item => (
@@ -471,7 +470,7 @@ export default function CityPageClient({ city, citySlug }) {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(200px, 100%), 1fr))', gap: 20, marginTop: 44 }}>
             {[
               { step: '1', title: 'Contact Us',         desc: 'Call or request service online and tell us what\'s happening — no automated menus.' },
-              { step: '2', title: 'Diagnose the Issue',  desc: 'A licensed plumber evaluates the problem on-site and confirms the actual cause.' },
+              { step: '2', title: 'Diagnose the Issue',  desc: 'A plumber evaluates the problem on-site and confirms the actual cause.' },
               { step: '3', title: 'Explain Your Options', desc: 'You get a clear, written explanation of the repair and the price before we start.' },
               { step: '4', title: 'Complete the Work',    desc: 'We perform the agreed-upon repair using stocked parts whenever possible.' },
               { step: '5', title: 'Verify the Fix',       desc: 'We test the system before we leave to confirm the issue is fully resolved.' },
@@ -567,7 +566,7 @@ export default function CityPageClient({ city, citySlug }) {
             Need a Plumber in <span style={{ color: 'var(--gold)' }}>{city.name}, MO?</span>
           </h2>
           <p style={{ fontSize: 17, color: 'rgba(255,255,255,0.75)', maxWidth: 520, margin: '0 auto 32px' }}>
-            Licensed, insured, and available 24/7. Call now and get a real person — not voicemail.
+            Available 24/7. Call now and get a real person — not voicemail.
           </p>
           <div style={{ display: 'flex', gap: 14, justifyContent: 'center', flexWrap: 'wrap' }}>
             <a href="tel:+14173734862" className="btn-primary" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, fontSize: 16 }}>

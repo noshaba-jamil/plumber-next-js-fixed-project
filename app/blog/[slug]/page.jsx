@@ -32,7 +32,7 @@ const HOWTO_SCHEMA = {
       { name: 'Test Each Toilet with Food Dye', text: 'Add a few drops of food dye to each toilet tank. If color appears in the bowl without flushing, the flapper valve is leaking — wasting up to 200 gallons per day.' },
       { name: 'Inspect Faucets and Supply Lines', text: 'Check every faucet and the supply lines under sinks. A faucet dripping once per second wastes 3,000+ gallons per year.' },
       { name: 'Check the Water Softener', text: 'If your home has a water softener, check the brine tank for low salt and listen for continuous cycling. A stuck regeneration valve can waste thousands of gallons.' },
-      { name: 'Call a Plumber for Hidden Leaks', text: 'If the meter still moves and no visible source is found, call a licensed Springfield MO plumber for thermal imaging and acoustic leak detection.' },
+      { name: 'Call a Plumber for Hidden Leaks', text: 'If the meter still moves and no visible source is found, call a Springfield MO plumber for thermal imaging and acoustic leak detection.' },
     ],
   },
   'how-to-shut-off-water-springfield-mo': {
@@ -45,7 +45,7 @@ const HOWTO_SCHEMA = {
       { name: 'Turn the Valve Clockwise to Close', text: 'Turn clockwise (righty-tighty) until it stops. Gate valves require multiple full turns. Ball valves turn 90 degrees — handle perpendicular to pipe means water is off.' },
       { name: 'Open a Faucet to Release Pressure', text: 'Open the lowest faucet in the house to release remaining water pressure in the pipes. This prevents damage and confirms the water is fully shut off.' },
       { name: 'Shut Off the Water Heater', text: 'Turn off your water heater after shutting off the main supply. Gas: set to pilot mode. Electric: flip the breaker. Running a water heater empty damages the heating elements.' },
-      { name: 'Call a Licensed Springfield MO Plumber', text: 'Call (417) 373-4862 immediately. The sooner a licensed plumber arrives, the less secondary water damage occurs.' },
+      { name: 'Call a Springfield MO Plumber', text: 'Call (417) 373-4862 immediately. The sooner a plumber arrives, the less secondary water damage occurs.' },
     ],
   },
   'water-heater-making-noise-springfield-mo': {
@@ -163,7 +163,7 @@ const HOWTO_SCHEMA = {
       { name: 'Check the Thermostat Setting', text: 'Confirm thermostat is set 120–140°F. Too low is the simplest cause of lukewarm water.' },
       { name: 'Inspect for Rust, Corrosion, or Leaks', text: 'Rust-colored water, corrosion on the tank, or moisture at the base mean the tank needs replacement.' },
       { name: 'Apply the Repair vs Replace Decision', text: 'Repair if under 8 years old with one failed component. Replace if 10+ years old, corroded, leaking, or repair cost exceeds 50% of replacement.' },
-      { name: 'Call a Licensed Plumber', text: 'If basic checks do not resolve the issue, call (417) 373-4862 for a written estimate before any repair begins.' },
+      { name: 'Call a Plumber', text: 'If basic checks do not resolve the issue, call (417) 373-4862 for a written estimate before any repair begins.' },
     ],
   },
   'sewer-line-repair-vs-replacement-springfield-mo': {
@@ -217,7 +217,7 @@ const HOWTO_SCHEMA = {
       { name: 'Turn Off the Water Heater', text: 'Gas heaters: set to pilot. Electric heaters: flip the breaker. Never run a water heater with the supply off.' },
       { name: 'Open Faucets to Release Pipe Pressure', text: 'Open the lowest faucet in the home. This drains remaining water and confirms the main is fully off.' },
       { name: 'Document All Water Damage', text: 'Photograph and video all damage before touching anything. Critical for your homeowner insurance claim.' },
-      { name: 'Call a Licensed Nixa MO Plumber', text: 'Call (417) 373-4862 immediately. Our licensed plumbers serve all of Nixa and Christian County with same-day emergency response.' },
+      { name: 'Call a Nixa MO Plumber', text: 'Call (417) 373-4862 immediately. Our plumbers serve all of Nixa and Christian County with same-day emergency response.' },
     ],
   },
   // ── NEW: DAY 2 ──
@@ -231,7 +231,7 @@ const HOWTO_SCHEMA = {
       { name: 'Turn Off the Water Heater', text: 'Gas heaters: turn the thermostat dial to Pilot. Electric heaters: flip the breaker at the panel. Running a water heater without a water supply burns out heating elements within minutes.' },
       { name: 'Open the Lowest Faucet in the Home', text: 'Open a basement or ground-floor faucet to release remaining pressure in the pipes. This limits further leaking and confirms the main shutoff is fully closed.' },
       { name: 'Photograph and Video All Damage', text: 'Before touching or cleaning anything, document every area of water damage from multiple angles. This is essential for filing a homeowner insurance claim.' },
-      { name: 'Call (417) 373-4862 Immediately', text: 'Our licensed plumbers serve all of Ozark MO and Christian County. We dispatch immediately and aim to reach Ozark addresses within 30–40 minutes via US-65.' },
+      { name: 'Call (417) 373-4862 Immediately', text: 'Our plumbers serve all of Ozark MO and Christian County. We dispatch immediately and aim to reach Ozark addresses within 30–40 minutes via US-65.' },
     ],
   },
   // ── DAY 3 ──
@@ -245,7 +245,7 @@ const HOWTO_SCHEMA = {
       { name: 'Turn Off the Water Heater', text: 'Gas heaters: turn the thermostat to Pilot. Electric heaters: flip the breaker at the panel. Running a water heater without a water supply burns out the heating elements within minutes.' },
       { name: 'Open the Lowest Faucet in the Home', text: 'Open a basement or ground-floor faucet to release remaining pressure in the pipes. This reduces further leaking and confirms the main shutoff is fully closed.' },
       { name: 'Document All Water Damage Before Cleanup', text: 'Photograph and video every area of water damage from multiple angles before touching anything. This documentation is required for your homeowner insurance claim.' },
-      { name: 'Call (417) 373-4862 Immediately', text: 'Our licensed plumbers serve all of Republic MO and Greene County. We dispatch immediately and reach Republic addresses within 20–30 minutes via US-60 West.' },
+      { name: 'Call (417) 373-4862 Immediately', text: 'Our plumbers serve all of Republic MO and Greene County. We dispatch immediately and reach Republic addresses within 20–30 minutes via US-60 West.' },
     ],
   },
   // ── DAY 4 ──
@@ -259,7 +259,7 @@ const HOWTO_SCHEMA = {
       { name: 'Turn Off the Water Heater', text: 'Gas heaters: turn the thermostat to Pilot. Electric heaters: flip the breaker at the panel. Tankless units: power off at the breaker. Never run a water heater without water supply.' },
       { name: 'Open the Lowest Faucet in the Home', text: 'Open a ground-floor or basement faucet to release remaining pipe pressure. This limits further leaking and confirms the main shutoff is fully closed.' },
       { name: 'Document All Water Damage', text: 'Photograph and video every area of water damage before touching or cleaning anything. This is required for your homeowner insurance claim and should not be skipped even in a panic.' },
-      { name: 'Call (417) 373-4862 Immediately', text: 'Our licensed plumbers serve all of Battlefield MO and southern Greene County. We dispatch immediately and reach Battlefield addresses within 15–25 minutes — one of our closest service areas.' },
+      { name: 'Call (417) 373-4862 Immediately', text: 'Our plumbers serve all of Battlefield MO and southern Greene County. We dispatch immediately and reach Battlefield addresses within 15–25 minutes — one of our closest service areas.' },
     ],
   },
 }
@@ -274,7 +274,7 @@ const FAQ_SCHEMA = {
   'how-to-shut-off-water-springfield-mo': [
     { q: 'Where is the main water shutoff valve in a Springfield MO home?', a: 'In most Springfield MO homes, the main shutoff valve is in the basement near the front foundation wall, in the crawlspace near where the water line enters, or in a utility or mechanical room. Older homes may have it near the water meter outside near the street.' },
     { q: 'How do I shut off water to just one toilet or sink without turning off the whole house?', a: 'Every toilet has a supply stop valve on the wall or floor behind it — turn it clockwise to close. Sinks have stop valves under the cabinet on the supply lines. Water heaters have a dedicated cold supply shutoff valve above or near the unit.' },
-    { q: 'What should I do after shutting off the main water in an emergency?', a: 'After shutting off the main valve: turn off the water heater, open faucets to drain remaining pipe pressure, photograph all damage for insurance, and call a licensed emergency plumber at (417) 373-4862 immediately.' },
+    { q: 'What should I do after shutting off the main water in an emergency?', a: 'After shutting off the main valve: turn off the water heater, open faucets to drain remaining pipe pressure, photograph all damage for insurance, and call an emergency plumber at (417) 373-4862 immediately.' },
   ],
   'sewer-backup-warning-signs-springfield-mo': [
     { q: 'What is the first sign of a sewer backup in Springfield MO?', a: 'The earliest sign is usually multiple slow drains throughout the house occurring at the same time — especially in lower-level fixtures. A single slow drain is typically a local clog; multiple simultaneous slow drains indicate a main sewer line problem.' },
@@ -285,7 +285,7 @@ const FAQ_SCHEMA = {
   'tankless-vs-tank-water-heater-springfield-mo': [
     { q: 'How much does a tankless water heater cost to install in Springfield MO?', a: 'Tankless water heater installation in Springfield MO typically costs $1,500–$3,500 fully installed, depending on unit type and whether gas line upgrades are needed. Tank water heaters run $700–$1,400 installed.' },
     { q: 'Is a tankless water heater worth it in Springfield MO?', a: 'For most Springfield MO households planning to stay 5+ years, yes. Tankless units last 20+ years vs 10–12 for tanks, save 20–30% on water heating costs, and never run out of hot water. The higher upfront cost is typically recovered within 5–8 years.' },
-    { q: 'Can my Springfield MO home support a tankless water heater?', a: 'Most Springfield MO homes can support a tankless unit, but gas models may require upgrading the gas line and electric models require adequate amperage. A licensed plumber can assess your home in a free consultation.' },
+    { q: 'Can my Springfield MO home support a tankless water heater?', a: 'Most Springfield MO homes can support a tankless unit, but gas models may require upgrading the gas line and electric models require adequate amperage. A plumber can assess your home in a free consultation.' },
     { q: 'What is the lifespan difference between tankless and tank water heaters?', a: 'Tank water heaters in Springfield MO typically last 8–12 years. Tankless water heaters last 20+ years with annual descaling maintenance.' },
   ],
   'plumbing-cost-springfield-mo-2026': [
@@ -366,37 +366,37 @@ const FAQ_SCHEMA = {
   ],
   // ── NEW: DAY 1 ──
   'plumber-nixa-mo': [
-    { q: 'How fast can a plumber reach Nixa MO in an emergency?', a: 'Our licensed plumbers can reach most Nixa MO addresses within 30–45 minutes from the Springfield service hub via US-160. Call (417) 373-4862 the moment an emergency starts — every minute reduces the damage.' },
-    { q: 'What plumbing services are available in Nixa MO?', a: 'We provide full residential plumbing services in Nixa MO including emergency leak repair, burst pipe repair, drain cleaning, water heater repair and replacement, sewer line inspection and repair, leak detection, toilet repair, and sump pump service. All work is performed by licensed plumbers.' },
+    { q: 'How fast can a plumber reach Nixa MO in an emergency?', a: 'Our plumbers can reach most Nixa MO addresses within 30–45 minutes from the Springfield service hub via US-160. Call (417) 373-4862 the moment an emergency starts — every minute reduces the damage.' },
+    { q: 'What plumbing services are available in Nixa MO?', a: 'We provide full residential plumbing services in Nixa MO including emergency leak repair, burst pipe repair, drain cleaning, water heater repair and replacement, sewer line inspection and repair, leak detection, toilet repair, and sump pump service. All work is performed by our plumbers.' },
     { q: 'Is there a call-out fee for plumbers in Nixa MO?', a: 'We charge $0 call-out fees for Nixa MO service calls. You only pay for the work performed. All pricing is provided in writing before any work begins.' },
     { q: 'Do Nixa MO homes have specific plumbing problems?', a: 'Yes. Nixa MO homes in Christian County sit on clay-heavy soil similar to Springfield, which stresses sewer lines and causes root intrusion. Nixa also has older subdivisions with galvanized steel supply pipes that corrode from the inside, reducing water pressure over time. Homes built before 2000 in Nixa should have their supply lines inspected.' },
     { q: 'What does a plumber cost in Nixa MO?', a: 'Plumbing costs in Nixa MO match Springfield MO market rates: drain cleaning $150–$300, water heater replacement $800–$2,000, leak detection $200–$500, emergency service $300–$800 depending on complexity. Always get a written estimate before approving any work.' },
-    { q: 'Do you need a permit for plumbing work in Nixa MO?', a: 'Yes. Nixa MO requires plumbing permits for new installations, water heater replacements, and sewer line work. The City of Nixa Building Department issues permits. Our licensed plumbers handle all permit applications as part of the job — you do not need to file separately.' },
+    { q: 'Do you need a permit for plumbing work in Nixa MO?', a: 'Yes. Nixa MO requires plumbing permits for new installations, water heater replacements, and sewer line work. The City of Nixa Building Department issues permits. Our plumbers handle all permit applications as part of the job — you do not need to file separately.' },
   ],
   // ── NEW: DAY 2 ──
   'plumber-ozark-mo': [
-    { q: 'How fast can a plumber reach Ozark MO in an emergency?', a: 'Our licensed plumbers reach most Ozark MO addresses within 30–40 minutes from the Springfield service hub via US-65 South. Ozark is approximately 15 miles south of Springfield, making it one of our fastest response routes. Call (417) 373-4862 the moment the emergency starts — the sooner you call, the less damage occurs.' },
+    { q: 'How fast can a plumber reach Ozark MO in an emergency?', a: 'Our plumbers reach most Ozark MO addresses within 30–40 minutes from the Springfield service hub via US-65 South. Ozark is approximately 15 miles south of Springfield, making it one of our fastest response routes. Call (417) 373-4862 the moment the emergency starts — the sooner you call, the less damage occurs.' },
     { q: 'What are the most common plumbing problems in Ozark MO homes?', a: 'Ozark MO sits on Ozark plateau clay-heavy soil which stresses sewer lines and causes tree root intrusion over time. The James River corridor creates high water table conditions in some Ozark neighborhoods, increasing the risk of sump pump failures and basement flooding. Older Ozark homes with galvanized steel supply pipes also experience progressive water pressure loss as the interior of the pipe corrodes.' },
     { q: 'Is there a call-out fee for plumbers serving Ozark MO?', a: 'No. We charge $0 call-out fees for all Ozark MO service calls. You only pay for the work performed, and all pricing is provided in a written estimate before any work begins.' },
-    { q: 'Do you need a plumbing permit in Ozark MO?', a: 'Yes. The City of Ozark Building Department requires permits for water heater replacements, sewer line repairs, new plumbing installations, and gas line work. Our licensed plumbers handle all permit applications as part of every job — you do not need to visit City Hall or file separately.' },
+    { q: 'Do you need a plumbing permit in Ozark MO?', a: 'Yes. The City of Ozark Building Department requires permits for water heater replacements, sewer line repairs, new plumbing installations, and gas line work. Our plumbers handle all permit applications as part of every job — you do not need to visit City Hall or file separately.' },
     { q: 'What does a plumber cost in Ozark MO?', a: 'Plumbing costs in Ozark MO follow Springfield MO regional market rates: drain cleaning $150–$300, water heater replacement $800–$2,000, leak detection $200–$500, sewer camera inspection $200–$400, emergency pipe repair $300–$800. All jobs receive a written estimate before any work begins.' },
     { q: 'Does the James River affect plumbing in Ozark MO homes?', a: 'Yes, indirectly. Neighborhoods near the James River in Ozark MO have higher water table conditions which puts additional hydrostatic pressure on basement walls, floor drains, and sump pump systems. Sump pump failures in these areas can lead to rapid basement flooding. We recommend annual sump pump inspections for all Ozark MO homes near the James River corridor.' },
   ],
   // ── DAY 3 ──
   'plumber-republic-mo': [
-    { q: 'How fast can a plumber reach Republic MO in an emergency?', a: 'Our licensed plumbers reach most Republic MO addresses within 20–30 minutes from the Springfield service hub via US-60 West. Republic is approximately 10 miles west of Springfield, making it one of our shortest response routes. Call (417) 373-4862 the moment an emergency starts.' },
+    { q: 'How fast can a plumber reach Republic MO in an emergency?', a: 'Our plumbers reach most Republic MO addresses within 20–30 minutes from the Springfield service hub via US-60 West. Republic is approximately 10 miles west of Springfield, making it one of our shortest response routes. Call (417) 373-4862 the moment an emergency starts.' },
     { q: 'What are the most common plumbing problems in Republic MO homes?', a: 'Republic MO has a large inventory of homes built in the 1990s and early 2000s with water heaters now approaching or past end of life. Greene County clay-heavy soil causes sewer line root intrusion in established neighborhoods. Hard water from the Greene County water supply accelerates sediment buildup in water heater tanks.' },
     { q: 'Is there a call-out fee for plumbers serving Republic MO?', a: 'No. We charge $0 call-out fees for all Republic MO service calls. You only pay for the work performed, and all pricing is provided in a written estimate before any work begins.' },
-    { q: 'Do you need a plumbing permit in Republic MO?', a: 'Yes. The City of Republic Building Department requires permits for water heater replacements, sewer line repairs, new plumbing installations, and gas line work. Our licensed plumbers handle all permit applications as part of every job — you do not need to file separately or visit City Hall.' },
+    { q: 'Do you need a plumbing permit in Republic MO?', a: 'Yes. The City of Republic Building Department requires permits for water heater replacements, sewer line repairs, new plumbing installations, and gas line work. Our plumbers handle all permit applications as part of every job — you do not need to file separately or visit City Hall.' },
     { q: 'What does a plumber cost in Republic MO?', a: 'Plumbing costs in Republic MO follow the Springfield MO regional market: drain cleaning $150–$300, water heater replacement $800–$2,000, leak detection $200–$500, sewer camera inspection $200–$400, emergency pipe repair $300–$800. All jobs receive a written estimate before work begins.' },
     { q: 'Does Republic MO have its own water utility or use Springfield?', a: 'Republic MO has its own water distribution system maintained by the City of Republic Public Works — separate from Springfield City Utilities. If you experience low pressure or discolored water neighborhood-wide, contact Republic Public Works before calling a plumber. If only your home is affected, the cause is inside your property.' },
   ],
   // ── DAY 4 ──
   'plumber-battlefield-mo': [
-    { q: 'How fast can a plumber reach Battlefield MO in an emergency?', a: 'Our licensed plumbers reach most Battlefield MO addresses within 15–25 minutes from Springfield — Battlefield is one of our closest service areas, located directly south of Springfield along Republic Road and Farm Road 182. Call (417) 373-4862 the moment an emergency starts.' },
+    { q: 'How fast can a plumber reach Battlefield MO in an emergency?', a: 'Our plumbers reach most Battlefield MO addresses within 15–25 minutes from Springfield — Battlefield is one of our closest service areas, located directly south of Springfield along Republic Road and Farm Road 182. Call (417) 373-4862 the moment an emergency starts.' },
     { q: 'What are the most common plumbing problems in Battlefield MO homes?', a: 'Battlefield MO is a newer community with homes predominantly built from the mid-2000s through the present. Common issues include tankless water heater descaling needs, pressure regulator failures in homes now 10–15 years old, and irrigation system leaks from freeze-thaw cycles. Larger lots also mean longer underground water line runs with more exposure to soil movement.' },
     { q: 'Is there a call-out fee for plumbers in Battlefield MO?', a: 'No. We charge $0 call-out fees for all Battlefield MO service calls. You only pay for the work performed. All pricing is provided in writing before any work begins.' },
-    { q: 'Do you need a plumbing permit in Battlefield MO?', a: 'Yes. The City of Battlefield requires permits for water heater replacements, sewer line repairs, new plumbing installations, and gas line work. Our licensed plumbers handle all permit applications as part of every job.' },
+    { q: 'Do you need a plumbing permit in Battlefield MO?', a: 'Yes. The City of Battlefield requires permits for water heater replacements, sewer line repairs, new plumbing installations, and gas line work. Our plumbers handle all permit applications as part of every job.' },
     { q: 'What does a plumber cost in Battlefield MO?', a: 'Plumbing costs in Battlefield MO match Springfield MO regional rates: drain cleaning $150–$300, water heater replacement $800–$2,000, tankless descaling $150–$250, leak detection $200–$500, emergency pipe repair $300–$800. All jobs receive a written estimate before work begins.' },
     { q: 'Do Battlefield MO homes need tankless water heater descaling?', a: 'Yes. Many Battlefield MO homes built after 2005 have tankless water heaters that require annual descaling to remove mineral buildup from the heat exchanger. Greene County hard water accelerates this buildup. A tankless unit that has never been descaled loses efficiency and eventually fails. Annual descaling costs $150–$250 and extends unit life significantly.' },
   ],
@@ -604,9 +604,9 @@ const POST_CONTENT = {
     intro: `When a pipe bursts or a fitting fails — the single most important thing you can do in the first 60 seconds is shut off the water. Every Springfield MO homeowner should know exactly where their main shutoff valve is and how to use it before an emergency ever happens. This guide covers every shutoff valve in your home, step by step.`,
     sections: [
       { h2: 'Where Is the Main Water Shut-Off Valve in a Springfield MO Home?', content: `In Springfield MO homes, the main shutoff valve is most commonly located:\n\n• **Basement** — near the front foundation wall, where the water line enters the house\n• **Crawlspace** — near the water line entry point\n• **Utility or mechanical room** — near the water heater or pressure tank\n• **Outside** — near the water meter at the street\n\nGate valves (round handle) require multiple clockwise turns to close. Ball valves (lever handle) close with a 90-degree turn — handle perpendicular to the pipe means water is off.` },
-      { h2: 'How to Shut Off Water Step by Step', content: `**Step 1 — Locate Your Main Water Shutoff Valve**\nCheck the basement near the front wall first. If not found, look in the crawlspace or utility room.\n\n**Step 2 — Turn the Valve Clockwise (Righty-Tighty)**\nGate valves: turn clockwise until it stops. Ball valves: turn lever 90 degrees so it is perpendicular to the pipe.\n\n**Step 3 — Open a Faucet to Release Pressure**\nOpen the lowest faucet in the house to drain remaining water pressure from the pipes.\n\n**Step 4 — Call a Licensed Springfield MO Plumber**\nCall (417) 373-4862 immediately. The faster we arrive, the less secondary water damage you will have.` },
+      { h2: 'How to Shut Off Water Step by Step', content: `**Step 1 — Locate Your Main Water Shutoff Valve**\nCheck the basement near the front wall first. If not found, look in the crawlspace or utility room.\n\n**Step 2 — Turn the Valve Clockwise (Righty-Tighty)**\nGate valves: turn clockwise until it stops. Ball valves: turn lever 90 degrees so it is perpendicular to the pipe.\n\n**Step 3 — Open a Faucet to Release Pressure**\nOpen the lowest faucet in the house to drain remaining water pressure from the pipes.\n\n**Step 4 — Call a Springfield MO Plumber**\nCall (417) 373-4862 immediately. The faster we arrive, the less secondary water damage you will have.` },
       { h2: 'How to Shut Off Water to Individual Fixtures', content: `**Shutting Off Water to a Toilet**\nLook behind and below the toilet for a small oval handle on the wall or floor. Turn it clockwise until it stops.\n\n**Shutting Off Water to a Sink**\nUnder every sink are two supply lines (hot and cold) with stop valves where they meet the wall. Turn both clockwise.\n\n**Shutting Off Water to a Water Heater**\nThe cold water supply line entering the top of the water heater has a shutoff valve. Turn it clockwise to stop cold water without shutting off the whole house.` },
-      { h2: 'What to Do After Shutting Off Water', content: `1. Turn off the water heater (pilot mode for gas, breaker for electric)\n2. Open all faucets to drain remaining pipe pressure\n3. Photograph and video all water damage before cleanup\n4. Call your insurance company if damage is significant\n5. Call a licensed Springfield MO plumber at (417) 373-4862\n\nDo not turn the water back on until the plumber has diagnosed and repaired the cause.` },
+      { h2: 'What to Do After Shutting Off Water', content: `1. Turn off the water heater (pilot mode for gas, breaker for electric)\n2. Open all faucets to drain remaining pipe pressure\n3. Photograph and video all water damage before cleanup\n4. Call your insurance company if damage is significant\n5. Call a Springfield MO plumber at (417) 373-4862\n\nDo not turn the water back on until the plumber has diagnosed and repaired the cause.` },
       { h2: 'Frequently Asked Questions — Water Shutoff Springfield MO', content: `**Q: Where is the main water shutoff valve in a Springfield MO home?**\nA: Most commonly in the basement near the front foundation wall, crawlspace, or utility room.\n\n**Q: How do I shut off water to just one toilet?**\nA: Use the stop valve behind and below the toilet — turn it clockwise to close.\n\n**Q: What should I do after shutting off the main water?**\nA: Turn off the water heater, open faucets to release pressure, document damage, and call (417) 373-4862 immediately.` },
     ],
   },
@@ -620,7 +620,7 @@ const POST_CONTENT = {
     ],
   },
   'tankless-vs-tank-water-heater-springfield-mo': {
-    intro: `When Springfield MO homeowners need a new water heater, the most important decision is tankless vs tank. Both work well, but the right choice depends on your household size, budget, and how long you plan to stay in the home. Here is an honest comparison from a licensed Springfield MO plumber.`,
+    intro: `When Springfield MO homeowners need a new water heater, the most important decision is tankless vs tank. Both work well, but the right choice depends on your household size, budget, and how long you plan to stay in the home. Here is an honest comparison from a Springfield MO plumber.`,
     sections: [
       { h2: 'How Tank Water Heaters Work (and Their Limitations)', content: `Tank water heaters store 30–80 gallons of water, heating it continuously so hot water is always ready. When you run out of stored hot water, you wait 20–40 minutes for recovery.\n\n**Advantages:** Lower upfront cost ($700–$1,400 installed), simpler installation, compatible with any home.\n\n**Limitations:** Standby heat loss (energy consumed keeping stored water hot 24/7), limited hot water supply, 8–12 year lifespan.` },
       { h2: 'How Tankless Water Heaters Work (On-Demand Hot Water)', content: `Tankless units heat water instantly as it flows through — no stored tank. Hot water is unlimited as long as the unit flow rate is not exceeded.\n\n**Advantages:** Unlimited hot water, 20–30% lower energy costs, 20+ year lifespan, compact wall-mount, no standby heat loss.\n\n**Limitations:** Higher upfront cost ($1,500–$3,500 installed), may require gas line upgrade, higher repair cost per incident.` },
@@ -792,11 +792,11 @@ const POST_CONTENT = {
   },
   // ── NEW: DAY 1 ──
   'plumber-nixa-mo': {
-    intro: `If you need a licensed plumber in Nixa MO right now, call (417) 373-4862. We provide 24/7 emergency plumbing service across all of Nixa and Christian County — same-day response, upfront written pricing, zero call-out fees. Nixa MO is one of the fastest-growing cities in Christian County, with a 2026 population of over 27,000 residents. This guide covers the most common plumbing problems specific to Nixa MO homes, honest cost ranges, permit requirements, and exactly what to do when a plumbing emergency strikes.`,
+    intro: `If you need a plumber in Nixa MO right now, call (417) 373-4862. We provide 24/7 emergency plumbing service across all of Nixa and Christian County — same-day response, upfront written pricing, zero call-out fees. Nixa MO is one of the fastest-growing cities in Christian County, with a 2026 population of over 27,000 residents. This guide covers the most common plumbing problems specific to Nixa MO homes, honest cost ranges, permit requirements, and exactly what to do when a plumbing emergency strikes.`,
     sections: [
       {
         h2: 'Emergency Plumber in Nixa MO — 24/7, 30–45 Minute Response',
-        content: `Nixa MO is located approximately 12 miles south of Springfield on US-160 — one of our fastest emergency response corridors. When a pipe bursts, a drain backs up with sewage, or a water heater fails on a cold January morning, our licensed plumbers reach your Nixa address in 30–45 minutes from dispatch.\n\nWe serve all Nixa MO neighborhoods and surrounding areas including:\n\n• The US-160 corridor and Nixa city center\n• Neighborhoods near Tracker Road and Aldersgate Road\n• New developments off CC and EE highways\n• Nixa MO zip code 65714\n\n**Call (417) 373-4862 now.** A real plumber answers — not voicemail, not an answering service.`,
+        content: `Nixa MO is located approximately 12 miles south of Springfield on US-160 — one of our fastest emergency response corridors. When a pipe bursts, a drain backs up with sewage, or a water heater fails on a cold January morning, our plumbers reach your Nixa address in 30–45 minutes from dispatch.\n\nWe serve all Nixa MO neighborhoods and surrounding areas including:\n\n• The US-160 corridor and Nixa city center\n• Neighborhoods near Tracker Road and Aldersgate Road\n• New developments off CC and EE highways\n• Nixa MO zip code 65714\n\n**Call (417) 373-4862 now.** A real plumber answers — not voicemail, not an answering service.`,
       },
       {
         h2: 'Most Common Plumbing Problems in Nixa MO Homes',
@@ -812,7 +812,7 @@ const POST_CONTENT = {
       },
       {
         h2: 'Nixa MO Plumbing Permits — What Homeowners Need to Know',
-        content: `The City of Nixa Building Department requires permits for water heater replacements, sewer line repairs, new plumbing installations, and gas line work. Unpermitted plumbing creates problems at resale — home inspectors flag it every time.\n\nOur licensed plumbers pull all required Nixa MO permits as part of every job. Permit cost is included in your written estimate. No extra steps for you.`,
+        content: `The City of Nixa Building Department requires permits for water heater replacements, sewer line repairs, new plumbing installations, and gas line work. Unpermitted plumbing creates problems at resale — home inspectors flag it every time.\n\nOur plumbers pull all required Nixa MO permits as part of every job. Permit cost is included in your written estimate. No extra steps for you.`,
       },
       {
         h2: 'How to Verify a Plumber is Licensed in Nixa MO',
@@ -820,7 +820,7 @@ const POST_CONTENT = {
       },
       {
         h2: 'What to Do in a Plumbing Emergency in Nixa MO',
-        content: `**Step 1:** Shut off the main water valve — clockwise until fully closed. Most Nixa MO homes: basement near front wall or crawlspace near water line entry.\n\n**Step 2:** Turn off the water heater — gas to pilot, electric breaker off.\n\n**Step 3:** Open the lowest faucet to drain pipe pressure.\n\n**Step 4:** Document all water damage with photos and video before cleanup.\n\n**Step 5:** Call **(417) 373-4862** immediately. Licensed plumbers dispatched now. Nixa MO arrival in 30–45 minutes.`,
+        content: `**Step 1:** Shut off the main water valve — clockwise until fully closed. Most Nixa MO homes: basement near front wall or crawlspace near water line entry.\n\n**Step 2:** Turn off the water heater — gas to pilot, electric breaker off.\n\n**Step 3:** Open the lowest faucet to drain pipe pressure.\n\n**Step 4:** Document all water damage with photos and video before cleanup.\n\n**Step 5:** Call **(417) 373-4862** immediately. Plumbers dispatched now. Nixa MO arrival in 30–45 minutes.`,
       },
       {
         h2: 'Frequently Asked Questions — Plumber in Nixa MO',
@@ -830,11 +830,11 @@ const POST_CONTENT = {
   },
   // ── NEW: DAY 2 ──
   'plumber-ozark-mo': {
-    intro: `If you need a licensed plumber in Ozark MO right now, call (417) 373-4862. We serve all of Ozark and Christian County with 24/7 emergency plumbing response — same-day dispatch, written upfront pricing, $0 call-out fees. Ozark is the county seat of Christian County with a 2026 population of over 24,000 residents. This guide covers the most common plumbing problems specific to Ozark MO homes, honest 2026 cost ranges, permit requirements, and exactly what to do when a plumbing emergency hits.`,
+    intro: `If you need a plumber in Ozark MO right now, call (417) 373-4862. We serve all of Ozark and Christian County with 24/7 emergency plumbing response — same-day dispatch, written upfront pricing, $0 call-out fees. Ozark is the county seat of Christian County with a 2026 population of over 24,000 residents. This guide covers the most common plumbing problems specific to Ozark MO homes, honest 2026 cost ranges, permit requirements, and exactly what to do when a plumbing emergency hits.`,
     sections: [
       {
         h2: 'Emergency Plumber in Ozark MO — 24/7, 30–40 Minute Response via US-65',
-        content: `Ozark MO is approximately 15 miles south of Springfield on US-65 — one of our fastest emergency response routes. Our licensed plumbers reach most Ozark addresses in 30–40 minutes from dispatch.\n\nWe serve all Ozark MO neighborhoods including:\n\n• Downtown Ozark and the historic Old Square area\n• Neighborhoods along the James River corridor\n• New residential developments off CC Highway and FF Highway\n• Finley area and rural Christian County addresses\n• All Ozark MO zip code 65721 addresses\n\n**Call (417) 373-4862 now.** A real licensed plumber answers immediately.`,
+        content: `Ozark MO is approximately 15 miles south of Springfield on US-65 — one of our fastest emergency response routes. Our plumbers reach most Ozark addresses in 30–40 minutes from dispatch.\n\nWe serve all Ozark MO neighborhoods including:\n\n• Downtown Ozark and the historic Old Square area\n• Neighborhoods along the James River corridor\n• New residential developments off CC Highway and FF Highway\n• Finley area and rural Christian County addresses\n• All Ozark MO zip code 65721 addresses\n\n**Call (417) 373-4862 now.** A real plumber answers immediately.`,
       },
       {
         h2: 'Most Common Plumbing Problems in Ozark MO Homes',
@@ -850,7 +850,7 @@ const POST_CONTENT = {
       },
       {
         h2: 'Ozark MO Plumbing Permits — What Homeowners Need to Know',
-        content: `The City of Ozark Building Department requires permits for water heater replacements, sewer line work, new installations, and gas line work. Unpermitted plumbing gets flagged at resale — home inspectors catch it every time.\n\nOur licensed plumbers pull all required Ozark MO permits as part of every job. Permit cost is included in your written estimate. No extra steps for you.\n\nFor permit questions: City of Ozark Building Department, 205 Third Street, Ozark MO 65721.`,
+        content: `The City of Ozark Building Department requires permits for water heater replacements, sewer line work, new installations, and gas line work. Unpermitted plumbing gets flagged at resale — home inspectors catch it every time.\n\nOur plumbers pull all required Ozark MO permits as part of every job. Permit cost is included in your written estimate. No extra steps for you.\n\nFor permit questions: City of Ozark Building Department, 205 Third Street, Ozark MO 65721.`,
       },
       {
         h2: 'How to Verify a Plumber is Licensed in Ozark MO',
@@ -858,7 +858,7 @@ const POST_CONTENT = {
       },
       {
         h2: 'What to Do in a Plumbing Emergency in Ozark MO',
-        content: `**Step 1:** Shut off the main water valve — clockwise until fully closed. Most Ozark MO homes: basement near front wall, crawlspace near water line entry, or utility room.\n\n**Step 2:** Turn off the water heater — gas to pilot, electric breaker off.\n\n**Step 3:** Open the lowest faucet to drain remaining pipe pressure.\n\n**Step 4:** Document all water damage with photos and video before cleanup.\n\n**Step 5:** Call **(417) 373-4862** immediately. Licensed plumbers dispatched now. Ozark MO arrival in 30–40 minutes.`,
+        content: `**Step 1:** Shut off the main water valve — clockwise until fully closed. Most Ozark MO homes: basement near front wall, crawlspace near water line entry, or utility room.\n\n**Step 2:** Turn off the water heater — gas to pilot, electric breaker off.\n\n**Step 3:** Open the lowest faucet to drain remaining pipe pressure.\n\n**Step 4:** Document all water damage with photos and video before cleanup.\n\n**Step 5:** Call **(417) 373-4862** immediately. Plumbers dispatched now. Ozark MO arrival in 30–40 minutes.`,
       },
       {
         h2: 'Frequently Asked Questions — Plumber in Ozark MO',
@@ -868,11 +868,11 @@ const POST_CONTENT = {
   },
   // ── DAY 3 ──
   'plumber-republic-mo': {
-    intro: `If you need a licensed plumber in Republic MO right now, call (417) 373-4862. We serve all of Republic and Greene County with 24/7 emergency plumbing — same-day dispatch, written upfront pricing, $0 call-out fees. Republic MO is located approximately 10 miles west of Springfield on US-60, with a 2026 population of over 18,000 residents and one of the fastest residential growth rates in Greene County. This guide covers the most common plumbing problems in Republic MO homes, honest 2026 cost ranges, permit requirements, and exactly what to do in a plumbing emergency.`,
+    intro: `If you need a plumber in Republic MO right now, call (417) 373-4862. We serve all of Republic and Greene County with 24/7 emergency plumbing — same-day dispatch, written upfront pricing, $0 call-out fees. Republic MO is located approximately 10 miles west of Springfield on US-60, with a 2026 population of over 18,000 residents and one of the fastest residential growth rates in Greene County. This guide covers the most common plumbing problems in Republic MO homes, honest 2026 cost ranges, permit requirements, and exactly what to do in a plumbing emergency.`,
     sections: [
       {
         h2: 'Emergency Plumber in Republic MO — 20–30 Minute Response via US-60',
-        content: `Republic MO is one of our closest service areas — approximately 10 miles west of Springfield on US-60. Our licensed plumbers reach most Republic addresses in 20–30 minutes from dispatch.\n\nWe serve all Republic MO neighborhoods including:\n\n• Republic city center and downtown area\n• Neighborhoods along US-60 and Farm Road corridors\n• New residential subdivisions off Lawrence 2190 and MM Highway\n• Rural Greene County addresses west of Republic\n• All Republic MO zip code 65738 addresses\n\n**Call (417) 373-4862 now.** A real licensed plumber answers — not voicemail, not a scheduling service.`,
+        content: `Republic MO is one of our closest service areas — approximately 10 miles west of Springfield on US-60. Our plumbers reach most Republic addresses in 20–30 minutes from dispatch.\n\nWe serve all Republic MO neighborhoods including:\n\n• Republic city center and downtown area\n• Neighborhoods along US-60 and Farm Road corridors\n• New residential subdivisions off Lawrence 2190 and MM Highway\n• Rural Greene County addresses west of Republic\n• All Republic MO zip code 65738 addresses\n\n**Call (417) 373-4862 now.** A real plumber answers — not voicemail, not a scheduling service.`,
       },
       {
         h2: 'Most Common Plumbing Problems in Republic MO Homes',
@@ -892,11 +892,11 @@ const POST_CONTENT = {
       },
       {
         h2: 'Republic MO Plumbing Permits — What Homeowners Need to Know',
-        content: `The City of Republic Building Department requires permits for water heater replacements, sewer line repairs, new plumbing installations, and gas line work. Unpermitted plumbing work creates problems at resale — home inspectors flag it during buyer inspections.\n\nOur licensed plumbers pull all required Republic MO permits as part of every job. Permit cost is included in the written estimate. No extra steps for you.\n\nFor permit questions: City of Republic Building Department, 213 N. Main Avenue, Republic MO 65738.`,
+        content: `The City of Republic Building Department requires permits for water heater replacements, sewer line repairs, new plumbing installations, and gas line work. Unpermitted plumbing work creates problems at resale — home inspectors flag it during buyer inspections.\n\nOur plumbers pull all required Republic MO permits as part of every job. Permit cost is included in the written estimate. No extra steps for you.\n\nFor permit questions: City of Republic Building Department, 213 N. Main Avenue, Republic MO 65738.`,
       },
       {
         h2: 'What to Do in a Plumbing Emergency in Republic MO',
-        content: `**Step 1:** Shut off the main water valve — clockwise until fully closed. Most Republic MO homes: basement near front wall, crawlspace near water line entry, or utility room.\n\n**Step 2:** Turn off the water heater — gas to pilot, electric breaker off.\n\n**Step 3:** Open the lowest faucet in the home to drain remaining pipe pressure.\n\n**Step 4:** Document all water damage with photos and video before cleanup.\n\n**Step 5:** Call **(417) 373-4862** immediately. Licensed plumbers dispatched now. Republic MO arrival in 20–30 minutes via US-60.`,
+        content: `**Step 1:** Shut off the main water valve — clockwise until fully closed. Most Republic MO homes: basement near front wall, crawlspace near water line entry, or utility room.\n\n**Step 2:** Turn off the water heater — gas to pilot, electric breaker off.\n\n**Step 3:** Open the lowest faucet in the home to drain remaining pipe pressure.\n\n**Step 4:** Document all water damage with photos and video before cleanup.\n\n**Step 5:** Call **(417) 373-4862** immediately. Plumbers dispatched now. Republic MO arrival in 20–30 minutes via US-60.`,
       },
       {
         h2: 'Frequently Asked Questions — Plumber in Republic MO',
@@ -906,11 +906,11 @@ const POST_CONTENT = {
   },
   // ── DAY 4 ──
   'plumber-battlefield-mo': {
-    intro: `If you need a licensed plumber in Battlefield MO right now, call (417) 373-4862. We serve all of Battlefield and southern Greene County with 24/7 emergency plumbing — same-day dispatch, written upfront pricing, $0 call-out fees. Battlefield MO is one of Springfield's closest southern suburbs, with a 2026 population of approximately 6,500 residents in a primarily newer residential community. This guide covers the plumbing problems most specific to Battlefield MO homes, honest 2026 cost ranges, and exactly what to do in a plumbing emergency.`,
+    intro: `If you need a plumber in Battlefield MO right now, call (417) 373-4862. We serve all of Battlefield and southern Greene County with 24/7 emergency plumbing — same-day dispatch, written upfront pricing, $0 call-out fees. Battlefield MO is one of Springfield's closest southern suburbs, with a 2026 population of approximately 6,500 residents in a primarily newer residential community. This guide covers the plumbing problems most specific to Battlefield MO homes, honest 2026 cost ranges, and exactly what to do in a plumbing emergency.`,
     sections: [
       {
         h2: 'Emergency Plumber in Battlefield MO — 15–25 Minute Response',
-        content: `Battlefield MO is one of our closest service areas — located directly south of Springfield along Republic Road and Farm Road 182. Our licensed plumbers reach most Battlefield addresses in 15–25 minutes from dispatch.\n\nWe serve all Battlefield MO neighborhoods including:\n\n• Battlefield city center and Republic Road corridor\n• Neighborhoods along Farm Road 182 and Farm Road 96\n• Larger lot residential areas in southern Greene County\n• All Battlefield MO zip code 65619 addresses\n\n**Call (417) 373-4862 now.** A real licensed plumber answers immediately.`,
+        content: `Battlefield MO is one of our closest service areas — located directly south of Springfield along Republic Road and Farm Road 182. Our plumbers reach most Battlefield addresses in 15–25 minutes from dispatch.\n\nWe serve all Battlefield MO neighborhoods including:\n\n• Battlefield city center and Republic Road corridor\n• Neighborhoods along Farm Road 182 and Farm Road 96\n• Larger lot residential areas in southern Greene County\n• All Battlefield MO zip code 65619 addresses\n\n**Call (417) 373-4862 now.** A real plumber answers immediately.`,
       },
       {
         h2: 'Most Common Plumbing Problems in Battlefield MO Homes',
@@ -930,11 +930,11 @@ const POST_CONTENT = {
       },
       {
         h2: 'Battlefield MO Plumbing Permits — What Homeowners Need to Know',
-        content: `The City of Battlefield requires permits for water heater replacements, sewer line repairs, new plumbing installations, and gas line work. Our licensed plumbers pull all required Battlefield MO permits as part of every job. Permit cost is included in the written estimate.\n\nFor permit questions: City of Battlefield, 5308 S. State Highway H, Battlefield MO 65619.`,
+        content: `The City of Battlefield requires permits for water heater replacements, sewer line repairs, new plumbing installations, and gas line work. Our plumbers pull all required Battlefield MO permits as part of every job. Permit cost is included in the written estimate.\n\nFor permit questions: City of Battlefield, 5308 S. State Highway H, Battlefield MO 65619.`,
       },
       {
         h2: 'What to Do in a Plumbing Emergency in Battlefield MO',
-        content: `**Step 1:** Shut off the main water valve — clockwise until fully closed. Most Battlefield MO homes: basement near front wall, crawlspace near water line entry, or utility closet.\n\n**Step 2:** Turn off the water heater — gas to pilot, electric breaker off. Tankless units: power off at the breaker.\n\n**Step 3:** Open the lowest faucet in the home to drain remaining pipe pressure.\n\n**Step 4:** Document all water damage with photos and video before cleanup.\n\n**Step 5:** Call **(417) 373-4862** immediately. Licensed plumbers dispatched now. Battlefield MO arrival in 15–25 minutes.`,
+        content: `**Step 1:** Shut off the main water valve — clockwise until fully closed. Most Battlefield MO homes: basement near front wall, crawlspace near water line entry, or utility closet.\n\n**Step 2:** Turn off the water heater — gas to pilot, electric breaker off. Tankless units: power off at the breaker.\n\n**Step 3:** Open the lowest faucet in the home to drain remaining pipe pressure.\n\n**Step 4:** Document all water damage with photos and video before cleanup.\n\n**Step 5:** Call **(417) 373-4862** immediately. Plumbers dispatched now. Battlefield MO arrival in 15–25 minutes.`,
       },
       {
         h2: 'Frequently Asked Questions — Plumber in Battlefield MO',
@@ -944,7 +944,7 @@ const POST_CONTENT = {
   },
   // ── DAY 5 ──
   'toilet-running-constantly-springfield-mo': {
-    intro: `A toilet that runs constantly is not just annoying — it is wasting 200 gallons of water per day and adding $15–$60 to your Springfield MO water bill every month it goes unfixed. The good news: a running toilet almost always comes down to one of four cheap, fixable components. This guide walks you through exactly how to diagnose which one is failing, which fixes you can do yourself in 20 minutes, and which ones need a licensed Springfield MO plumber. Call (417) 373-4862 for same-day toilet repair across all of Springfield and Greene County.`,
+    intro: `A toilet that runs constantly is not just annoying — it is wasting 200 gallons of water per day and adding $15–$60 to your Springfield MO water bill every month it goes unfixed. The good news: a running toilet almost always comes down to one of four cheap, fixable components. This guide walks you through exactly how to diagnose which one is failing, which fixes you can do yourself in 20 minutes, and which ones need a Springfield MO plumber. Call (417) 373-4862 for same-day toilet repair across all of Springfield and Greene County.`,
     sections: [
       {
         h2: 'Why Is My Toilet Running? The 4 Causes Explained',
@@ -982,7 +982,7 @@ const POST_CONTENT = {
   },
   // ── DAY 6 ──
   'sump-pump-repair-springfield-mo': {
-    intro: `If your sump pump is not working in Springfield MO, call (417) 373-4862 right now — do not wait for the next storm. A failed sump pump means an unprotected basement, and Springfield MO gets heavy spring and summer storms that can flood an unprotected basement in under an hour. This guide covers every sump pump warning sign, the repair vs replace decision, exactly what failure costs you, and what licensed Springfield MO plumbers charge for repair and replacement.`,
+    intro: `If your sump pump is not working in Springfield MO, call (417) 373-4862 right now — do not wait for the next storm. A failed sump pump means an unprotected basement, and Springfield MO gets heavy spring and summer storms that can flood an unprotected basement in under an hour. This guide covers every sump pump warning sign, the repair vs replace decision, exactly what failure costs you, and what Springfield MO plumbers charge for repair and replacement.`,
     sections: [
       {
         h2: 'How to Know If Your Sump Pump Is Failing — 7 Warning Signs',
@@ -1152,7 +1152,7 @@ const bodySections = faqs
           <div className="bp-cta-box" style={{ background: 'var(--red)', borderRadius: 'var(--rlg)', padding: '28px 32px', marginBottom: 48, display: 'flex', alignItems: 'center', gap: 20, flexWrap: 'wrap' }}>
             <div style={{ flex: 1, minWidth: 200 }}>
               <div className="bp-cta-title" style={{ fontFamily: "'Syne',sans-serif", fontWeight: 900, fontSize: 16, color: '#fff', marginBottom: 4 }}>Need a Plumber in Springfield MO Right Now?</div>
-              <div className="bp-cta-sub" style={{ color: 'rgba(255,255,255,0.8)', fontSize: 14 }}>24/7 emergency service — licensed, insured, upfront pricing.</div>
+              <div className="bp-cta-sub" style={{ color: 'rgba(255,255,255,0.8)', fontSize: 14 }}>24/7 emergency service — upfront pricing.</div>
             </div>
             <a href="tel:+14173734862" style={{ background: '#fff', color: 'var(--navy)', padding: '12px 24px', borderRadius: 'var(--r)', fontFamily: "'Syne',sans-serif", fontWeight: 900, fontSize: 14, textDecoration: 'none', display: 'flex', alignItems: 'center', gap: 8, whiteSpace: 'nowrap' }}>
               <i className="ri-phone-fill" /> Call Now
@@ -1208,7 +1208,7 @@ const bodySections = faqs
             </div>
             <div>
               <div className="bp-author-name" style={{ fontFamily: "'Syne',sans-serif", fontWeight: 800, fontSize: 15, color: '#fff', marginBottom: 4 }}>Springfield MO Plumber Team</div>
-              <div className="bp-author-bio" style={{ color: 'var(--text-dim)', fontSize: 14, lineHeight: 1.6 }}>Licensed plumbers serving Springfield, Nixa, Ozark, Republic &amp; Battlefield, MO. 24/7 emergency service with upfront, transparent pricing.</div>
+              <div className="bp-author-bio" style={{ color: 'var(--text-dim)', fontSize: 14, lineHeight: 1.6 }}>Plumbers serving Springfield, Nixa, Ozark, Republic &amp; Battlefield, MO. 24/7 emergency service with upfront, transparent pricing.</div>
             </div>
           </div>
 

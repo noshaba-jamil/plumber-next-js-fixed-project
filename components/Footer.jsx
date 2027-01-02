@@ -18,7 +18,7 @@ export default function Footer() {
               </svg>
               <span>Springfield Mo Plumber</span>
             </Link>
-            <p>Licensed emergency plumber in Springfield MO — answering every call 24/7. No hidden fees. Upfront pricing. Trusted by homeowners across Springfield, Nixa, Ozark, Republic and Battlefield, MO.</p>
+            <p>Emergency plumber in Springfield MO — answering every call 24/7. No hidden fees. Upfront pricing. Trusted by homeowners across Springfield, Nixa, Ozark, Republic and Battlefield, MO.</p>
             <div className="ft-socials">
                
 
@@ -103,7 +103,6 @@ Neosho, MO
         <div className="ft-bot-in">
           <p>© 2026  Springfield Mo Plumber· All Rights Reserved</p>
           <div className="ft-badges">
-            <span className="ftb"><i className="ri-shield-check-fill"/>Licensed &amp; Insured</span>
             <span className="ftb"><i className="ri-timer-flash-fill"/>24/7 Emergency</span>
           </div>
         </div>

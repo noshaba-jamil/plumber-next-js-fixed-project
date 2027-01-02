@@ -1,8 +1,8 @@
 // ─────────────────────────────────────────────────────────────
 //  SPRINGFIELD EMERGENCY PLUMBING — CRO-OPTIMIZED CONTENT
 //  All prices come from lib/prices.js (single source of truth).
-//  Licensing wording is neutral ("licensed & insured") until you
-//  have the issuing authority and documents to name specifically.
+//  Do not claim licence, insurance, background checks or years in business
+//  unless the owner confirms the proof exists (removed January 2, 2027).
 // ─────────────────────────────────────────────────────────────
 
 import { PRICES } from '@/lib/prices'
@@ -17,14 +17,14 @@ export const SERVICES = [
     h1: 'Emergency Plumber Springfield MO — 24 Hour Plumbing Services',
     tagline: '24/7 response · We stop the damage fast',
     desc: 'Pipe burst and water going everywhere? We arrive fast, stop the damage, and fix the issue immediately — so your home is safe again.',
-    intro: 'A plumbing emergency hits at the worst time. Water is spreading. Damage is mounting. Every minute costs money. Our licensed emergency plumber in Springfield MO answers every call — 24 hours a day, 7 days a week — and gets to you FAST. We stop the damage first, then fix the problem right.',
+    intro: 'A plumbing emergency hits at the worst time. Water is spreading. Damage is mounting. Every minute costs money. Our emergency plumber in Springfield MO answers every call — 24 hours a day, 7 days a week — and gets to you FAST. We stop the damage first, then fix the problem right.',
     image: '/emergency-plumber-springfield-mo.webp',
-    features: ['24/7 availability — including weekends & holidays', 'Fast response to stop damage immediately', 'Licensed & insured emergency repairs'],
+    features: ['24/7 availability — including weekends & holidays', 'Fast response to stop damage immediately', '60-minute arrival guaranteed in Springfield'],
     problems: ['Burst pipes — stopped fast', 'Severe water leaks — contained immediately', 'Overflowing toilets — resolved same visit', 'Sewer backups — cleared & sanitized', 'Major drain clogs — removed completely', 'Water heater failure — restored same day'],
-    benefits: ['24/7 availability', 'Fast response times', 'Licensed & insured technicians', 'Reliable, long-lasting repairs', 'Modern professional equipment', 'No hidden fees — you approve pricing first'],
+    benefits: ['24/7 availability', 'Fast response times', 'Reliable, long-lasting repairs', 'Modern professional equipment', 'No hidden fees — you approve pricing first'],
     longContent: [
       { h3: 'What Counts as a Plumbing Emergency in Springfield MO?', p: 'A plumbing emergency is any situation where water is actively causing damage to your home or property — or where basic sanitation has failed. Burst pipes, sewage backups, overflowing toilets, failed water heaters, and severe leaks all qualify. If you are unsure whether your situation is an emergency, call us anyway. We will tell you honestly and dispatch immediately if needed.' },
-      { h3: 'Our Emergency Response Process in Springfield MO', p: 'When you call, a real person picks up — not voicemail. We gather the essential details about your emergency, dispatch the nearest available licensed plumber, and confirm an estimated arrival time. Our vehicles are stocked with common repair parts, so we can fix most emergencies on the first visit without waiting on parts orders. We diagnose, quote upfront, and begin work only after you approve the price.' },
+      { h3: 'Our Emergency Response Process in Springfield MO', p: 'When you call, a real person picks up — not voicemail. We gather the essential details about your emergency, dispatch the nearest available plumber, and confirm an estimated arrival time. Our vehicles are stocked with common repair parts, so we can fix most emergencies on the first visit without waiting on parts orders. We diagnose, quote upfront, and begin work only after you approve the price.' },
       { h3: 'Why Fast Response Time Matters in a Plumbing Emergency', p: 'Water damage compounds rapidly. One gallon a minute is 60 gallons an hour, enough to soak flooring and drywall. Over hours, that water saturates insulation and framing — leading to mold within 24–48 hours. The faster an emergency plumber arrives and stops the flow, the lower your repair and remediation costs. This is why we prioritize emergency calls above everything else.' },
       { h3: 'Serving All of Springfield MO and Surrounding Areas', p: 'Our emergency plumbers serve all neighborhoods in Springfield, MO including downtown, Battlefield, South Springfield, Republic Road corridor, and surrounding communities of Nixa, Ozark, Republic, and Battlefield. If you are within our service area and facing a plumbing emergency right now, call immediately. We will confirm your coverage and dispatch within minutes.' },
     ],
@@ -130,7 +130,7 @@ export const SERVICES = [
     h1: 'Pipe Repair & Installation Springfield MO',
     tagline: 'From a single leak to complete re-piping — done right',
     desc: 'Leaking pipe causing water damage in your home? We repair or replace the problem pipe using professional materials — stopping the leak and preventing future damage.',
-    intro: 'Whether you have a single leaking joint or aging pipes throughout your entire home, our licensed plumbers in Springfield MO handle pipe repair and installation of every scale. We use professional-grade copper, PVC, and PEX materials — built to last. Every repair comes with a clear upfront price before work begins, and we clean up completely when we are done.',
+    intro: 'Whether you have a single leaking joint or aging pipes throughout your entire home, our plumbers in Springfield MO handle pipe repair and installation of every scale. We use professional-grade copper, PVC, and PEX materials — built to last. Every repair comes with a clear upfront price before work begins, and we clean up completely when we are done.',
     image: '/pipe-repair-installation-springfield-mo.webp',
     features: ['Leak repaired & tested same visit', 'New installations & re-piping', 'Professional materials — built to last'],
     problems: ['Copper Piping', 'PVC & CPVC', 'PEX Tubing', 'Full Whole-Home Re-piping', 'Freeze Damage Repairs', 'New Construction Installations'],
@@ -153,7 +153,7 @@ export const SERVICES = [
     h1: 'Water Heater Installation & Replacement Springfield MO — Same-Week Install',
     tagline: 'New water heater — sized right, installed right, same-week',
     desc: 'Water heater beyond repair, or building/remodeling? We size, select, and install your new unit correctly — old unit removed, full code compliance included.',
-    intro: 'When your water heater is beyond repair — or you are building, remodeling, or want a more efficient system — installing the right replacement unit the first time matters. Our licensed Springfield MO plumbers size, select, and install your new water heater correctly, brought fully up to current Missouri plumbing code.',
+    intro: 'When your water heater is beyond repair — or you are building, remodeling, or want a more efficient system — installing the right replacement unit the first time matters. Our Springfield MO plumbers size, select, and install your new water heater correctly, brought fully up to current Missouri plumbing code.',
     image: '/water-heater-installation-springfield-mo.webp',
     features: ['Old unit removal & disposal included', 'Code-compliant installation', 'Same-day for most tank installs'],
     problems: ['Undersized tank — running out of hot water', 'Aging unit rusting or leaking at seams', 'Rumbling noise from sediment buildup', 'Choosing gas vs. electric vs. tankless'],
@@ -215,14 +215,14 @@ export const SERVICES = [
     name: 'Gas Line Repair & Installation',
     shortName: 'Gas Line',
     icon: 'ri-fire-fill',
-    h1: 'Gas Line Repair & Installation Springfield MO | Licensed',
+    h1: 'Gas Line Repair & Installation Springfield MO | Leak Repair & Hookups',
     tagline: 'Smell gas? Leave now, then call 911 from outside',
     desc: 'New appliance hookups, leak repair, and line extensions — all brought fully up to Missouri code and pressure-tested before service is restored.',
-    intro: "Gas line work isn't a job for guesswork — an improperly sized, sealed, or installed gas line is a genuine safety hazard. Our licensed plumbers handle new gas line installation, leak repair, and line extensions, all pressure-tested and inspected to Missouri code.",
+    intro: "Gas line work isn't a job for guesswork — an improperly sized, sealed, or installed gas line is a genuine safety hazard. Our plumbers handle new gas line installation, leak repair, and line extensions, all pressure-tested and inspected to Missouri code.",
     image: '/gas-line-repair-springfield-mo.webp',
     features: ['Emergency leak response — top priority', 'New appliance hookups sized correctly', 'Full pressure testing before restoring service'],
     problems: ['Suspected gas leak — rotten egg smell', 'New water heater or range hookup', 'Outdoor kitchen or fire pit line extension', 'Gas line relocation for remodels'],
-    benefits: ['BTU-based correct pipe sizing', 'Permitted & inspected work', 'Pressure-tested every time', 'Gas fitting-qualified plumbers'],
+    benefits: ['BTU-based correct pipe sizing', 'Permitted & inspected work', 'Pressure-tested every time', 'Emergency leak repair'],
     longContent: [
       { h3: 'What to Do If You Smell Gas in Your Springfield Home', p: "If you detect the sulfur or rotten-egg smell of natural gas, leave now. Do not touch switches or appliances. From a safe distance outside, call 911 or your gas utility's emergency line. Do not go back in until they say it is safe. Call us afterwards for the repair." },
       { h3: 'Common Gas Line Services We Provide', p: "New appliance hookups require correct pipe sizing based on BTU demand and distance from the meter. Gas leak repair uses pressure testing and leak detection equipment, verified with a full pressure test. Line extensions for outdoor kitchens and fire pits require properly sized, buried extensions from your existing service." },
@@ -407,7 +407,7 @@ export const SERVICES = [
     h1: 'Garbage Disposal Repair & Installation Springfield MO',
     tagline: 'Humming but not spinning? Usually a quick fix',
     desc: 'A jammed or dead disposal is one of the quickest plumbing calls to resolve — we diagnose before assuming you need full replacement.',
-    intro: 'Before assuming you need a full replacement, it\'s worth having a licensed plumber diagnose the actual issue, since many "dead" disposals just need a proper reset or jam clearance rather than a brand-new unit.',
+    intro: 'Before assuming you need a full replacement, it\'s worth having a plumber diagnose the actual issue, since many "dead" disposals just need a proper reset or jam clearance rather than a brand-new unit.',
     image: '/garbage-disposal-repair-springfield-mo.webp',
     features: ['Safe jam clearance — no DIY injury risk', 'Same-day repair or replacement', 'New installation where none exists'],
     problems: ['Humming but not spinning', 'Completely silent, no response', 'Leaking from bottom or connections', 'Frequent jamming'],
@@ -435,7 +435,7 @@ export const SERVICES = [
     benefits: ['15-30 minute test per device', 'Multi-device commercial scheduling', 'Repair quote on the spot if failed', 'Recurring annual schedule setup'],
     longContent: [
       { h3: 'Who Needs Backflow Testing in Springfield, MO?', p: 'Properties with irrigation or sprinkler systems, commercial and multi-family properties (restaurants, medical facilities, apartment complexes), properties with fire suppression systems, and any property with a previously installed backflow preventer typically require ongoing annual testing.' },
-      { h3: 'What Happens During a Backflow Test', p: 'A certified tester connects equipment to your device and checks that both internal check valves hold pressure correctly and the relief valve functions as designed. The test takes 15–30 minutes per device. If it passes, we submit certification paperwork on your behalf; if it fails, we provide a repair quote and can often complete repair and retest the same visit.' },
+      { h3: 'What Happens During a Backflow Test', p: 'A tester connects equipment to your device and checks that both internal check valves hold pressure correctly and the relief valve functions as designed. The test takes 15–30 minutes per device. If it passes, we submit certification paperwork on your behalf; if it fails, we provide a repair quote and can often complete repair and retest the same visit.' },
       { h3: 'Staying Ahead of Your Backflow Renewal Deadline', p: 'Missing an annual testing deadline is one of the most avoidable compliance issues we see. We recommend setting your own internal reminder about a month before your renewal date, since municipal lapse warnings can arrive after you\'re already out of compliance.' },
       { h3: 'Backflow Testing Pricing in Springfield, MO', p: `Standard testing runs ${PRICES.backflow} per device, depending on device type and site accessibility. Commercial properties with multiple devices receive a combined quote for the full property.` },
     ],
@@ -548,8 +548,6 @@ export const SERVICE_AREAS = [
 ]
 
 export const TRUST_BADGES = [
-  { icon: 'ri-shield-check-fill', label: 'Licensed & Insured', sub: 'Qualified Local Plumbers' },
-  { icon: 'ri-award-fill', label: '10+ Years Experience', sub: 'Proven Track Record' },
   { icon: 'ri-timer-flash-fill', label: '24/7 Emergency Service', sub: 'We Answer Every Call' },
   { icon: 'ri-price-tag-3-fill', label: 'Upfront Pricing', sub: 'No Hidden Fees — Ever' },
   { icon: 'ri-map-pin-fill', label: 'Locally Serving Springfield MO', sub: 'Your Neighbors. Your Plumbers.' },
@@ -563,13 +561,12 @@ export const TRUST_LINES = [
 ]
 
 export const FAQS = [
-  { q: 'How fast can you get to me in a plumbing emergency in Springfield MO?', a: 'We respond to emergency calls immediately — 24 hours a day, 7 days a week, including weekends and holidays. In most Springfield MO locations, we aim to arrive within 60 minutes. The faster you call, the faster we can stop the damage.' },
+  { q: 'How fast can you get to me in a plumbing emergency in Springfield MO?', a: 'We respond to emergency calls immediately — 24 hours a day, 7 days a week, including weekends and holidays. Emergency calls in Springfield are reached within 60 minutes, guaranteed. The faster you call, the faster we can stop the damage.' },
   { q: 'Do you really answer calls 24/7 — even at 2am?', a: 'Yes, absolutely. A real person answers every call — not a voicemail. Plumbing emergencies do not wait for business hours, and neither do we. Call us any time and we dispatch immediately.' },
   { q: 'Will you charge me before telling me the price?', a: 'Never. We diagnose the problem, explain exactly what needs to be done, and give you a clear upfront price — before any work begins. You approve it first. No hidden fees, no surprise charges on your bill.' },
   { q: 'What should I do if a pipe bursts right now?', a: 'First, immediately turn off your main water shutoff valve to stop the flow. Then call us — we dispatch right away. While you wait, move valuables away from the water. Do not wait to call — every minute of water flow increases damage costs.' },
   { q: 'Do you offer same-day service for non-emergencies?', a: 'Yes. For standard plumbing repairs and services, we offer same-day and next-morning appointments in most cases throughout Springfield MO and surrounding areas.' },
   { q: 'How much will it cost? Are your prices fair?', a: 'Every job is different, and we provide a full written estimate after diagnosing the issue — before any work starts. Our prices are competitive and honest. We never inflate emergency pricing, and we never recommend work that is not needed.' },
-  { q: 'Are your plumbers actually licensed and insured?', a: 'Yes. All of our plumbers are licensed and carry full liability insurance. You are protected on every job. We also clean up completely after every visit.' },
   { q: 'Do you serve areas outside of Springfield MO?', a: 'Yes. We serve Springfield and surrounding communities including Nixa, Ozark, Republic, and Battlefield, MO. If you are unsure whether we cover your area, just call — we will tell you right away.' },
 ]
 
@@ -582,20 +579,19 @@ export const CONTACT_INFO = {
 }
 
 export const HERO_COPY = {
-  badge: '24/7 Emergency Service · Licensed & Insured · Springfield, MO',
+  badge: '24/7 Emergency Service · 60-Minute Guarantee · Springfield, MO',
   h1_line1: 'Emergency Plumber',
   h1_line2: 'in Springfield MO —',
   h1_line3: '24/7. Fast. Trusted.',
   subtext: [
     'Pipe burst? Water leaking? Drain backed up?',
-    'Get fast, reliable help from a licensed emergency plumber in Springfield MO.',
+    'Get fast, reliable help from an emergency plumber in Springfield MO.',
     'We answer every call — day or night — and get to you FAST.',
   ],
   cta_primary: 'CALL NOW — GET HELP FAST',
   cta_secondary: 'REQUEST EMERGENCY SERVICE',
   trust_row: [
-    '✓ Licensed & Insured',
-    '✓ 10+ Years Experience',
+    '✓ 60-Minute Guarantee in Springfield',
     '✓ 24/7 Emergency Service',
     '✓ Upfront Pricing — No Hidden Fees',
     '✓ Locally Serving Springfield MO',
@@ -610,7 +606,7 @@ export const SECTION_COPY = {
     h2_em: 'In Springfield MO',
     body: [
       'Plumbing emergencies do not wait. A burst pipe at midnight. A sewer backup on a Sunday. A water heater failing the morning of a big day.',
-      'When it happens, you need ONE thing: a licensed plumber who picks up the phone and gets to you FAST.',
+      'When it happens, you need ONE thing: a plumber who picks up the phone and gets to you FAST.',
       'That is exactly what we do. Our emergency plumbers serve all of Springfield MO and surrounding areas — 24 hours a day, 7 days a week, 365 days a year.',
       'We arrive fully equipped, diagnose the problem honestly, give you a clear upfront price — then fix it right the first time.',
     ],
@@ -657,7 +653,7 @@ export const SECTION_COPY = {
   cta_banner: {
     h2: 'Plumbing Emergency in Springfield MO?',
     h2_em: "Don't Wait — Call Us Right Now.",
-    body: 'Every minute of delay means more water damage, more cost, more stress. Our licensed emergency plumber in Springfield MO is standing by — 24/7. Call now and get help fast.',
+    body: 'Every minute of delay means more water damage, more cost, more stress. Our emergency plumber in Springfield MO is standing by — 24/7. Call now and get help fast.',
     cta_primary: 'CALL NOW — +1 (417) 373-4862',
     cta_secondary: 'REQUEST EMERGENCY SERVICE',
   },
@@ -665,7 +661,7 @@ export const SECTION_COPY = {
 
 export const WHY_US_FEATURES = [
   { icon: 'ri-timer-flash-fill', title: '24/7 Emergency Response — We Answer Every Call', desc: 'A real person picks up — not voicemail. Day, night, weekend, holiday. We dispatch immediately to minimize your damage and restore your plumbing FAST.' },
-  { icon: 'ri-shield-check-fill', title: 'Licensed, Insured & Background-Checked', desc: 'Every plumber is licensed, fully insured, and professionally trained. You get a qualified expert — not a handyman. Your home is protected.' },
+  { icon: 'ri-shield-check-fill', title: '60-Minute Guarantee in Springfield', desc: 'Emergency calls in Springfield are reached within 60 minutes, guaranteed. Farther towns take longer, and we tell you the expected time when you call.' },
   { icon: 'ri-roadster-fill', title: 'Fast Arrival — We Come to You', desc: 'We respond quickly to minimize water damage and restore your plumbing system. Most Springfield locations reached promptly after your call.' },
   { icon: 'ri-price-tag-3-fill', title: 'Upfront Pricing — You Approve It First', desc: 'No surprise charges. No inflated emergency fees. We diagnose the issue, explain everything clearly, give you a written price — and only begin work when YOU say yes.' },
   { icon: 'ri-tools-fill', title: 'Professional Tools — Fixed Right the First Time', desc: 'We arrive fully equipped with professional-grade tools and parts to fix most problems on the first visit — no second trips, no temporary patches.' },
@@ -699,7 +695,7 @@ export const PROCESS_STEPS = [
     title: "We Assess the Problem",
     desc: "A technician reviews your issue and gives you a clear upfront quote before any work begins.",
     image: "/problem.webp",
-    imageAlt: "Licensed plumber Springfield MO assessing plumbing problem and providing upfront quote",
+    imageAlt: "Plumber Springfield MO assessing plumbing problem and providing upfront quote",
     imageWidth: 600,
     imageHeight: 400,
     gradient: "linear-gradient(135deg, #00e5d4 0%, #0096c7 100%)",
@@ -709,7 +705,7 @@ export const PROCESS_STEPS = [
     num: "03",
     icon: "ri-map-pin-user-line",
     title: "We Dispatch a Pro",
-    desc: "The right technician is sent your way — qualified, vetted, and equipped for your job.",
+    desc: "The right technician is sent your way — equipped for your job.",
     image: "/plumber.webp",
     imageAlt: "Professional plumber dispatched to Springfield MO home for emergency plumbing repair",
     imageWidth: 600,

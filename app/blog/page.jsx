@@ -7,7 +7,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.springfieldmop
 
 export const metadata = {
   title: 'Plumbing Tips & Advice Springfield MO | Blog',
-  description: 'Expert plumbing tips, cost guides, and emergency advice for Springfield MO homeowners. Learn from licensed local plumbers.',
+  description: 'Expert plumbing tips, cost guides, and emergency advice for Springfield MO homeowners. Learn from local plumbers.',
   alternates: { canonical: `${SITE_URL}/blog` },
   openGraph: buildOpenGraph({
     title: 'Plumbing Tips & Advice Springfield MO | Blog',
@@ -111,7 +111,7 @@ export const BLOG_POSTS = [
   {
     slug: 'tankless-vs-tank-water-heater-springfield-mo',
     title: 'Tankless vs Tank Water Heater — Springfield MO Cost & Comparison Guide',
-    description: 'Tankless vs tank water heater in Springfield MO — upfront cost, operating cost, lifespan, pros and cons. Expert comparison from a licensed plumber.',
+    description: 'Tankless vs tank water heater in Springfield MO — upfront cost, operating cost, lifespan, pros and cons. Expert comparison from a plumber.',
     date: '2026-06-20', readTime: '7 min read', category: 'Cost Guide', image: '/blog14.webp',
     keywords: ['tankless water heater Springfield MO', 'tankless vs tank water heater Springfield', 'water heater comparison Springfield Missouri'],
   },
@@ -160,32 +160,32 @@ export const BLOG_POSTS = [
   // ── DAY 1 ──
   {
     slug: 'plumber-nixa-mo',
-    title: 'Emergency Plumber in Nixa MO — Licensed, 24/7, Upfront Pricing',
-    description: 'Need a plumber in Nixa MO? Licensed emergency plumber serving Nixa and Christian County. Same-day service, upfront pricing, no call-out fee. Call (417) 373-4862.',
+    title: 'Emergency Plumber in Nixa MO — 24/7, Upfront Pricing',
+    description: 'Need a plumber in Nixa MO? Emergency plumber serving Nixa and Christian County. Same-day service, upfront pricing, no call-out fee. Call (417) 373-4862.',
     date: '2026-07-01', readTime: '7 min read', category: 'Geo/Local', image: '/blog-nixa.webp',
     keywords: ['plumber Nixa MO', 'emergency plumber Nixa Missouri', 'plumber near me Nixa', 'drain cleaning Nixa MO', '24 hour plumber Nixa', 'water heater repair Nixa MO'],
   },
   // ── DAY 2 ──
   {
     slug: 'plumber-ozark-mo',
-    title: 'Plumber in Ozark MO — Same-Day Service, Licensed & Insured',
-    description: 'Need a plumber in Ozark MO? Licensed emergency plumber serving Ozark and all of Christian County. Same-day response, upfront pricing, $0 call-out fee. Call (417) 373-4862.',
+    title: 'Plumber in Ozark MO — Same-Day Service, Upfront Pricing',
+    description: 'Need a plumber in Ozark MO? Emergency plumber serving Ozark and all of Christian County. Same-day response, upfront pricing, $0 call-out fee. Call (417) 373-4862.',
     date: '2026-07-02', readTime: '7 min read', category: 'Geo/Local', image: '/blog-ozark.webp',
     keywords: ['plumber Ozark MO', 'emergency plumber Ozark Missouri', 'plumber near me Ozark', 'drain cleaning Ozark MO', '24 hour plumber Ozark', 'water heater repair Ozark MO', 'sewer repair Ozark MO'],
   },
   // ── DAY 3 ──
   {
     slug: 'plumber-republic-mo',
-    title: 'Plumber in Republic MO — Licensed, Same-Day Service, 24/7',
-    description: 'Need a plumber in Republic MO? Licensed emergency plumber serving Republic and Greene County. Same-day response, upfront pricing, $0 call-out fee. Call (417) 373-4862.',
+    title: 'Plumber in Republic MO — Same-Day Service, 24/7',
+    description: 'Need a plumber in Republic MO? Emergency plumber serving Republic and Greene County. Same-day response, upfront pricing, $0 call-out fee. Call (417) 373-4862.',
     date: '2026-07-03', readTime: '7 min read', category: 'Geo/Local', image: '/blog-republic.webp',
     keywords: ['plumber Republic MO', 'emergency plumber Republic Missouri', 'plumber near me Republic MO', 'drain cleaning Republic MO', '24 hour plumber Republic', 'water heater repair Republic MO', 'sewer repair Republic MO'],
   },
   // ── DAY 4 ──
   {
     slug: 'plumber-battlefield-mo',
-    title: 'Plumber in Battlefield MO — Licensed Emergency Service 24/7',
-    description: 'Need a plumber in Battlefield MO? Licensed emergency plumber serving Battlefield and Greene County. Same-day response, upfront pricing, $0 call-out fee. Call (417) 373-4862.',
+    title: 'Plumber in Battlefield MO — Emergency Service 24/7',
+    description: 'Need a plumber in Battlefield MO? Emergency plumber serving Battlefield and Greene County. Same-day response, upfront pricing, $0 call-out fee. Call (417) 373-4862.',
     date: '2026-07-04', readTime: '7 min read', category: 'Geo/Local', image: '/blog-battlefield.webp',
     keywords: ['plumber Battlefield MO', 'emergency plumber Battlefield Missouri', 'plumber near me Battlefield MO', 'drain cleaning Battlefield MO', '24 hour plumber Battlefield', 'water heater repair Battlefield MO'],
   },
@@ -248,7 +248,7 @@ export default function BlogPage() {
             Plumbing Tips &amp; Advice<br /><em>for Springfield MO Homeowners</em>
           </h1>
           <p className="ssub" style={{ maxWidth: 600, fontSize: 'clamp(14px,1.6vw,16px)' }}>
-            Expert guides on costs, emergencies, and maintenance from licensed Springfield MO plumbers. Everything you need to protect your home.
+            Expert guides on costs, emergencies, and maintenance from Springfield MO plumbers. Everything you need to protect your home.
           </p>
           <div className="bl-filter-row" style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 32 }}>
             <span style={{ background: 'var(--red)', color: '#fff', padding: '6px 16px', borderRadius: 99, fontSize: 13, fontFamily: "'Syne',sans-serif", fontWeight: 800 }}>All Posts</span>
@@ -285,7 +285,7 @@ export default function BlogPage() {
           </div>
           <div className="bl-bottom-cta" style={{ background: 'var(--red)', borderRadius: 'var(--rlg)', padding: '52px 48px', marginTop: 60, textAlign: 'center' }}>
             <h2 style={{ fontFamily: "'DM Serif Display',serif", fontSize: 'clamp(22px,2.5vw,36px)', color: '#fff', marginBottom: 12 }}>Plumbing Emergency in Springfield MO?</h2>
-            <p style={{ color: 'rgba(255,255,255,0.82)', fontSize: 'clamp(14px,1.5vw,16px)', marginBottom: 32, maxWidth: 500, margin: '0 auto 32px' }}>Don&apos;t wait — call our licensed emergency plumber available 24/7.</p>
+            <p style={{ color: 'rgba(255,255,255,0.82)', fontSize: 'clamp(14px,1.5vw,16px)', marginBottom: 32, maxWidth: 500, margin: '0 auto 32px' }}>Don&apos;t wait — call our emergency plumber available 24/7.</p>
             <a href="tel:+14173734862" style={{ background: '#fff', color: 'var(--navy)', padding: '16px 36px', borderRadius: 'var(--r)', fontFamily: "'Syne',sans-serif", fontWeight: 900, fontSize: 15, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 9 }}>
               <i className="ri-phone-fill" /> Call +1 (417) 373-4862 Now
             </a>

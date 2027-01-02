@@ -9,20 +9,20 @@ const meta = PAGE_META.areas
 // a Google ranking factor and was pure keyword-stuffing risk. ──
 export const metadata = {
   title: 'Plumbing Service Areas | Springfield, Nixa, Ozark & More',
-  description: 'Licensed plumber in Springfield, Nixa, Ozark, Republic & Willard MO. Emergency 24/7, drain cleaning & water heater repair. Call (417) 373-4862.',
+  description: 'Plumber in Springfield, Nixa, Ozark, Republic & Willard MO. Emergency 24/7, drain cleaning & water heater repair. Call (417) 373-4862.',
   alternates: {
     canonical: meta.canonical || 'https://springfieldmoplumber.com/service-areas',
   },
   openGraph: buildOpenGraph({
     ...meta,
     title: 'Plumbing Service Areas | Springfield MO & Nearby Cities',
-    description: 'Licensed plumber in Springfield MO and nearby cities. Emergency plumbing 24/7, drain cleaning & water heater repair. Serving Nixa, Ozark, Republic, Battlefield & Willard.',
+    description: 'Plumber in Springfield MO and nearby cities. Emergency plumbing 24/7, drain cleaning & water heater repair. Serving Nixa, Ozark, Republic, Battlefield & Willard.',
     image: '/emergencyplumber.webp',
   }),
   twitter: buildTwitterCard({
     ...meta,
     title: 'Plumbing Service Areas | Springfield MO & Nearby Cities',
-    description: 'Licensed plumber in Springfield MO — serving Nixa, Ozark, Republic, Battlefield & Willard MO. Emergency 24/7, drain cleaning & water heater repair.',
+    description: 'Plumber in Springfield MO — serving Nixa, Ozark, Republic, Battlefield & Willard MO. Emergency 24/7, drain cleaning & water heater repair.',
   }),
   robots: {
     index: true,
@@ -49,7 +49,7 @@ export default function ServiceAreasPage() {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Plumbing Service Areas — Springfield MO & Surrounding Cities",
-    "description": "Licensed plumbers serving Springfield, Nixa, Ozark, Republic, Battlefield, Willard, Rogersville, Strafford, Clever and Billings Missouri.",
+    "description": "Plumbers serving Springfield, Nixa, Ozark, Republic, Battlefield, Willard, Rogersville, Strafford, Clever and Billings Missouri.",
     "url": "https://www.springfieldmoplumber.com//service-areas",
     "inLanguage": "en-US",
     "isPartOf": {

@@ -40,7 +40,7 @@ export default function AboutClient({ h1 }) {
       <PageHero
         image="/aboutus.webp"
         breadcrumbs={[{ label: 'Home', href: '/' }, { label: 'About Us' }]}
-        h1={h1 || 'Licensed Plumbers Serving Springfield, MO — Meet Our Team'}
+        h1={h1 || 'Local Plumbers Serving Springfield, MO — Meet Our Team'}
         subtitle="Finding a reliable plumber is important when you want dependable service and long-lasting plumbing solutions. Our company is dedicated to providing professional plumbing services for homeowners and businesses in Springfield."
       />
 
@@ -52,7 +52,7 @@ export default function AboutClient({ h1 }) {
       <section style={{ padding: '0', background: 'var(--navy3, #0d1a2f)' }}>
         <div className="container" style={{ padding: '28px 20px' }}>
           <p style={{ margin: 0, fontSize: 15, lineHeight: 1.8, color: 'rgba(255,255,255,0.85)', maxWidth: 820 }}>
-            We are a licensed and insured plumbing company providing residential and commercial plumbing services — including emergency repairs, drain cleaning, water heater repair and installation, sewer line repair, and pipe repair — to Springfield, Missouri and surrounding communities including Nixa, Ozark, Republic, Battlefield, and Willard. We are available 24/7 for emergency service and provide upfront written pricing before any work begins.
+            We are a local plumbing company providing residential and commercial plumbing services — including emergency repairs, drain cleaning, water heater repair and installation, sewer line repair, and pipe repair — to Springfield, Missouri and surrounding communities including Nixa, Ozark, Republic, Battlefield, and Willard. We are available 24/7 for emergency service and provide upfront written pricing before any work begins.
           </p>
         </div>
       </section>
@@ -63,7 +63,7 @@ export default function AboutClient({ h1 }) {
           <div className="split-img">
     <img
   src="/plummberimag.webp"
-  alt="Licensed plumber working on a residential plumbing repair in Springfield, MO"
+  alt="Plumber working on a residential plumbing repair in Springfield, MO"
   width={800}
   height={600}
   loading="lazy"
@@ -71,7 +71,7 @@ export default function AboutClient({ h1 }) {
 />
             <div className="img-overlay" />
             <div className="split-badge"><div className="big">24/7</div><div className="sm">Emergency Service</div></div>
-            <div className="split-rating"><i className="ri-shield-check-fill" style={{ fontSize: 18 }} /><div className="cnt">Licensed &amp; Insured — Springfield, MO</div></div>
+            <div className="split-rating"><i className="ri-shield-check-fill" style={{ fontSize: 18 }} /><div className="cnt">Local Plumbers — Springfield, MO</div></div>
           </div>
           <div className="split-content">
             <div className="stag">Our Story</div>
@@ -82,12 +82,12 @@ export default function AboutClient({ h1 }) {
               <p>Our mission is to provide dependable plumbing services that residents can trust. We understand how important a properly functioning plumbing system is for everyday comfort and safety. That is why our team is committed to delivering fast response times, accurate diagnoses, and long-lasting repairs for every customer in <strong>Springfield</strong>. We focus on solving plumbing problems efficiently while maintaining the highest standards of professionalism and customer care.</p>
             </div>
             <div className="ctags">
-              {[['ri-shield-star-fill', 'Licensed Plumbers'], ['ri-award-fill', 'Fully Insured'], ['ri-price-tag-3-fill', 'Upfront Pricing'], ['ri-timer-flash-fill', '24/7 Available']].map(([icon, label], i) => (
+              {[['ri-map-pin-fill', 'Local Plumbers'], ['ri-price-tag-3-fill', 'Upfront Pricing'], ['ri-timer-flash-fill', '24/7 Available']].map(([icon, label], i) => (
                 <span key={i} className="ctag"><i className={icon} />{label}</span>
               ))}
             </div>
             <div className="about-stats">
-              {[['24/7', 'Emergency'], ['10+', 'Years Experience'], ['100%', 'Satisfaction']].map(([n, l], i) => (
+              {[['24/7', 'Emergency'], ['60 min', 'Springfield Emergencies'], ['100%', 'Satisfaction']].map(([n, l], i) => (
                 <div key={i} className="ast"><div className="n">{n}</div><div className="l">{l}</div></div>
               ))}
             </div>
@@ -103,7 +103,7 @@ export default function AboutClient({ h1 }) {
               <div className="stag">Our Team</div>
               <h2 className="sh">Experienced Plumbing <em>Professionals</em></h2>
               <div className="content-block" style={{ marginTop: 16 }}>
-                <p>We work with experienced and qualified plumbing professionals. Our plumbing technicians are trained to handle a wide range of plumbing issues, from simple repairs to complex system problems. With years of experience working with residential and commercial plumbing systems, our team understands the challenges that property owners face when plumbing problems occur.</p>
+                <p>We work with experienced plumbing professionals. Our plumbing technicians are trained to handle a wide range of plumbing issues, from simple repairs to complex system problems. With years of experience working with residential and commercial plumbing systems, our team understands the challenges that property owners face when plumbing problems occur.</p>
                 <p>Using modern equipment and proven repair methods, we ensure that every plumbing service is completed safely and effectively. Our goal is to provide reliable solutions that prevent future issues and keep your plumbing system working smoothly.</p>
                 <h3 style={{ color: '#fff', fontSize: 17, marginTop: 20, marginBottom: 8 }}>Commitment to Quality and Customer Satisfaction</h3>
                 <p>Customer satisfaction is the foundation of our business. We believe that clear communication, honest pricing, and professional workmanship are essential to building long-term relationships with our customers.</p>
@@ -133,13 +133,13 @@ export default function AboutClient({ h1 }) {
                 <h2 className="sh" style={{ fontSize: 22 }}>Serving Springfield and <em>Nearby Communities</em></h2>
                 <div style={{ color: 'var(--text-dim)', fontSize: 14, lineHeight: 1.8, margin: '12px 0 16px' }}>
                   <p style={{ marginBottom: 12 }}>
-                    Whether you need a same-day plumber in Nixa, MO, emergency drain cleaning near Ozark, or a trusted local plumbing company serving Republic and Battlefield, our licensed team knows these communities — not just Springfield.
+                    Whether you need a same-day plumber in Nixa, MO, emergency drain cleaning near Ozark, or a trusted local plumbing company serving Republic and Battlefield, our team knows these communities — not just Springfield.
                   </p>
                   <p style={{ marginBottom: 12 }}>
                     We're also the plumber homeowners call for well and septic-friendly plumbing in the rural stretches around Ash Grove and Walnut Grove, affordable water heater repair in Willard, and dependable 24/7 emergency service across Rogersville, Strafford, Clever, Billings, and Fair Grove.
                   </p>
                   <p style={{ marginBottom: 0 }}>
-                    Further out, we're a familiar name for residential and rural plumbing repair in Marshfield, Bolivar, Mount Vernon, and Aurora, plumbing services near Highlandville and Spokane, and — for Newton County homeowners — a licensed plumber serving Neosho, MO and the surrounding Ozarks.
+                    Further out, we're a familiar name for residential and rural plumbing repair in Marshfield, Bolivar, Mount Vernon, and Aurora, plumbing services near Highlandville and Spokane, and — for Newton County homeowners — a plumber serving Neosho, MO and the surrounding Ozarks.
                   </p>
                 </div>
                 <p style={{ color: 'var(--text-dim)', fontSize: 14, margin: '0 0 16px' }}>
@@ -217,30 +217,6 @@ export default function AboutClient({ h1 }) {
         </div>
       </section>
 
-      {/* CREDENTIALS — E-E-A-T signals */}
-      <section className="section">
-        <div className="container">
-          <div className="sec-center">
-            <div className="stag">Credentials &amp; Licensing</div>
-            <h2 className="sh">Licensed, Insured &amp; <em>Background-Checked</em></h2>
-          </div>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(220px,1fr))", gap: 24, marginTop: 40 }}>
-            {[
-              { icon: "ri-shield-star-fill", title: "Licensed Plumbers", val: "Licensed and insured plumbers" },
-              { icon: "ri-award-fill", title: "Fully Insured", val: "General Liability + Workers Comp — Your home is protected on every job" },
-              { icon: "ri-user-search-fill", title: "Background-Checked Team", val: "Every plumber is background-checked before joining our team" },
-              { icon: "ri-map-pin-fill", title: "Local Springfield Business", val: "Serving Springfield MO · Nixa · Ozark · Republic · Battlefield" },
-            ].map(({ icon, title, val }, i) => (
-              <div key={i} style={{ background: "var(--card)", border: "1px solid rgba(255,255,255,0.06)", borderTop: "3px solid var(--teal)", padding: "28px 24px" }}>
-                <i className={icon} style={{ fontSize: 28, color: "var(--teal)", display: "block", marginBottom: 14 }} />
-                <h3 style={{ fontSize: 15, marginBottom: 8 }}>{title}</h3>
-                <p style={{ color: "var(--text-dim)", fontSize: 13, lineHeight: 1.7 }}>{val}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* VALUES */}
       <section className="section">
         <div className="container">
@@ -249,7 +225,7 @@ export default function AboutClient({ h1 }) {
             <h2 className="sh">The Principles That <em>Drive Everything</em></h2>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 3, marginTop: 52 }}>
-            {[['ri-time-fill', 'Fast Response', 'We aim to reach Springfield emergencies within 60 minutes. Towns farther out take longer, and we tell you the expected time when you call.', '/time.webp'],
+            {[['ri-time-fill', '60-Minute Guarantee', 'For Springfield emergencies, 60-minute arrival is guaranteed. Towns farther out take longer, and we tell you the expected time when you call.', '/time.webp'],
               ['ri-shield-check-fill', 'Honest & Transparent', 'Written estimate before any work. We never recommend unnecessary repairs. Integrity first.', '/honest.webp'],
               ['ri-trophy-fill', 'Quality Craftsmanship', 'Every repair performed to the highest standard using quality materials for lasting results.', 'https://images.unsplash.com/photo-1581166397057-235af2b3c6dd?w=600&q=80&fit=crop']
             ].map(([icon, title, desc, img], i) => (

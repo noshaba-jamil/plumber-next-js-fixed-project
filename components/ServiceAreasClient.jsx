@@ -14,11 +14,11 @@ const AREA_FAQS = [
   },
   {
     q: 'Do you offer 24/7 emergency plumbing in Nixa and Ozark MO?',
-    a: 'Yes. We provide 24/7 emergency plumbing in Nixa, Ozark, and all nearby cities. Our licensed plumbers are available nights, weekends, and holidays. We aim for about 60 minutes in the Springfield area. Farther towns take longer.'
+    a: 'Yes. We provide 24/7 emergency plumbing in Nixa, Ozark, and all nearby cities. Our plumbers are available nights, weekends, and holidays. Emergency calls in Springfield are reached within 60 minutes, guaranteed. Farther towns take longer.'
   },
   {
     q: 'How quickly can a plumber arrive in Republic or Battlefield MO?',
-    a: 'Republic and Battlefield are approximately 12 miles southwest of our Springfield headquarters. For emergency calls we typically have a licensed plumber on-site within 45–60 minutes.'
+    a: 'Republic and Battlefield are approximately 12 miles southwest of our Springfield headquarters. For emergency calls we typically have a plumber on-site within 45–60 minutes.'
   },
   {
     q: 'Do you serve rural areas outside Springfield MO?',
@@ -106,7 +106,7 @@ const AREA_DETAILS = [
     name: 'Nixa, MO', slug: 'nixa-mo', label: '',
     population: '~25,000', distance: '~12 miles south from Springfield', zipCodes: '65714',
     image: '/nixa.webp',
-    imgAlt: 'Licensed plumber fixing water heater in Nixa Missouri residence',
+    imgAlt: 'Plumber fixing water heater in Nixa Missouri residence',
     imgTitle: 'Water Heater Repair and Plumbing Services in Nixa, MO',
     h3: 'Plumbing Services in Nixa, MO',
     desc: 'Professional plumbing in Nixa, MO — emergency repairs, drain cleaning, leak detection, and water heater repair. Typically on-site within 60 minutes from our Springfield base.',
@@ -176,90 +176,90 @@ const AREA_DETAILS = [
     name: 'Ash Grove, MO', slug: 'ash-grove-mo', label: '',
     population: '~1,500', distance: '~18 miles NW of Springfield', zipCodes: '65604',
     image: '/AshGrove.webp',
-    imgAlt: 'Licensed emergency plumber serving Ash Grove MO',
+    imgAlt: 'Emergency plumber serving Ash Grove MO',
     imgTitle: 'Well, Septic, and Rural Plumbing Services in Ash Grove, MO',
     h3: 'Plumbing Services in Ash Grove, MO',
-    desc: 'Licensed emergency plumber serving Ash Grove, MO — well, septic, and rural plumbing experts with upfront pricing and fast response.',
+    desc: 'Emergency plumber serving Ash Grove, MO — well, septic, and rural plumbing experts with upfront pricing and fast response.',
     neighborhoods: ['Downtown Ash Grove', 'Highway 265 corridor', 'Rural & acreage properties'],
   },
   {
     name: 'Walnut Grove, MO', slug: 'walnut-grove-mo', label: '',
     population: '~950', distance: '~20 miles NW of Springfield', zipCodes: '65770',
     image: '/WalnutGrove.webp',
-    imgAlt: 'Licensed emergency plumber serving Walnut Grove MO',
+    imgAlt: 'Emergency plumber serving Walnut Grove MO',
     imgTitle: 'Rural Well and Septic Plumbing Services in Walnut Grove, MO',
     h3: 'Plumbing Services in Walnut Grove, MO',
-    desc: 'Licensed emergency plumber serving Walnut Grove, MO — rural well and septic experts with upfront pricing.',
+    desc: 'Emergency plumber serving Walnut Grove, MO — rural well and septic experts with upfront pricing.',
     neighborhoods: ['Downtown Walnut Grove', 'Rural farming & acreage properties'],
   },
   {
     name: 'Fair Grove, MO', slug: 'fair-grove-mo', label: '',
     population: '~1,400', distance: '~15 miles NE of Springfield', zipCodes: '65648',
     image: '/FairGrove.webp',
-    imgAlt: 'Licensed emergency plumber serving Fair Grove MO',
+    imgAlt: 'Emergency plumber serving Fair Grove MO',
     imgTitle: 'Rural and Growing Residential Plumbing Services in Fair Grove, MO',
     h3: 'Plumbing Services in Fair Grove, MO',
-    desc: 'Licensed emergency plumber serving Fair Grove, MO — rural and growing residential plumbing experts.',
+    desc: 'Emergency plumber serving Fair Grove, MO — rural and growing residential plumbing experts.',
     neighborhoods: ['Downtown Fair Grove', 'Highway 65 corridor', 'Rural & newer residential properties'],
   },
   {
     name: 'Marshfield, MO', slug: 'marshfield-mo', label: '',
     population: '~7,500', distance: '~22 miles east of Springfield', zipCodes: '65706',
     image: '/Marshfield.webp',
-    imgAlt: 'Licensed emergency plumber serving Marshfield MO',
+    imgAlt: 'Emergency plumber serving Marshfield MO',
     imgTitle: 'Rural and Residential Plumbing Services in Marshfield, MO',
     h3: 'Plumbing Services in Marshfield, MO',
-    desc: 'Licensed emergency plumber serving Marshfield, MO — rural and residential plumbing experts, upfront pricing.',
+    desc: 'Emergency plumber serving Marshfield, MO — rural and residential plumbing experts, upfront pricing.',
     neighborhoods: ['Downtown Marshfield', 'I-44 corridor', 'Rural & newer residential properties'],
   },
   {
     name: 'Bolivar, MO', slug: 'bolivar-mo', label: '',
     population: '~10,800', distance: '~25 miles north of Springfield', zipCodes: '65613',
     image: '/Bolivar.webp',
-    imgAlt: 'Licensed emergency plumber serving Bolivar MO',
+    imgAlt: 'Emergency plumber serving Bolivar MO',
     imgTitle: 'Residential, Well and Septic Plumbing Services in Bolivar, MO',
     h3: 'Plumbing Services in Bolivar, MO',
-    desc: 'Licensed emergency plumber serving Bolivar, MO — residential, well & septic experts, upfront pricing.',
+    desc: 'Emergency plumber serving Bolivar, MO — residential, well & septic experts, upfront pricing.',
     neighborhoods: ['Downtown Bolivar', 'Southwest Baptist University area', 'Rural & residential properties'],
   },
   {
     name: 'Mount Vernon, MO', slug: 'mount-vernon-mo', label: '',
     population: '~4,400', distance: '~25 miles SW of Springfield', zipCodes: '65712',
     image: '/MountVernon.webp',
-    imgAlt: 'Licensed emergency plumber serving Mount Vernon MO',
+    imgAlt: 'Emergency plumber serving Mount Vernon MO',
     imgTitle: 'Residential, Well and Septic Plumbing Services in Mount Vernon, MO',
     h3: 'Plumbing Services in Mount Vernon, MO',
-    desc: 'Licensed emergency plumber serving Mount Vernon, MO — residential, well & septic experts.',
+    desc: 'Emergency plumber serving Mount Vernon, MO — residential, well & septic experts.',
     neighborhoods: ['Downtown Mount Vernon', 'Historic square area', 'Rural & farming properties'],
   },
   {
     name: 'Aurora, MO', slug: 'aurora-mo', label: '',
     population: '~7,300', distance: '~30 miles SW of Springfield', zipCodes: '65605',
     image: '/Aurora.webp',
-    imgAlt: 'Licensed emergency plumber serving Aurora MO',
+    imgAlt: 'Emergency plumber serving Aurora MO',
     imgTitle: 'Residential, Well, Septic and Commercial Plumbing Services in Aurora, MO',
     h3: 'Plumbing Services in Aurora, MO',
-    desc: 'Licensed emergency plumber serving Aurora, MO — residential, well, septic & commercial plumbing.',
+    desc: 'Emergency plumber serving Aurora, MO — residential, well, septic & commercial plumbing.',
     neighborhoods: ['Downtown Aurora', 'Commercial & light-industrial corridor', 'Rural & residential properties'],
   },
   {
     name: 'Highlandville & Spokane, MO', slug: 'highlandville-spokane-mo', label: '',
     population: '~2,000+', distance: '~15 miles south of Springfield', zipCodes: '65669, 65754',
     image: '/HighlandvilleSpokane.webp',
-    imgAlt: 'Licensed emergency plumber serving Highlandville and Spokane MO',
+    imgAlt: 'Emergency plumber serving Highlandville and Spokane MO',
     imgTitle: 'Rural and Growing Residential Plumbing Services in Highlandville & Spokane, MO',
     h3: 'Plumbing Services in Highlandville & Spokane, MO',
-    desc: 'Licensed emergency plumber serving Highlandville & Spokane, MO — rural and growing residential plumbing experts.',
+    desc: 'Emergency plumber serving Highlandville & Spokane, MO — rural and growing residential plumbing experts.',
     neighborhoods: ['Highway 160 corridor', 'Subdivisions & rural properties'],
   },
     {
     name: 'Neosho, MO', slug: 'neosho-mo', label: '',
     population: '~13,000', distance: '~70 miles SW of Springfield', zipCodes: '64850',
     image: '/Neosho.webp',
-    imgAlt: 'Licensed emergency plumber serving Neosho MO',
+    imgAlt: 'Emergency plumber serving Neosho MO',
     imgTitle: 'Residential and Commercial Plumbing Services in Neosho, MO',
     h3: 'Plumbing Services in Neosho, MO',
-    desc: 'Licensed plumber serving Neosho, MO — the Newton County seat and gateway to the Ozarks. Emergency repairs, drain cleaning, water heater service, and full residential and commercial plumbing for Neosho and surrounding Newton County.',
+    desc: 'Plumber serving Neosho, MO — the Newton County seat and gateway to the Ozarks. Emergency repairs, drain cleaning, water heater service, and full residential and commercial plumbing for Neosho and surrounding Newton County.',
     neighborhoods: ['Downtown Neosho', 'Newton County Courthouse area', 'Rural & agricultural properties'],
   },
 ]
@@ -298,7 +298,7 @@ export default function ServiceAreasClient({ h1 }) {
           <div className="sec-center">
             <div className="stag">Coverage Area</div>
             <h2 className="sh">Areas We Serve Around <em>Springfield MO</em></h2>
-            <p className="ssub">Our licensed plumbers serve <strong>Springfield, Missouri</strong> and all surrounding communities — <strong>Nixa, Ozark, Republic, Battlefield, Willard, Rogersville, Strafford, Clever, Billings, Ash Grove, Walnut Grove, Fair Grove, Marshfield, Bolivar, Mount Vernon, Aurora, Highlandville, Spokane, and Neosho</strong>.</p>
+            <p className="ssub">Our plumbers serve <strong>Springfield, Missouri</strong> and all surrounding communities — <strong>Nixa, Ozark, Republic, Battlefield, Willard, Rogersville, Strafford, Clever, Billings, Ash Grove, Walnut Grove, Fair Grove, Marshfield, Bolivar, Mount Vernon, Aurora, Highlandville, Spokane, and Neosho</strong>.</p>
           </div>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))', gap: 24, marginTop: 52 }}>

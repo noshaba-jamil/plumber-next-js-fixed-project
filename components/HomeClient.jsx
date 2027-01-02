@@ -151,7 +151,7 @@ const BLOG_POSTS = [
 const WHY_CHOOSE_US = [
   {
     icon: "ri-shield-check-fill",
-    text: "Licensed & insured plumbing contractor",
+    text: "60-minute arrival guaranteed for Springfield emergencies",
   },
   {
     icon: "ri-time-fill",
@@ -171,7 +171,7 @@ const WHY_CHOOSE_US = [
   },
   {
     icon: "ri-user-star-fill",
-    text: "Background-checked, uniformed plumbers — we respect your home",
+    text: "Uniformed plumbers — we respect your home",
   },
   {
     icon: "ri-map-pin-2-fill",
@@ -189,11 +189,6 @@ const PRICING_FAQS = [
     question: "How fast can you get to me in Springfield MO?",
     answer:
       "We dispatch immediately after your call. Most Springfield MO locations are reached within 30–60 minutes. We prioritize emergency calls 24/7.",
-  },
-  {
-    question: "Are you licensed and insured in Missouri?",
-    answer:
-      "Yes. We are licensed and insured. Every plumber is professionally trained and background checked.",
   },
   {
     question: "Do you charge extra for weekend or night calls?",
@@ -254,7 +249,7 @@ export default function Home() {
                 <strong>Pipe burst? Water leaking? Drain backed up?</strong>
               </p>
               <p>
-                Get fast, reliable help from a licensed emergency plumber in
+                Get fast, reliable help from an emergency plumber in
                 Springfield MO.
               </p>
               <p>We answer every call — day or night — and get to you FAST.</p>
@@ -332,9 +327,9 @@ export default function Home() {
                 <i className="ri-shield-check-fill" />
               </div>
               <div>
-                <div className="shield-title">Licensed &amp; Insured</div>
+                <div className="shield-title">60-Minute Arrival Guaranteed</div>
                 <div className="shield-sub">
-                  Local Springfield Plumbing Company
+                  For Springfield Emergencies
                 </div>
               </div>
             </div>
@@ -359,7 +354,7 @@ export default function Home() {
             "Leak Detection Springfield MO",
             "No Hidden Fees — Upfront Pricing",
             "Water Heater Repair Springfield",
-            "Licensed & Insured Plumbers",
+            "60-Minute Arrival in Springfield",
             "Sewer Line Repair Springfield MO",
             "Fast Response — Same Day Service",
             "Emergency Plumber Springfield MO",
@@ -368,7 +363,7 @@ export default function Home() {
             "Leak Detection Springfield MO",
             "No Hidden Fees — Upfront Pricing",
             "Water Heater Repair Springfield",
-            "Licensed & Insured Plumbers",
+            "60-Minute Arrival in Springfield",
             "Sewer Line Repair Springfield MO",
             "Fast Response — Same Day Service",
           ].map((t, i) => (
@@ -591,7 +586,7 @@ export default function Home() {
             {/* ✅ CHANGED: plain img → next/image with priority (fixes LCP) */}
             <Image
               src="/licensed-emergency-plumber-springfield-mo.webp"
-              alt="Licensed Emergency Plumber Springfield MO"
+              alt="Emergency Plumber Springfield MO"
               width={800}
               height={500}
               priority
@@ -1064,7 +1059,7 @@ export default function Home() {
               {/* ✅ CHANGED: plain img → next/image */}
               <Image
                 src="/sewer-line-repair-springfield-mo.webp"
-                alt="Sewer line repair Springfield MO licensed plumber"
+                alt="Sewer line repair Springfield MO plumber"
                 width={900}
                 height={400}
                 style={{ width: "100%", height: "100%", objectFit: "cover" }}
