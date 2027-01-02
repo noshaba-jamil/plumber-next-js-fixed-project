@@ -663,4 +663,19 @@ h4 { font-family: 'Syne', sans-serif; font-weight: 800; }
   }
 }
 
- 
+/* ── PHONE CALL BAR (small screens only) ── */
+.call-bar { display: none; }
+@media (max-width: 768px) {
+  .call-bar {
+    display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 998;
+    background: #C9280F; padding-bottom: env(safe-area-inset-bottom, 0px);
+    box-shadow: 0 -2px 16px rgba(11,31,58,0.3);
+  }
+  .call-bar a {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 56px; color: #fff; font-weight: 700; font-size: 17px; text-decoration: none;
+  }
+  .call-bar a:focus-visible { outline: 3px solid #fff; outline-offset: -5px; }
+  body { padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px)); }
+  #btt { bottom: calc(72px + env(safe-area-inset-bottom, 0px)); }
+}
