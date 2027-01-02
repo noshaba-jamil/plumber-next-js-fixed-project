@@ -226,7 +226,7 @@ export default function AboutClient({ h1 }) {
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(220px,1fr))", gap: 24, marginTop: 40 }}>
             {[
-              { icon: "ri-shield-star-fill", title: "Licensed Plumbers", val: "Licensed by the State of Missouri — every technician verified before stepping on your property" },
+              { icon: "ri-shield-star-fill", title: "Licensed Plumbers", val: "Licensed and insured plumbers" },
               { icon: "ri-award-fill", title: "Fully Insured", val: "General Liability + Workers Comp — Your home is protected on every job" },
               { icon: "ri-user-search-fill", title: "Background-Checked Team", val: "Every plumber is background-checked before joining our team" },
               { icon: "ri-map-pin-fill", title: "Local Springfield Business", val: "Serving Springfield MO · Nixa · Ozark · Republic · Battlefield" },
@@ -249,7 +249,7 @@ export default function AboutClient({ h1 }) {
             <h2 className="sh">The Principles That <em>Drive Everything</em></h2>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 3, marginTop: 52 }}>
-            {[['ri-time-fill', 'Always On Time', 'For emergencies, 60-minute arrival guaranteed — no excuses, no delays, no exceptions.', '/time.webp'],
+            {[['ri-time-fill', 'Fast Response', 'We aim to reach Springfield emergencies within 60 minutes. Towns farther out take longer, and we tell you the expected time when you call.', '/time.webp'],
               ['ri-shield-check-fill', 'Honest & Transparent', 'Written estimate before any work. We never recommend unnecessary repairs. Integrity first.', '/honest.webp'],
               ['ri-trophy-fill', 'Quality Craftsmanship', 'Every repair performed to the highest standard using quality materials for lasting results.', 'https://images.unsplash.com/photo-1581166397057-235af2b3c6dd?w=600&q=80&fit=crop']
             ].map(([icon, title, desc, img], i) => (

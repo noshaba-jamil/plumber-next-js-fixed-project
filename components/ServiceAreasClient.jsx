@@ -14,7 +14,7 @@ const AREA_FAQS = [
   },
   {
     q: 'Do you offer 24/7 emergency plumbing in Nixa and Ozark MO?',
-    a: 'Yes. We provide 24/7 emergency plumbing in Nixa, Ozark, and all nearby cities. Our licensed plumbers are available nights, weekends, and holidays with an average on-site response time under 60 minutes from our Springfield base.'
+    a: 'Yes. We provide 24/7 emergency plumbing in Nixa, Ozark, and all nearby cities. Our licensed plumbers are available nights, weekends, and holidays. We aim for about 60 minutes in the Springfield area. Farther towns take longer.'
   },
   {
     q: 'How quickly can a plumber arrive in Republic or Battlefield MO?',

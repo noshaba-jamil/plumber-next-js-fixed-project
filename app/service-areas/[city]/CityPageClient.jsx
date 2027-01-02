@@ -445,7 +445,7 @@ export default function CityPageClient({ city, citySlug }) {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(240px, 100%), 1fr))', gap: 20, marginTop: 44 }}>
             {[
               { icon: 'ri-time-fill',                 title: '24/7 Real Person Answers',   desc: 'No voicemail, no hold music. A licensed dispatcher picks up every call — day or night — and sends a plumber immediately.' },
-              { icon: 'ri-shield-check-fill',         title: 'Licensed & Insured',          desc: 'Every technician is State of Missouri licensed, fully insured, and background-checked. Your home is fully protected.' },
+              { icon: 'ri-shield-check-fill',         title: 'Licensed & Insured',          desc: 'Every technician is licensed, insured and background-checked. Your home is fully protected.' },
               { icon: 'ri-money-dollar-circle-fill',  title: 'Upfront Pricing',             desc: 'We diagnose, explain, and give you a written price before starting any work. No hidden fees, no surprise charges.' },
               { icon: 'ri-tools-fill',                title: 'Fixed Right First Visit',     desc: 'Our trucks arrive stocked with common parts. We fix most problems on the first visit — no second trips, no delays.' },
             ].map(item => (

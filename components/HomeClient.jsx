@@ -10,7 +10,6 @@ import CtaBanner from "@/components/CtaBanner";
 import {
   SERVICES,
   SERVICE_AREAS,
-  REVIEWS,
   FAQS,
   CONTACT_INFO,
   HERO_COPY,
@@ -125,7 +124,7 @@ const CITIES = [
     name: "Neosho, MO",
     slug: "/service-areas/neosho-mo",
     icon: "ri-map-pin-fill",
-    label: "~50 mi SW",
+    label: "~70 mi SW",
   },
 ];
 
@@ -152,7 +151,7 @@ const BLOG_POSTS = [
 const WHY_CHOOSE_US = [
   {
     icon: "ri-shield-check-fill",
-    text: "Licensed & insured plumbing contractor — State of Missouri certified",
+    text: "Licensed & insured plumbing contractor",
   },
   {
     icon: "ri-time-fill",
@@ -194,7 +193,7 @@ const PRICING_FAQS = [
   {
     question: "Are you licensed and insured in Missouri?",
     answer:
-      "Yes. We are licensed plumbing contractors in the State of Missouri and fully insured. Every plumber is professionally trained and background checked.",
+      "Yes. We are licensed and insured. Every plumber is professionally trained and background checked.",
   },
   {
     question: "Do you charge extra for weekend or night calls?",
@@ -335,8 +334,7 @@ export default function Home() {
               <div>
                 <div className="shield-title">Licensed &amp; Insured</div>
                 <div className="shield-sub">
-                  State of Missouri Certified · Trusted by Springfield
-                  Homeowners
+                  Local Springfield Plumbing Company
                 </div>
               </div>
             </div>
@@ -604,12 +602,7 @@ export default function Home() {
             <div className="split-badge">
               <div className="big">24/7</div>
               <div className="sm">We Answer. Every. Call.</div>
-            </div>{/*
-            <div className="split-rating">
-              <div className="stars">★★★★★</div>
-              <div className="score">4.8/5</div>
-              <div className="cnt">Springfield, MO</div>
-            </div>*/}
+            </div>
           </div>
           <div className="split-content" data-aos="fr">
             <div className="stag">{SECTION_COPY.whyUs.tag}</div>
@@ -1086,51 +1079,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ── REVIEWS ── 
-<section className="section">
-  <div className="container">
-    <div className="sec-center" data-aos="fade-up">
-      <div className="stag">{SECTION_COPY.reviews.tag}</div>
-      <h2 className="sh">{SECTION_COPY.reviews.h2} <em>{SECTION_COPY.reviews.h2_em}</em></h2>
-      <p className="ssub">{SECTION_COPY.reviews.body}</p>
-    </div>
-    <div className="rev-top" data-aos="zi">
-      <div className="rev-score">4.8</div>
-      <div>
-        <div className="rev-stars-big">★★★★★</div>
-        <div className="rev-cnt">{SECTION_COPY.reviews.platform}</div>
-      </div>
-      <div className="rev-div" />
-      <div className="rev-platform">
-        <i className="ri-google-fill" />Google Business Profile
-      </div>
-    </div>
-    <div className="rev-grid">
-      {REVIEWS.slice(0, 3).map((r, i) => (
-        <div key={i} className="rcard" data-aos="fade-up" data-aos-delay={i * 100}>
-          <span className="qmark">"</span>
-          <div className="stars">{'★'.repeat(r.rating)}</div>
-          <p className="quote">{r.text}</p>
-          <div className="author">
-            <div className="avatar">{r.initials}</div>
-            <div>
-              <div className="aname">{r.name}</div>
-              <div className="asrc">{r.service}</div>
-            </div>
-          </div>
-        </div>
-      ))}
-    </div>
-    <div className="reviews-trust-footer">
-      <i className="ri-verified-badge-fill" />
-      <span>
-        All reviews are from verified Google customers in Springfield MO — we never fabricate testimonials.
-      </span>
-    </div>
-  </div>
-</section>
-*/}
-
       {/* ── AREAS + MAP (MERGED WITH CITIES) ── */}
       <section style={{ padding: 0 }}>
         <div className="am-grid">
@@ -1281,12 +1229,6 @@ export default function Home() {
               <span className="map-avail-dot" />
               Plumbers Available Now — Ready to Dispatch
             </div>
-{/*   fake ratting commment out 
-            <div className="map-rating-badge">
-              <div className="stars">★★★★★</div>
-              <div className="score">4.8/5</div>
-              <div className="sub">Springfield, MO</div>
-            </div>*/}
           </div>
         </div>
       </section>

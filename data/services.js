@@ -25,7 +25,7 @@ export const SERVICES = [
     longContent: [
       { h3: 'What Counts as a Plumbing Emergency in Springfield MO?', p: 'A plumbing emergency is any situation where water is actively causing damage to your home or property — or where basic sanitation has failed. Burst pipes, sewage backups, overflowing toilets, failed water heaters, and severe leaks all qualify. If you are unsure whether your situation is an emergency, call us anyway. We will tell you honestly and dispatch immediately if needed.' },
       { h3: 'Our Emergency Response Process in Springfield MO', p: 'When you call, a real person picks up — not voicemail. We gather the essential details about your emergency, dispatch the nearest available licensed plumber, and confirm an estimated arrival time. Our vehicles are stocked with common repair parts, so we can fix most emergencies on the first visit without waiting on parts orders. We diagnose, quote upfront, and begin work only after you approve the price.' },
-      { h3: 'Why Fast Response Time Matters in a Plumbing Emergency', p: 'Water damage compounds rapidly. A burst pipe releasing just one gallon per minute will fill a bathtub in eight minutes. Over hours, that water saturates flooring, drywall, insulation, and framing — leading to mold within 24–48 hours. The faster an emergency plumber arrives and stops the flow, the lower your repair and remediation costs. This is why we prioritize emergency calls above everything else.' },
+      { h3: 'Why Fast Response Time Matters in a Plumbing Emergency', p: 'Water damage compounds rapidly. One gallon a minute is 60 gallons an hour, enough to soak flooring and drywall. Over hours, that water saturates insulation and framing — leading to mold within 24–48 hours. The faster an emergency plumber arrives and stops the flow, the lower your repair and remediation costs. This is why we prioritize emergency calls above everything else.' },
       { h3: 'Serving All of Springfield MO and Surrounding Areas', p: 'Our emergency plumbers serve all neighborhoods in Springfield, MO including downtown, Battlefield, South Springfield, Republic Road corridor, and surrounding communities of Nixa, Ozark, Republic, and Battlefield. If you are within our service area and facing a plumbing emergency right now, call immediately. We will confirm your coverage and dispatch within minutes.' },
     ],
   },
@@ -216,7 +216,7 @@ export const SERVICES = [
     shortName: 'Gas Line',
     icon: 'ri-fire-fill',
     h1: 'Gas Line Repair & Installation Springfield MO | Licensed',
-    tagline: 'Smell gas? Leave the house and call us immediately',
+    tagline: 'Smell gas? Leave now, then call 911 from outside',
     desc: 'New appliance hookups, leak repair, and line extensions — all brought fully up to Missouri code and pressure-tested before service is restored.',
     intro: "Gas line work isn't a job for guesswork — an improperly sized, sealed, or installed gas line is a genuine safety hazard. Our licensed plumbers handle new gas line installation, leak repair, and line extensions, all pressure-tested and inspected to Missouri code.",
     image: '/gas-line-repair-springfield-mo.webp',
@@ -224,7 +224,7 @@ export const SERVICES = [
     problems: ['Suspected gas leak — rotten egg smell', 'New water heater or range hookup', 'Outdoor kitchen or fire pit line extension', 'Gas line relocation for remodels'],
     benefits: ['BTU-based correct pipe sizing', 'Permitted & inspected work', 'Pressure-tested every time', 'Gas fitting-qualified plumbers'],
     longContent: [
-      { h3: 'What to Do If You Smell Gas in Your Springfield Home', p: 'If you detect the sulfur or rotten-egg smell of natural gas, leave the house immediately without operating any light switches or appliances. Call your gas utility emergency line, then call us — we treat suspected gas leaks as a top-priority emergency, any time of day.' },
+      { h3: 'What to Do If You Smell Gas in Your Springfield Home', p: "If you detect the sulfur or rotten-egg smell of natural gas, leave now. Do not touch switches or appliances. From a safe distance outside, call 911 or your gas utility's emergency line. Do not go back in until they say it is safe. Call us afterwards for the repair." },
       { h3: 'Common Gas Line Services We Provide', p: "New appliance hookups require correct pipe sizing based on BTU demand and distance from the meter. Gas leak repair uses pressure testing and leak detection equipment, verified with a full pressure test. Line extensions for outdoor kitchens and fire pits require properly sized, buried extensions from your existing service." },
       { h3: 'Our Gas Line Installation & Repair Process', p: 'We calculate the correct pipe size based on appliance BTU demand, provide a written quote including permit fees, perform permitted and inspected installation or repair, pressure-test every line before restoring service, and connect and test your appliance.' },
       { h3: 'Gas Line Pricing in Springfield, MO', p: `Repair typically ranges ${PRICES.gasLineRepair} depending on damage extent and accessibility. New appliance hookups generally run ${PRICES.gasHookup}. Longer line extensions are quoted individually based on length and complexity.` },
@@ -547,19 +547,6 @@ export const SERVICE_AREAS = [
   { name: 'Neosho, MO', label: '' },
 ]
 
-// ⚠️ REVIEWS: keep ONLY reviews that are real, from real customers, and that you can point to
-// on Google. Fabricated or unverifiable testimonials labeled "Verified Google Reviews" can violate
-// FTC rules on fake reviews and Google's policies. If you can't verify these, delete the entries
-// (and the "Verified Google Reviews" line in SECTION_COPY.reviews.platform) until you have real ones.
-export const REVIEWS = [
-  { name: 'James R.', initials: 'JR', rating: 5, text: 'Called them at 2am for a burst pipe — they arrived in under an hour. Fixed it fast, no surprise charges, and cleaned everything up. This is the plumber to call in Springfield.', service: 'Emergency Plumbing · Springfield MO' },
-  { name: 'Sarah M.', initials: 'SM', rating: 5, text: 'My kitchen drain was completely backed up. They came out same day, cleared it completely, and explained exactly what caused it. Honest pricing — I approved everything before they started.', service: 'Drain Cleaning · Springfield MO' },
-  { name: 'Mike R.', initials: 'MR', rating: 5, text: 'Had a hidden leak driving up my water bill for months. They found it with their camera without tearing up my walls — then fixed it the same visit. Saved me thousands. Highly recommend.', service: 'Leak Detection · Springfield MO' },
-  { name: 'Linda K.', initials: 'LK', rating: 5, text: 'Water heater stopped working on a Sunday morning. They arrived within 2 hours and had hot water restored before noon. Professional, fast, and fairly priced. Will not use anyone else.', service: 'Water Heater Repair · Springfield MO' },
-  { name: 'Tom B.', initials: 'TB', rating: 5, text: 'Sewer backing up into my basement — absolute nightmare. They came fast, used a camera to show me exactly what was wrong, and fixed it with trenchless repair. Yard untouched. Incredible.', service: 'Sewer Line Repair · Springfield MO' },
-  { name: 'Rachel C.', initials: 'RC', rating: 5, text: 'Had several old pipes leaking throughout my older home. They re-piped the entire house, explained every step, and the price was exactly what they quoted. Trustworthy and professional.', service: 'Pipe Repair & Installation · Springfield MO' },
-]
-
 export const TRUST_BADGES = [
   { icon: 'ri-shield-check-fill', label: 'Licensed & Insured', sub: 'Qualified Local Plumbers' },
   { icon: 'ri-award-fill', label: '10+ Years Experience', sub: 'Proven Track Record' },
@@ -653,14 +640,6 @@ export const SECTION_COPY = {
       'If water is spreading in your home right now, call us immediately. Every minute of delay increases damage.',
     ],
     cta: 'CALL NOW — STOP THE DAMAGE',
-  },
-  reviews: {
-    tag: 'Real Springfield Customers',
-    h2: 'What Springfield Homeowners Say',
-    h2_em: 'About Our Service',
-    body: 'Do not take our word for it. Here is what real Springfield, MO customers say after we have helped them.',
-    // ⚠️ Only keep "Verified Google Reviews" if every review above is a real, linkable Google review.
-    platform: 'Customer Reviews · Springfield MO',
   },
   areas: {
     tag: 'Service Coverage',

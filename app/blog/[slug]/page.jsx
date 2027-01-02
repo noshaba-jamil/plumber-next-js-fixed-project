@@ -796,7 +796,7 @@ const POST_CONTENT = {
     sections: [
       {
         h2: 'Emergency Plumber in Nixa MO — 24/7, 30–45 Minute Response',
-        content: `Nixa MO is located approximately 12 miles south of Springfield on US-160 — one of our fastest emergency response corridors. When a pipe bursts, a drain backs up with sewage, or a water heater fails on a cold January morning, our licensed plumbers reach your Nixa address in 30–45 minutes from dispatch.\n\nWe serve all Nixa MO neighborhoods and surrounding areas including:\n\n• The US-160 corridor and Nixa city center\n• Neighborhoods near Tracker Road and Aldersgate Road\n• New developments off CC and EE highways\n• All Nixa MO zip codes 65714 and 65775\n\n**Call (417) 373-4862 now.** A real plumber answers — not voicemail, not an answering service.`,
+        content: `Nixa MO is located approximately 12 miles south of Springfield on US-160 — one of our fastest emergency response corridors. When a pipe bursts, a drain backs up with sewage, or a water heater fails on a cold January morning, our licensed plumbers reach your Nixa address in 30–45 minutes from dispatch.\n\nWe serve all Nixa MO neighborhoods and surrounding areas including:\n\n• The US-160 corridor and Nixa city center\n• Neighborhoods near Tracker Road and Aldersgate Road\n• New developments off CC and EE highways\n• Nixa MO zip code 65714\n\n**Call (417) 373-4862 now.** A real plumber answers — not voicemail, not an answering service.`,
       },
       {
         h2: 'Most Common Plumbing Problems in Nixa MO Homes',
